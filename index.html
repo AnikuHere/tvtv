@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CGC TV</title>
+  <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
+  <style>
+    :root {
+      --bg: #0f1115;
+      --panel: #171a21;
+      --border: #272c38;
+      --text: #e8ecf1;
+      --muted: #8b95a7;
+      --accent: #3b82f6;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      display: grid;
+      grid-template-columns: 330px 1fr;
+      height: 100vh;
+    }
+    @media (max-width: 800px) {
+      body { grid-template-columns: 1fr; grid-template-rows: auto 1fr; }
+      aside { max-height: 45vh; }
+    }
+    aside {
+      background: var(--panel);
+      border-right: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    header {
+      padding: 12px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      gap: 8px;
+    }
+    header input {
+      flex: 1;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 8px 10px;
+      border-radius: 6px;
+      outline: none;
+    }
+    header button {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 8px 10px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    #list {
+      flex: 1;
+      overflow-y: auto;
+      padding: 6px;
+    }
+    .ch {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 10px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    .ch:hover, .ch.active { background: #232834; }
+    .ch img {
+      width: 38px;
+      height: 38px;
+      object-fit: contain;
+      background: #fff;
+      border-radius: 6px;
+      padding: 2px;
+      flex-shrink: 0;
+    }
+    .ch-meta { min-width: 0; }
+    .ch-name {
+      font-size: 14px;
+      font-weight: 600;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .ch-sub {
+      font-size: 12px;
+      color: var(--muted);
+    }
+    main {
+      display: flex;
+      flex-direction: column;
+      padding: 16px;
+      gap: 12px;
+      overflow: hidden;
+    }
+    video {
+      width: 100%;
+      flex: 1;
+      background: #000;
+      border-radius: 10px;
+      max-height: 75vh;
+    }
+    .info {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 14px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .status {
+      font-size: 12px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <aside>
+    <header>
+      <input id="search" type="search" placeholder="Search channels..." />
+      <button id="refresh" title="Check for new tokens now">↻</button>
+    </header>
+    <div id="list">Loading channels...</div>
+  </aside>
+
+  <main>
+    <video id="video" controls autoplay playsinline></video>
+    <div class="info">
+      <div>
+        <strong id="nowTitle">Select a channel</strong>
+        <div id="nowMeta" class="ch-sub"></div>
+      </div>
+      <div class="status" id="syncStatus">Auto-sync: every 60s</div>
+    </div>
+  </main>
+
+  <script>
+    let allChannels = [];
+    let activeCode = null;
+    let activeStreamUrl = null;
+    let lastUpdatedAt = null;
+    let hls = null;
+
+    const listEl = document.getElementById("list");
+    const searchEl = document.getElementById("search");
+    const videoEl = document.getElementById("video");
+    const nowTitle = document.getElementById("nowTitle");
+    const nowMeta = document.getElementById("nowMeta");
+    const syncStatus = document.getElementById("syncStatus");
+
+    async function loadChannels(silent = false) {
+      if (!silent) listEl.textContent = "Loading channels...";
+      try {
+        // Cache-busting query string guarantees the latest committed channels.json
+        const res = await fetch(`./channels.json?t=${Date.now()}`, { cache: "no-store" });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+        const newUpdatedAt = data.updated_at || "";
+        const changed = lastUpdatedAt !== newUpdatedAt;
+
+        allChannels = data.channels || [];
+        lastUpdatedAt = newUpdatedAt;
+        const ts = newUpdatedAt ? new Date(newUpdatedAt).toLocaleTimeString() : "unknown";
+        syncStatus.textContent = `Tokens updated: ${ts} · Auto-checking every 60s`;
+
+        render();
+
+        // If a channel is currently playing and its signed URL changed, swap it seamlessly
+        if (activeCode !== null) {
+          const updatedCh = allChannels.find(c => c.media_content_code === activeCode);
+          if (updatedCh && updatedCh.stream_url && updatedCh.stream_url !== activeStreamUrl) {
+            playStream(updatedCh, true);
+          } else if (changed && !silent) {
+            syncStatus.textContent += " (up to date)";
+          }
+        }
+      } catch (err) {
+        if (!silent) listEl.textContent = `Failed to load channels.json: ${err.message}`;
+        syncStatus.textContent = `Sync error: ${err.message}`;
+      }
+    }
+
+    function render() {
+      const q = searchEl.value.trim().toLowerCase();
+      const filtered = allChannels.filter(
+        ch => ch.name.toLowerCase().includes(q) || String(ch.number || "").includes(q)
+      );
+      listEl.innerHTML = "";
+      for (const ch of filtered) {
+        const div = document.createElement("div");
+        div.className = "ch" + (ch.media_content_code === activeCode ? " active" : "");
+        div.innerHTML = `
+          ${ch.logo ? `<img src="./${ch.logo}" loading="lazy" onerror="this.style.visibility='hidden'" />` : ""}
+          <div class="ch-meta">
+            <div class="ch-name">${ch.number ? `#${ch.number} ` : ""}${ch.name}</div>
+            <div class="ch-sub">ID: ${ch.media_content_code}</div>
+          </div>
+        `;
+        div.onclick = () => playStream(ch, false);
+        listEl.appendChild(div);
+      }
+    }
+
+    function playStream(ch, isHotSwap = false) {
+      activeCode = ch.media_content_code;
+      activeStreamUrl = ch.stream_url;
+      nowTitle.textContent = ch.name;
+      nowMeta.textContent = `Channel #${ch.number ?? "-"} · Code ${ch.media_content_code}` +
+        (isHotSwap ? " · Stream token refreshed" : "");
+      render();
+
+      if (hls) {
+        hls.destroy();
+        hls = null;
+      }
+
+      if (Hls.isSupported()) {
+        hls = new Hls({
+          enableWorker: true,
+          lowLatencyMode: false,
+        });
+        hls.on(Hls.Events.ERROR, (_, errData) => {
+          // If the token expires mid-stream (403/410), poll immediately for a newer channels.json
+          if (errData.fatal && errData.response && (errData.response.code === 403 || errData.response.code === 410)) {
+            loadChannels(true);
+          }
+        });
+        hls.loadSource(ch.stream_url);
+        hls.attachMedia(videoEl);
+        hls.on(Hls.Events.MANIFEST_PARSED, () => {
+          videoEl.play().catch(() => {});
+        });
+      } else if (videoEl.canPlayType("application/vnd.apple.mpegurl")) {
+        videoEl.src = ch.stream_url;
+        videoEl.play().catch(() => {});
+      }
+    }
+
+    searchEl.oninput = render;
+    document.getElementById("refresh").onclick = () => loadChannels(true);
+
+    // Initial load + silent background polling every 60 seconds (no page refresh needed)
+    loadChannels(false);
+    setInterval(() => loadChannels(true), 60_000);
+  </script>
+</body>
+</html>
