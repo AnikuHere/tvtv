@@ -145,6 +145,16 @@
   </main>
 
   <script>
+    // Only serve the player on the two approved first-party hostnames.
+    // Cloudflare Pages also sends a CSP frame-ancestors header (see _headers),
+    // which is the authoritative protection against third-party iframes.
+    const allowedHosts = new Set(["kinobaza.vip", "tv.kinobaza.vip"]);
+    if (!allowedHosts.has(window.location.hostname.toLowerCase())) {
+      document.documentElement.innerHTML = "";
+      document.body.innerHTML = "<main style='display:grid;place-items:center;min-height:100vh;background:#0f1115;color:#e8ecf1;font-family:system-ui;text-align:center;padding:24px'><h2>This player is only available on kinobaza.vip and tv.kinobaza.vip.</h2></main>";
+      throw new Error("Unapproved hosting domain");
+    }
+
     let allChannels = [];
     let activeCode = null;
     let activeStreamUrl = null;
