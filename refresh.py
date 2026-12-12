@@ -1,104 +1,167 @@
-#!/usr/bin/env python3
-import datetime
 import json
 import os
-import re
-import requests
+import tempfile
 import urllib3
+from datetime import datetime, timezone
+from pathlib import Path
+
+import requests
 
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 
-CERT_PATH = "/tmp/cgc_cert.pem"
-KEY_PATH = "/tmp/cgc_key.pem"
+MW_HOST = "mw.iptv"
+MW_IP = "80.77.52.99"
+BASE_URL = f"https://{MW_HOST}/android/rpc"
 
-with open(CERT_PATH, "w", encoding="utf-8") as f:
-    f.write(os.environ["CGC_CERT"])
-with open(KEY_PATH, "w", encoding="utf-8") as f:
-    f.write(os.environ["CGC_KEY"])
+CERT_ENV = os.environ.get("CGC_CERT_PEM")
+KEY_ENV = os.environ.get("CGC_KEY_PEM")
+DEFAULT_CERT_PATH = Path.home() / ".config" / "cgc-tv" / "cgc_cert.pem"
+DEFAULT_KEY_PATH = Path.home() / ".config" / "cgc-tv" / "cgc_key.pem"
 
-BASE = "https://80.77.52.99"
-HEADERS = {"Host": "mw.iptv"}
-os.makedirs("icons", exist_ok=True)
-
-
-def slugify(name: str) -> str:
-    s = name.strip().lower()
-    s = re.sub(r"[\s–—_]+", "-", s)
-    s = re.sub(r"[^\w\-]+", "", s, flags=re.UNICODE)
-    return s.strip("-") or "channel"
+OUTPUT_DIR = Path(".")
+CHANNELS_JSON = OUTPUT_DIR / "channels.json"
+PLAYLIST_M3U = OUTPUT_DIR / "playlist.m3u"
 
 
-def mw_get(path: str):
-    return requests.get(
-        f"{BASE}{path}",
-        headers=HEADERS,
-        cert=(CERT_PATH, KEY_PATH),
-        verify=False,
+def _write_temp_pem(content: str, suffix: str) -> str:
+    tmp = tempfile.NamedTemporaryFile(mode="w", suffix=suffix, delete=False)
+    tmp.write(content)
+    tmp.close()
+    return tmp.name
+
+
+def get_cert_paths() -> tuple[str, str, list[str]]:
+    temp_files: list[str] = []
+
+    if CERT_ENV and KEY_ENV:
+        cert_path = _write_temp_pem(CERT_ENV, ".pem")
+        key_path = _write_temp_pem(KEY_ENV, ".pem")
+        temp_files.extend([cert_path, key_path])
+        return cert_path, key_path, temp_files
+
+    return str(DEFAULT_CERT_PATH), str(DEFAULT_KEY_PATH), temp_files
+
+
+def make_session(cert_path: str, key_path: str) -> requests.Session:
+    session = requests.Session()
+    session.cert = (cert_path, key_path)
+    session.verify = False
+    session.headers.update(
+        {
+            "Host": MW_HOST,
+            "User-Agent": "Dalvik/2.1.0 (Linux; U; Android 11; waydroid_x86_64)",
+        }
+    )
+    return session
+
+
+def get_tv_contents(session: requests.Session) -> list[dict]:
+    resp = session.get(
+        f"https://{MW_IP}/android/rpc/get-tv-contents",
+        params={"type": "all", "mode": "internet", "options": "0"},
         timeout=20,
     )
+    resp.raise_for_status()
+    data = resp.json()
+
+    if isinstance(data, list):
+        return data
+    for key in ("contents", "items", "channels", "result", "data"):
+        if isinstance(data.get(key), list):
+            return data[key]
+    return []
 
 
-def resolve_url(mcc):
-    for ep in (
-        f"/android/rpc/get-tv-contents?type=all&mode=internet&options=1&mcc={mcc}",
-        f"/android/rpc/get-tv-contents?type=all&mode=internet&options=0&mcc={mcc}",
-    ):
-        try:
-            r = mw_get(ep)
-            if r.ok:
-                m = re.search(r"https?://[^\s\"']+\.m3u8[^\s\"']*", r.text)
-                if m:
-                    return m.group(0).replace("\\/", "/")
-        except Exception:
-            pass
-    return ""
-
-
-def download_icon(mcc, logo_url: str) -> str:
-    if not logo_url:
-        return ""
-    local_path = f"icons/{mcc}.png"
-    if os.path.exists(local_path) and os.path.getsize(local_path) > 0:
-        return local_path
+def resolve_url(session: requests.Session, mcc: int | str) -> str:
     try:
-        r = mw_get(logo_url)
-        if r.ok and r.content:
-            with open(local_path, "wb") as f:
-                f.write(r.content)
-            return local_path
-    except Exception:
-        pass
-    return ""
+        resp = session.get(
+            f"https://{MW_IP}/android/rpc/get-cdn-ticket",
+            params={"media_content_code": mcc},
+            timeout=10,
+        )
+        resp.raise_for_status()
+        data = resp.json()
+        return data.get("url", "")
+    except Exception as exc:
+        print(f"Failed to resolve mcc={mcc}: {exc}")
+        return ""
 
 
-data = mw_get("/android/rpc/get-tv-contents?type=all&mode=internet&options=0").json()
-channels = []
-m3u_lines = ["#EXTM3U"]
+def build_playlist(channels: list[dict]) -> str:
+    lines = ["#EXTM3U"]
+    for ch in channels:
+        url = ch.get("url", "")
+        if not url:
+            continue
+        name = ch.get("name", f"Channel {ch.get('media_content_code', '')}").strip()
+        logo = ch.get("logo_url", "")
+        number = ch.get("number", "")
+        attrs = []
+        if number != "":
+            attrs.append(f'tvg-chno="{number}"')
+        if logo:
+            attrs.append(f'tvg-logo="{logo}"')
+        attr_str = (" " + " ".join(attrs)) if attrs else ""
+        lines.append(f"#EXTINF:-1{attr_str},{name}")
+        lines.append(url)
+    return "\n".join(lines) + "\n"
 
-for ch in data.get("channels", []):
-    mcc = ch.get("media_content_code")
-    name = ch.get("name", f"Channel {ch.get('number', '')}")
-    stream_url = ch.get("url") or ch.get("stream_url") or ch.get("hls_url") or resolve_url(mcc)
-    if not stream_url:
-        continue
-    logo = download_icon(mcc, ch.get("logo_url", ""))
-    channels.append({
-        "number": ch.get("number"),
-        "name": name,
-        "slug": slugify(name),
-        "media_content_code": mcc,
-        "media_groups": ch.get("media_groups", ""),
-        "logo": logo,
-        "stream_url": stream_url,
-    })
-    m3u_lines.append(f'#EXTINF:-1 tvg-id="{mcc}",{name}')
-    m3u_lines.append(stream_url)
 
-now_iso = datetime.datetime.now(datetime.timezone.utc).isoformat()
-with open("channels.json", "w", encoding="utf-8") as f:
-    json.dump({"updated_at": now_iso, "channels": channels}, f, ensure_ascii=False, indent=2)
+def main() -> None:
+    cert_path, key_path, temp_files = get_cert_paths()
+    try:
+        session = make_session(cert_path, key_path)
+        raw_channels = get_tv_contents(session)
+        print(f"Fetched {len(raw_channels)} raw channels from get-tv-contents")
 
-with open("playlist.m3u", "w", encoding="utf-8") as f:
-    f.write("\n".join(m3u_lines) + "\n")
+        channels: list[dict] = []
+        for idx, item in enumerate(raw_channels, start=1):
+            mcc = item.get("media_content_code") or item.get("code") or item.get("id")
+            if not mcc:
+                continue
 
-print(f"Updated {len(channels)} channels at {now_iso}.")
+            name = (
+                item.get("name")
+                or item.get("title")
+                or item.get("caption")
+                or f"Channel {mcc}"
+            )
+            number = item.get("number") or item.get("lcn") or idx
+            logo = item.get("logo_url") or item.get("icon") or item.get("logo") or ""
+
+            stream_url = resolve_url(session, mcc)
+            channels.append(
+                {
+                    "number": number,
+                    "media_content_code": mcc,
+                    "name": name,
+                    "logo_url": logo,
+                    "url": stream_url,
+                }
+            )
+
+        payload = {
+            "updated_at": datetime.now(timezone.utc).isoformat(),
+            "count": len(channels),
+            "channels": channels,
+        }
+        CHANNELS_JSON.write_text(
+            json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+        )
+        PLAYLIST_M3U.write_text(build_playlist(channels), encoding="utf-8")
+
+        live_count = sum(1 for c in channels if c["url"])
+        print(
+            f"Wrote {len(channels)} channels ({live_count} with live URLs) to "
+            f"{CHANNELS_JSON} and {PLAYLIST_M3U}"
+        )
+    finally:
+        for path in temp_files:
+            try:
+                os.remove(path)
+            except OSError:
+                pass
+
+
+if __name__ == "__main__":
+    main()
