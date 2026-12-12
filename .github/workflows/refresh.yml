@@ -1,6 +1,11 @@
 name: Refresh CGC IPTV Tokens
 
 on:
+  # Run a fresh validation when this workflow itself changes on main.
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/refresh.yml"
   schedule:
     - cron: "0 * * * *" # Every hour
   workflow_dispatch:
