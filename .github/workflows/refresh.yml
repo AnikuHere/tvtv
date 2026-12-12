@@ -8,6 +8,11 @@ on:
 permissions:
   contents: write
 
+# Prevent two scheduled/manual refresh jobs from racing to push token files.
+concurrency:
+  group: cgc-token-refresh
+  cancel-in-progress: false
+
 jobs:
   refresh:
     runs-on: ubuntu-latest
@@ -29,23 +34,51 @@ jobs:
 
       - name: Run refresh.py
         env:
-          CGC_CERT_PEM: ${{ secrets.CGC_CERT_PEM }}
-          CGC_KEY_PEM: ${{ secrets.CGC_KEY_PEM }}
+          CGC_CERT_PEM: ${{ secrets.CGC_CERT }}
+          CGC_KEY_PEM: ${{ secrets.CGC_KEY }}
         run: python refresh.py
 
-      - name: Verify channels.json is not empty
+      - name: Verify channels.json and playlist
         run: |
-          python -c "import json; d=json.load(open('channels.json')); assert d.get('count', 0) > 0, 'channels.json is empty!'"
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          data = json.loads(Path("channels.json").read_text())
+          assert data.get("count", 0) > 0, "channels.json is empty!"
+          assert any(ch.get("url") for ch in data.get("channels", [])), "No live stream URLs were resolved!"
+          assert Path("playlist.m3u").read_text().startswith("#EXTM3U"), "playlist.m3u is invalid!"
+          PY
 
       - name: Commit and push updated playlists
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add channels.json playlist.m3u
-          if git diff --cached --quiet; then
-            echo "No changes to commit."
-            exit 0
-          fi
-          git commit -m "Refresh CGC stream tokens"
-          git pull --rebase origin main
-          git push origin main
+
+          # Keep this run's freshly generated files while moving onto the newest
+          # remote main. A concurrent commit may have landed after checkout.
+          cp channels.json /tmp/cgc-channels.json
+          cp playlist.m3u /tmp/cgc-playlist.m3u
+
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            git reset --hard origin/main
+            cp /tmp/cgc-channels.json channels.json
+            cp /tmp/cgc-playlist.m3u playlist.m3u
+            git add channels.json playlist.m3u
+
+            if git diff --cached --quiet; then
+              echo "No playlist changes to commit."
+              exit 0
+            fi
+
+            git commit -m "Refresh CGC stream tokens"
+            if git push origin HEAD:main; then
+              echo "Playlist refresh pushed successfully."
+              exit 0
+            fi
+
+            echo "Push raced with another update; retrying against latest main (attempt $attempt/5)."
+          done
+
+          echo "Could not push after 5 attempts."
+          exit 1
