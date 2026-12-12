@@ -1,35 +1,51 @@
-name: Refresh CGC Playlist
+name: Refresh CGC IPTV Tokens
 
 on:
   schedule:
-    - cron: "0 * * * *"  # Runs every 60 minutes
-  workflow_dispatch:     # Allows manual trigger anytime
+    - cron: "0 * * * *" # Every hour
+  workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  update:
+  refresh:
     runs-on: ubuntu-latest
+
     steps:
-      - uses: actions/checkout@v4
-
-      - uses: actions/setup-python@v5
+      - name: Checkout repository
+        uses: actions/checkout@v4
         with:
-          python-version: "3.12"
+          ref: main
+          fetch-depth: 0
 
-      - run: pip install requests urllib3
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
 
-      - name: Generate fresh playlist & icons
+      - name: Install dependencies
+        run: pip install requests urllib3
+
+      - name: Run refresh.py
         env:
-          CGC_CERT: ${{ secrets.CGC_CERT }}
-          CGC_KEY: ${{ secrets.CGC_KEY }}
-        run: python3 refresh.py
+          CGC_CERT_PEM: ${{ secrets.CGC_CERT_PEM }}
+          CGC_KEY_PEM: ${{ secrets.CGC_KEY_PEM }}
+        run: python refresh.py
 
-      - name: Commit updated files
+      - name: Verify channels.json is not empty
+        run: |
+          python -c "import json; d=json.load(open('channels.json')); assert d.get('count', 0) > 0, 'channels.json is empty!'"
+
+      - name: Commit and push updated playlists
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add channels.json playlist.m3u icons/
-          git diff --cached --quiet || git commit -m "Refresh CGC stream tokens"
-          git push
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add channels.json playlist.m3u
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "Refresh CGC stream tokens"
+          git pull --rebase origin main
+          git push origin main
