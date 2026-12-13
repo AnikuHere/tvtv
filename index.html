@@ -212,7 +212,13 @@
         const newUpdatedAt = data.updated_at || "";
         const changed = lastUpdatedAt !== newUpdatedAt;
 
-        allChannels = data.channels || [];
+        // refresh.py writes "url" and "logo_url"; normalize both current
+        // and older field names so playback and logos always use one shape.
+        allChannels = (data.channels || []).map((ch) => ({
+          ...ch,
+          stream_url: ch.stream_url || ch.url || "",
+          logo: ch.logo || ch.logo_url || ""
+        }));
         lastUpdatedAt = newUpdatedAt;
         const ts = newUpdatedAt ? new Date(newUpdatedAt).toLocaleTimeString() : "unknown";
         syncStatus.textContent = `Tokens updated: ${ts} · Auto-checking every 60s`;
@@ -245,48 +251,86 @@
         div.className = "ch" + (ch.media_content_code === activeCode ? " active" : "");
         div.innerHTML = `
           ${ch.logo ? `<img src="./${ch.logo}" loading="lazy" onerror="this.style.visibility='hidden'" />` : ""}
-          <div class="ch-meta">
-            <div class="ch-name">${ch.number ? `#${ch.number} ` : ""}${ch.name}</div>
-            <div class="ch-sub">ID: ${ch.media_content_code}</div>
-          </div>
-        `;
-        div.onclick = () => playStream(ch, false);
-        listEl.appendChild(div);
-      }
-    }
+          <div cl    let playbackGeneration = 0;
 
     function playStream(ch, isHotSwap = false) {
+      const generation = ++playbackGeneration;
       activeCode = ch.media_content_code;
-      activeStreamUrl = ch.stream_url;
-      nowTitle.textContent = ch.name;
+      activeStreamUrl = ch.stream_url || ch.url || "";
+      nowTitle.textContent = ch.name || "Unknown channel";
       nowMeta.textContent = `Channel #${ch.number ?? "-"} · Code ${ch.media_content_code}` +
         (isHotSwap ? " · Stream token refreshed" : "");
       render();
 
+      // Fully detach the previous source before attaching the new channel.
+      // This prevents an old HLS instance from continuing to feed the video.
       if (hls) {
         hls.destroy();
         hls = null;
       }
+      videoEl.pause();
+      videoEl.removeAttribute("src");
+      videoEl.load();
+
+      if (!activeStreamUrl) {
+        syncStatus.textContent = "This channel currently has no playable stream URL.";
+        return;
+      }
+
+      syncStatus.textContent = `Loading ${ch.name || "channel"}…`;
 
       if (Hls.isSupported()) {
-        hls = new Hls({
+        const instance = new Hls({
           enableWorker: true,
           lowLatencyMode: false,
+          backBufferLength: 30
         });
-        hls.on(Hls.Events.ERROR, (_, errData) => {
-          // If the token expires mid-stream (403/410), poll immediately for a newer channels.json
-          if (errData.fatal && errData.response && (errData.response.code === 403 || errData.response.code === 410)) {
-            loadChannels(true);
+        hls = instance;
+
+        instance.on(Hls.Events.MEDIA_ATTACHED, () => {
+          if (generation === playbackGeneration) {
+            instance.loadSource(activeStreamUrl);
           }
         });
-        hls.loadSource(ch.stream_url);
-        hls.attachMedia(videoEl);
-        hls.on(Hls.Events.MANIFEST_PARSED, () => {
-          videoEl.play().catch(() => {});
+
+        instance.on(Hls.Events.MANIFEST_PARSED, () => {
+          if (generation !== playbackGeneration) return;
+          syncStatus.textContent = `Playing: ${ch.name || "channel"}`;
+          videoEl.play().catch(() => {
+            syncStatus.textContent = "Stream loaded. Press Play to start.";
+          });
         });
+
+        instance.on(Hls.Events.ERROR, (_, errData) => {
+          if (generation !== playbackGeneration || !errData.fatal) return;
+          if (errData.type === Hls.ErrorTypes.NETWORK_ERROR) {
+            syncStatus.textContent = "Stream connection interrupted. Retrying…";
+            instance.startLoad();
+          } else if (errData.type === Hls.ErrorTypes.MEDIA_ERROR) {
+            syncStatus.textContent = "Recovering video playback…";
+            instance.recoverMediaError();
+          } else {
+            syncStatus.textContent = `Unable to play ${ch.name || "this channel"}.`;
+            instance.destroy();
+            if (hls === instance) hls = null;
+          }
+        });
+
+        instance.attachMedia(videoEl);
       } else if (videoEl.canPlayType("application/vnd.apple.mpegurl")) {
-        videoEl.src = ch.stream_url;
-        videoEl.play().catch(() => {});
+        videoEl.src = activeStreamUrl;
+        videoEl.load();
+        videoEl.play().then(() => {
+          if (generation === playbackGeneration) {
+            syncStatus.textContent = `Playing: ${ch.name || "channel"}`;
+          }
+        }).catch(() => {
+          if (generation === playbackGeneration) {
+            syncStatus.textContent = "Stream loaded. Press Play to start.";
+          }
+        });
+      } else {
+        syncStatus.textContent = "This browser does not support HLS playback.";
       }
     }
 
