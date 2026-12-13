@@ -251,7 +251,15 @@
         div.className = "ch" + (ch.media_content_code === activeCode ? " active" : "");
         div.innerHTML = `
           ${ch.logo ? `<img src="./${ch.logo}" loading="lazy" onerror="this.style.visibility='hidden'" />` : ""}
-          <div cl    let playbackGeneration = 0;
+          <div class="ch-meta">
+            <div class="ch-name">${ch.number ? `#${ch.number} ` : ""}${ch.name}</div>
+            <div class="ch-sub">ID: ${ch.media_content_code}</div>
+          </div>
+        `;
+        div.onclick = () => playStream(ch, false);
+        listEl.appendChild(div);
+      }
+    }
 
     let playbackGeneration = 0;
 
