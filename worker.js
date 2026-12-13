@@ -222,6 +222,23 @@ async function handleStream(request, env, url, channelId) {
     });
   }
 
+  // CGC may reject the proxied request while the signed source URL is still
+  // directly playable. Only callers that passed getAllowedCaller() reach this
+  // branch, so expose the original resource only to the approved domain family.
+  // A redirect keeps the existing HLS.js/native-HLS player request intact:
+  // the browser follows it and feeds the returned media into the same player.
+  if (upstream.status === 403) {
+    return new Response(null, {
+      status: 302,
+      headers: {
+        ...cors,
+        "Location": finalUrl.toString(),
+        "Cache-Control": "no-store",
+        "Referrer-Policy": "no-referrer"
+      }
+    });
+  }
+
   if (!upstream.ok && upstream.status !== 206) {
     return new Response("CGC upstream returned HTTP " + upstream.status + ".", {
       status: 502, headers: { ...cors, "Content-Type": "text/plain; charset=utf-8" }
