@@ -313,7 +313,10 @@
         instance.on(Hls.Events.ERROR, (_, errData) => {
           if (generation !== playbackGeneration || !errData.fatal) return;
           if (errData.type === Hls.ErrorTypes.NETWORK_ERROR) {
-            syncStatus.textContent = "Stream connection interrupted. Retrying…";
+            const httpCode = errData.response && errData.response.code
+              ? " (HTTP " + errData.response.code + ")"
+              : "";
+            syncStatus.textContent = "Stream connection interrupted" + httpCode + ". Retrying…";
             instance.startLoad();
           } else if (errData.type === Hls.ErrorTypes.MEDIA_ERROR) {
             syncStatus.textContent = "Recovering video playback…";
