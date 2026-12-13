@@ -145,14 +145,48 @@
   </main>
 
   <script>
-    // Only serve the player on the two approved first-party hostnames.
-    // Cloudflare Pages also sends a CSP frame-ancestors header (see _headers),
-    // which is the authoritative protection against third-party iframes.
-    const allowedHosts = new Set(["kinobaza.vip", "tv.kinobaza.vip"]);
-    if (!allowedHosts.has(window.location.hostname.toLowerCase())) {
-      document.documentElement.innerHTML = "";
-      document.body.innerHTML = "<main style='display:grid;place-items:center;min-height:100vh;background:#0f1115;color:#e8ecf1;font-family:system-ui;text-align:center;padding:24px'><h2>This player is only available on kinobaza.vip and tv.kinobaza.vip.</h2></main>";
-      throw new Error("Unapproved hosting domain");
+    // Allow the Kinobaza and Bazaa domain families, including their subdomains.
+    // The CSP in _headers enforces the same allowlist for iframe ancestors.
+    const allowedDomainRoots = ["kinobaza.vip", "bazaa.workers.dev"];
+
+    function isAllowedDomain(hostname) {
+      const host = String(hostname || "").toLowerCase().replace(/\.$/, "");
+      return allowedDomainRoots.some(
+        (root) => host === root || host.endsWith("." + root)
+      );
+    }
+
+    const hostingDomainAllowed = isAllowedDomain(window.location.hostname);
+    let embeddingDomainAllowed = true;
+    const isEmbedded = window.self !== window.top;
+
+    // Check the iframe parent when the browser provides its referrer.
+    // CSP remains the authoritative protection for iframe ancestors.
+    if (isEmbedded && document.referrer) {
+      try {
+        const embeddingHost = new URL(document.referrer).hostname;
+        embeddingDomainAllowed = isAllowedDomain(embeddingHost);
+      } catch {
+        embeddingDomainAllowed = false;
+      }
+    }
+
+    if (!hostingDomainAllowed || !embeddingDomainAllowed) {
+      document.body.innerHTML = [
+        '<main style="min-height:100vh;display:flex;align-items:center;justify-content:center;padding:28px;background:#0b0d12;color:#f5f7fb;font-family:system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;text-align:center">',
+        '<section style="width:min(100%,620px);display:flex;flex-direction:column;align-items:center;gap:20px">',
+        '<svg role="img" aria-label="STOP" viewBox="0 0 200 200" width="142" height="142" style="filter:drop-shadow(0 10px 24px #0008)">',
+        '<polygon points="62,5 138,5 195,62 195,138 138,195 62,195 5,138 5,62" fill="#e32636" stroke="#fff" stroke-width="8"></polygon>',
+        '<text x="100" y="113" text-anchor="middle" font-size="43" font-weight="900" font-family="Arial,sans-serif" fill="#fff">STOP</text>',
+        '</svg>',
+        '<div style="display:flex;flex-direction:column;gap:12px;line-height:1.65">',
+        '<p lang="ka" style="margin:0;font-size:clamp(17px,3vw,21px);font-weight:650">ამ არხის საყურებლად, გთხოვთ დააჭირეთ დაბლა, ან გადადით ვებსაიტზე: tv.kinobaza.vip</p>',
+        '<p lang="en" style="margin:0;color:#c1c8d4;font-size:clamp(15px,2.6vw,18px)">To watch this television channel, please click the button below or go to the website tv.kinobaza.vip</p>',
+        '</div>',
+        '<a href="https://tv.kinobaza.vip" target="_top" rel="noopener" style="display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 25px;border-radius:12px;background:#e32636;color:#fff;text-decoration:none;font-weight:750">Open tv.kinobaza.vip</a>',
+        '</section></main>'
+      ].join("");
+      throw new Error("Player accessed from an unapproved domain");
     }
 
     let allChannels = [];
