@@ -2,7 +2,7 @@ const ALLOWED_DOMAIN_ROOTS = ["kinobaza.vip", "bazaa.workers.dev"];
 const UPSTREAM_HOST = "cdn2.cgctv.cgc.ge";
 
 function isAllowedHost(hostname) {
-  const host = String(hostname || "").toLowerCase().replace(/\\.$/, "");
+  const host = String(hostname || "").toLowerCase().replace(/\.$/, "");
   return ALLOWED_DOMAIN_ROOTS.some(
     (root) => host === root || host.endsWith("." + root)
   );
@@ -77,19 +77,19 @@ function rewritePlaylist(text, baseUrl, baseDirectory, requestUrl, channelId) {
     return makeProxyUrl(requestUrl, channelId, target.toString());
   };
 
-  return text.split(/\\r?\\n/).map((line) => {
+  return text.split(/\r?\n/).map((line) => {
     const trimmed = line.trim();
     if (!trimmed) return line;
 
     if (trimmed.startsWith("#")) {
       return line.replace(/URI="([^"]+)"/g, (match, uri) => {
-        if (!/^https?:\\/\\//i.test(uri) && !uri.startsWith("/")) return match;
+        if (!/^https?:\/\//i.test(uri) && !uri.startsWith("/")) return match;
         return 'URI="' + rewrite(uri) + '"';
       });
     }
 
     return rewrite(trimmed);
-  }).join("\\n");
+  }).join("\n");
 }
 
 async function getChannels(env, requestUrl) {
@@ -122,7 +122,7 @@ async function handleStream(request, env, url, channelId) {
   if (request.method !== "GET" && request.method !== "HEAD") {
     return new Response("Method not allowed.", { status: 405, headers: cors });
   }
-  if (!/^\\d+$/.test(channelId)) {
+  if (!/^\d+$/.test(channelId)) {
     return new Response("Unknown channel.", { status: 404, headers: cors });
   }
 
@@ -203,7 +203,7 @@ async function handleStream(request, env, url, channelId) {
   }
 
   const contentType = upstream.headers.get("Content-Type") || "";
-  const isPlaylist = /\\.m3u8(?:$|\\?)/i.test(finalUrl.pathname) ||
+  const isPlaylist = /\.m3u8(?:$|\?)/i.test(finalUrl.pathname) ||
     /mpegurl/i.test(contentType);
 
   if (isPlaylist && request.method !== "HEAD") {
@@ -241,7 +241,7 @@ async function handleStream(request, env, url, channelId) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
-    const match = url.pathname.match(/^\\/stream\\/(\\d+)\\/?$/);
+    const match = url.pathname.match(/^\/stream\/(\d+)\/?$/);
     if (match) return handleStream(request, env, url, match[1]);
     return env.ASSETS.fetch(request);
   }
