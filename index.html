@@ -253,6 +253,8 @@
           ${ch.logo ? `<img src="./${ch.logo}" loading="lazy" onerror="this.style.visibility='hidden'" />` : ""}
           <div cl    let playbackGeneration = 0;
 
+    let playbackGeneration = 0;
+
     function playStream(ch, isHotSwap = false) {
       const generation = ++playbackGeneration;
       activeCode = ch.media_content_code;
@@ -263,7 +265,6 @@
       render();
 
       // Fully detach the previous source before attaching the new channel.
-      // This prevents an old HLS instance from continuing to feed the video.
       if (hls) {
         hls.destroy();
         hls = null;
