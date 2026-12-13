@@ -1,3 +1,4 @@
 /*
-  Content-Security-Policy: frame-ancestors https://kinobaza.vip https://tv.kinobaza.vip
+  # Allow same-origin embedding plus the Kinobaza website and its TV subdomain.
+  Content-Security-Policy: frame-ancestors 'self' https://kinobaza.vip https://tv.kinobaza.vip
   X-Content-Type-Options: nosniff
