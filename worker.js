@@ -1,5 +1,6 @@
 const ALLOWED_DOMAIN_ROOTS = ["kinobaza.vip", "bazaa.workers.dev"];
 const UPSTREAM_HOST = "cdn2.cgctv.cgc.ge";
+const CGC_USER_AGENT = "Dalvik/2.1.0 (Linux; U; Android 11; waydroid_x86_64)";
 
 function isAllowedHost(hostname) {
   const host = String(hostname || "").toLowerCase().replace(/\.$/, "");
@@ -8,9 +9,11 @@ function isAllowedHost(hostname) {
   );
 }
 
-function getAllowedCaller(request) {
+function getAllowedCaller(request, requestUrl) {
   const originHeader = request.headers.get("Origin");
   const refererHeader = request.headers.get("Referer");
+  const fetchSite = request.headers.get("Sec-Fetch-Site");
+  const fetchDest = request.headers.get("Sec-Fetch-Dest");
   let caller = null;
 
   if (originHeader) {
@@ -26,37 +29,55 @@ function getAllowedCaller(request) {
     try {
       const referer = new URL(refererHeader);
       if (referer.protocol !== "https:" || !isAllowedHost(referer.hostname)) return null;
-      if (caller && caller.origin !== referer.origin) {
-        // Both must independently belong to an allowed first-party domain.
-        // Different allowed subdomains are fine.
-      }
       if (!caller) caller = referer;
     } catch {
       return null;
     }
   }
 
-  return caller;
+  // Same-origin browser media requests may omit Origin on GET requests.
+  // Fetch Metadata still confirms that the request originated on this host.
+  if (!caller && fetchSite === "same-origin" && isAllowedHost(requestUrl.hostname)) {
+    caller = requestUrl;
+  }
+
+  // Permit a person opening /stream/{id} directly in their browser.
+  // Cross-site media/embed requests do not have this document-navigation marker.
+  const directNavigation = !caller &&
+    fetchSite === "none" &&
+    fetchDest === "document" &&
+    isAllowedHost(requestUrl.hostname);
+
+  if (!caller && directNavigation) caller = requestUrl;
+  if (!caller) return null;
+
+  return { url: caller, directNavigation };
 }
 
 function corsHeaders(caller) {
   return {
-    "Access-Control-Allow-Origin": caller.origin,
+    "Access-Control-Allow-Origin": caller.url.origin,
     "Access-Control-Allow-Methods": "GET, HEAD, OPTIONS",
     "Access-Control-Allow-Headers": "Range, Content-Type",
     "Access-Control-Expose-Headers": "Accept-Ranges, Content-Length, Content-Range",
-    "Vary": "Origin, Referer",
+    "Vary": "Origin, Referer, Sec-Fetch-Site",
     "Cross-Origin-Resource-Policy": "cross-origin",
     "Cache-Control": "no-store"
   };
 }
 
-function isSafeUpstream(url, baseUrl, baseDirectory) {
+function getTicketPrefix(baseUrl) {
+  const match = baseUrl.pathname.match(/^\/secure\/[^/]+\/[^/]+\/[^/]+\//);
+  return match ? match[0] : null;
+}
+
+function isSafeUpstream(url, ticketPrefix) {
   return (
     (url.protocol === "http:" || url.protocol === "https:") &&
     url.hostname === UPSTREAM_HOST &&
     url.port === "" &&
-    url.pathname.startsWith(baseDirectory) &&
+    ticketPrefix !== null &&
+    url.pathname.startsWith(ticketPrefix) &&
     url.username === "" &&
     url.password === ""
   );
@@ -68,11 +89,11 @@ function makeProxyUrl(requestUrl, channelId, upstreamUrl) {
   return proxy.toString();
 }
 
-function rewritePlaylist(text, baseUrl, baseDirectory, requestUrl, channelId) {
+function rewritePlaylist(text, baseUrl, ticketPrefix, requestUrl, channelId) {
   const rewrite = (rawUri) => {
     const target = new URL(rawUri, baseUrl);
-    if (!isSafeUpstream(target, baseUrl, baseDirectory)) {
-      throw new Error("Playlist referenced a URL outside the channel stream directory.");
+    if (!isSafeUpstream(target, ticketPrefix)) {
+      throw new Error("Playlist referenced a URL outside the channel ticket.");
     }
     return makeProxyUrl(requestUrl, channelId, target.toString());
   };
@@ -82,8 +103,9 @@ function rewritePlaylist(text, baseUrl, baseDirectory, requestUrl, channelId) {
     if (!trimmed) return line;
 
     if (trimmed.startsWith("#")) {
+      // Key, map, and media URI attributes are often relative paths too.
       return line.replace(/URI="([^"]+)"/g, (match, uri) => {
-        if (!/^https?:\/\//i.test(uri) && !uri.startsWith("/")) return match;
+        if (/^(data:|skd:)/i.test(uri)) return match;
         return 'URI="' + rewrite(uri) + '"';
       });
     }
@@ -107,7 +129,7 @@ async function handleStream(request, env, url, channelId) {
     return new Response("Forbidden: this stream endpoint is not enabled on this host.", { status: 403 });
   }
 
-  const caller = getAllowedCaller(request);
+  const caller = getAllowedCaller(request, url);
   if (!caller) {
     return new Response("Forbidden: stream requests are only accepted from Kinobaza/Bazaa domains.", {
       status: 403,
@@ -133,8 +155,6 @@ async function handleStream(request, env, url, channelId) {
     return new Response("Channel list unavailable.", { status: 503, headers: cors });
   }
 
-  // media_content_code is the primary ID. This makes /stream/22 Setanta Sports 1
-  // even though that channel's display number is 23.
   const channel = channels.find((item) => String(item.media_content_code) === channelId)
     || channels.find((item) => String(item.number) === channelId);
 
@@ -150,10 +170,10 @@ async function handleStream(request, env, url, channelId) {
     return new Response("Invalid stream URL.", { status: 502, headers: cors });
   }
 
-  const baseDirectory = baseUrl.pathname.slice(0, baseUrl.pathname.lastIndexOf("/") + 1);
+  const ticketPrefix = getTicketPrefix(baseUrl);
   if (baseUrl.hostname !== UPSTREAM_HOST ||
       (baseUrl.protocol !== "http:" && baseUrl.protocol !== "https:") ||
-      !baseUrl.pathname.startsWith("/secure/")) {
+      !ticketPrefix) {
     return new Response("This channel's source is not supported by the stream proxy.", {
       status: 502, headers: cors
     });
@@ -167,14 +187,14 @@ async function handleStream(request, env, url, channelId) {
     } catch {
       return new Response("Invalid stream resource.", { status: 400, headers: cors });
     }
-    if (!isSafeUpstream(upstreamUrl, baseUrl, baseDirectory)) {
+    if (!isSafeUpstream(upstreamUrl, ticketPrefix)) {
       return new Response("Forbidden stream resource.", { status: 403, headers: cors });
     }
   }
 
   const upstreamHeaders = new Headers({
     "Accept": request.headers.get("Accept") || "*/*",
-    "User-Agent": "Mozilla/5.0 (compatible; CGCStreamProxy/1.0)"
+    "User-Agent": CGC_USER_AGENT
   });
   const range = request.headers.get("Range");
   if (range) upstreamHeaders.set("Range", range);
@@ -196,9 +216,15 @@ async function handleStream(request, env, url, channelId) {
   } catch {
     return new Response("Invalid upstream response.", { status: 502, headers: cors });
   }
-  if (!isSafeUpstream(finalUrl, baseUrl, baseDirectory)) {
-    return new Response("Upstream redirected outside the approved stream directory.", {
+  if (!isSafeUpstream(finalUrl, ticketPrefix)) {
+    return new Response("Upstream redirected outside the approved channel ticket.", {
       status: 502, headers: cors
+    });
+  }
+
+  if (!upstream.ok && upstream.status !== 206) {
+    return new Response("CGC upstream returned HTTP " + upstream.status + ".", {
+      status: 502, headers: { ...cors, "Content-Type": "text/plain; charset=utf-8" }
     });
   }
 
@@ -210,9 +236,9 @@ async function handleStream(request, env, url, channelId) {
     const body = await upstream.text();
     let rewritten;
     try {
-      rewritten = rewritePlaylist(body, finalUrl, baseDirectory, url, channelId);
-    } catch {
-      return new Response("The upstream playlist contains an unsupported resource URL.", {
+      rewritten = rewritePlaylist(body, finalUrl, ticketPrefix, url, channelId);
+    } catch (error) {
+      return new Response("The upstream playlist contains an unsupported resource URL: " + error.message, {
         status: 502, headers: cors
       });
     }
@@ -227,7 +253,7 @@ async function handleStream(request, env, url, channelId) {
   }
 
   const headers = new Headers(cors);
-  for (const name of ["Content-Type", "Content-Range", "Accept-Ranges", "Last-Modified", "ETag"]) {
+  for (const name of ["Content-Type", "Content-Range", "Content-Length", "Accept-Ranges", "Last-Modified", "ETag"]) {
     const value = upstream.headers.get(name);
     if (value) headers.set(name, value);
   }
@@ -241,8 +267,16 @@ async function handleStream(request, env, url, channelId) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+
+    // Visiting /stream/ directly should open the website, not the protected
+    // per-channel media handler.
+    if (url.pathname === "/stream" || url.pathname === "/stream/") {
+      return env.ASSETS.fetch(new Request(new URL("/", url), request));
+    }
+
     const match = url.pathname.match(/^\/stream\/(\d+)\/?$/);
     if (match) return handleStream(request, env, url, match[1]);
+
     return env.ASSETS.fetch(request);
   }
 };
