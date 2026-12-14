@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="referrer" content="no-referrer" />
   <title>CGC TV</title>
   <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
   <style>
@@ -13,6 +14,7 @@
       --text: #e8ecf1;
       --muted: #8b95a7;
       --accent: #3b82f6;
+      --danger: #ef4444;
     }
     * { box-sizing: border-box; }
     body {
@@ -100,12 +102,71 @@
       gap: 12px;
       overflow: hidden;
     }
-    video {
-      width: 100%;
+    .player-wrap {
+      position: relative;
       flex: 1;
+      display: flex;
       background: #000;
       border-radius: 10px;
+      overflow: hidden;
       max-height: 75vh;
+      min-height: 240px;
+    }
+    video {
+      width: 100%;
+      height: 100%;
+      background: #000;
+    }
+    .overlay {
+      position: absolute;
+      inset: 0;
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: 12px;
+      padding: 24px;
+      background: rgba(15, 17, 21, 0.92);
+    }
+    .overlay.show { display: flex; }
+    .overlay h2 {
+      margin: 0;
+      font-size: 17px;
+    }
+    .overlay p {
+      margin: 0;
+      font-size: 13px;
+      color: var(--muted);
+      max-width: 460px;
+      line-height: 1.5;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      justify-content: center;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 7px 11px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 12px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .btn:hover { background: #232834; }
+    .btn.primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
     }
     .info {
       background: var(--panel);
@@ -122,6 +183,7 @@
       font-size: 12px;
       color: var(--muted);
     }
+    .status.err { color: var(--danger); }
   </style>
 </head>
 <body>
@@ -134,11 +196,30 @@
   </aside>
 
   <main>
-    <video id="video" controls autoplay playsinline></video>
+    <div class="player-wrap">
+      <video id="video" controls autoplay playsinline></video>
+      <div id="fallback" class="overlay">
+        <h2 id="fbTitle">External player recommended</h2>
+        <p id="fbMsg"></p>
+        <div class="actions">
+          <a id="fbVlc" class="btn primary" href="#">Open in VLC</a>
+          <a id="fbMpv" class="btn" href="#">Open in mpv</a>
+          <a id="fbAndroid" class="btn" href="#">Android Player</a>
+          <button id="fbCopy" class="btn" type="button">Copy URL</button>
+        </div>
+      </div>
+    </div>
+
     <div class="info">
       <div>
         <strong id="nowTitle">Select a channel</strong>
         <div id="nowMeta" class="ch-sub"></div>
+      </div>
+      <div class="actions" id="barActions" style="display:none;">
+        <a id="barVlc" class="btn" href="#">VLC</a>
+        <a id="barMpv" class="btn" href="#">mpv</a>
+        <a id="barAndroid" class="btn" href="#">Android</a>
+        <button id="barCopy" class="btn" type="button">Copy URL</button>
       </div>
       <div class="status" id="syncStatus">Auto-sync: every 60s</div>
     </div>
@@ -146,7 +227,6 @@
 
   <script>
     // Allow the Kinobaza and Bazaa domain families, including their subdomains.
-    // The CSP in _headers enforces the same allowlist for iframe ancestors.
     const allowedDomainRoots = ["kinobaza.vip", "bazaa.workers.dev"];
 
     function isAllowedDomain(hostname) {
@@ -160,8 +240,6 @@
     let embeddingDomainAllowed = true;
     const isEmbedded = window.self !== window.top;
 
-    // Check the iframe parent when the browser provides its referrer.
-    // CSP remains the authoritative protection for iframe ancestors.
     if (isEmbedded && document.referrer) {
       try {
         const embeddingHost = new URL(document.referrer).hostname;
@@ -183,7 +261,7 @@
         '<p lang="ka" style="margin:0;font-size:clamp(17px,3vw,21px);font-weight:650">ამ არხის საყურებლად, გთხოვთ დააჭირეთ დაბლა, ან გადადით ვებსაიტზე: tv.kinobaza.vip</p>',
         '<p lang="en" style="margin:0;color:#c1c8d4;font-size:clamp(15px,2.6vw,18px)">To watch this television channel, please click the button below or go to the website tv.kinobaza.vip</p>',
         '</div>',
-        '<a href="https://tv.kinobaza.vip" target="_top" rel="noopener" style="display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 25px;border-radius:12px;background:#e32636;color:#fff;text-decoration:none;font-weight:750">Open tv.kinobaza.vip</a>',
+        '<a href="http://tv.kinobaza.vip" target="_top" rel="noopener" style="display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 25px;border-radius:12px;background:#e32636;color:#fff;text-decoration:none;font-weight:750">Open tv.kinobaza.vip</a>',
         '</section></main>'
       ].join("");
       throw new Error("Player accessed from an unapproved domain");
@@ -194,6 +272,8 @@
     let activeStreamUrl = null;
     let lastUpdatedAt = null;
     let hls = null;
+    let videoCheckTimer = null;
+    let playbackGeneration = 0;
 
     const listEl = document.getElementById("list");
     const searchEl = document.getElementById("search");
@@ -202,48 +282,102 @@
     const nowMeta = document.getElementById("nowMeta");
     const syncStatus = document.getElementById("syncStatus");
 
+    const fallbackEl = document.getElementById("fallback");
+    const fbTitle = document.getElementById("fbTitle");
+    const fbMsg = document.getElementById("fbMsg");
+    const barActions = document.getElementById("barActions");
+
+    const vlcLinks = [document.getElementById("fbVlc"), document.getElementById("barVlc")];
+    const mpvLinks = [document.getElementById("fbMpv"), document.getElementById("barMpv")];
+    const androidLinks = [document.getElementById("fbAndroid"), document.getElementById("barAndroid")];
+    const copyBtns = [document.getElementById("fbCopy"), document.getElementById("barCopy")];
+
+    function toHttp(url) {
+      // Avoid CGC's invalid HTTPS certificate in browsers
+      return String(url || "").replace(/^https:\/\//i, "http://");
+    }
+
+    function toAndroidIntent(url) {
+      const clean = url.replace(/^https?:\/\//i, "");
+      const scheme = url.startsWith("https://") ? "https" : "http";
+      return `intent://${clean}#Intent;scheme=${scheme};type=application/x-mpegURL;end`;
+    }
+
+    function setStatus(text, isError = false) {
+      syncStatus.textContent = text;
+      syncStatus.className = isError ? "status err" : "status";
+    }
+
+    function showFallback(title, message) {
+      fbTitle.textContent = title;
+      fbMsg.textContent = message;
+      fallbackEl.classList.add("show");
+    }
+
+    function hideFallback() {
+      fallbackEl.classList.remove("show");
+    }
+
+    function updateExternalLinks(url) {
+      if (!url) {
+        barActions.style.display = "none";
+        return;
+      }
+      barActions.style.display = "flex";
+      vlcLinks.forEach((a) => (a.href = `vlc://${url}`));
+      mpvLinks.forEach((a) => (a.href = `mpv://${url}`));
+      androidLinks.forEach((a) => (a.href = toAndroidIntent(url)));
+      copyBtns.forEach((btn) => {
+        btn.onclick = async () => {
+          try {
+            await navigator.clipboard.writeText(url);
+            btn.textContent = "Copied!";
+            setTimeout(() => (btn.textContent = "Copy URL"), 1400);
+          } catch {
+            prompt("Copy stream URL:", url);
+          }
+        };
+      });
+    }
+
     async function loadChannels(silent = false) {
       if (!silent) listEl.textContent = "Loading channels...";
       try {
-        // Cache-busting query string guarantees the latest committed channels.json
         const res = await fetch(`./channels.json?t=${Date.now()}`, { cache: "no-store" });
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const data = await res.json();
         const newUpdatedAt = data.updated_at || "";
         const changed = lastUpdatedAt !== newUpdatedAt;
 
-        // refresh.py writes "url" and "logo_url"; normalize both current
-        // and older field names so playback and logos always use one shape.
         allChannels = (data.channels || []).map((ch) => ({
           ...ch,
-          stream_url: ch.stream_url || ch.url || "",
+          stream_url: toHttp(ch.stream_url || ch.url || ""),
           logo: ch.logo || ch.logo_url || ""
         }));
         lastUpdatedAt = newUpdatedAt;
         const ts = newUpdatedAt ? new Date(newUpdatedAt).toLocaleTimeString() : "unknown";
-        syncStatus.textContent = `Tokens updated: ${ts} · Auto-checking every 60s`;
+        setStatus(`Tokens updated: ${ts} · Auto-checking every 60s`);
 
         render();
 
-        // If a channel is currently playing and its signed URL changed, swap it seamlessly
         if (activeCode !== null) {
-          const updatedCh = allChannels.find(c => c.media_content_code === activeCode);
+          const updatedCh = allChannels.find((c) => c.media_content_code === activeCode);
           if (updatedCh && updatedCh.stream_url && updatedCh.stream_url !== activeStreamUrl) {
             playStream(updatedCh, true);
           } else if (changed && !silent) {
-            syncStatus.textContent += " (up to date)";
+            setStatus(`Tokens updated: ${ts} · Auto-checking every 60s (up to date)`);
           }
         }
       } catch (err) {
         if (!silent) listEl.textContent = `Failed to load channels.json: ${err.message}`;
-        syncStatus.textContent = `Sync error: ${err.message}`;
+        setStatus(`Sync error: ${err.message}`, true);
       }
     }
 
     function render() {
       const q = searchEl.value.trim().toLowerCase();
       const filtered = allChannels.filter(
-        ch => ch.name.toLowerCase().includes(q) || String(ch.number || "").includes(q)
+        (ch) => ch.name.toLowerCase().includes(q) || String(ch.number || "").includes(q)
       );
       listEl.innerHTML = "";
       for (const ch of filtered) {
@@ -261,18 +395,11 @@
       }
     }
 
-    let playbackGeneration = 0;
-
-    function playStream(ch, isHotSwap = false) {
-      const generation = ++playbackGeneration;
-      activeCode = ch.media_content_code;
-      activeStreamUrl = ch.stream_url || ch.url || "";
-      nowTitle.textContent = ch.name || "Unknown channel";
-      nowMeta.textContent = `Channel #${ch.number ?? "-"} · Code ${ch.media_content_code}` +
-        (isHotSwap ? " · Stream token refreshed" : "");
-      render();
-
-      // Fully detach the previous source before attaching the new channel.
+    function stopCurrentPlayback() {
+      if (videoCheckTimer) {
+        clearTimeout(videoCheckTimer);
+        videoCheckTimer = null;
+      }
       if (hls) {
         hls.destroy();
         hls = null;
@@ -280,19 +407,49 @@
       videoEl.pause();
       videoEl.removeAttribute("src");
       videoEl.load();
+    }
+
+    function playStream(ch, isHotSwap = false) {
+      const generation = ++playbackGeneration;
+      activeCode = ch.media_content_code;
+      activeStreamUrl = toHttp(ch.stream_url || ch.url || "");
+      nowTitle.textContent = ch.name || "Unknown channel";
+      nowMeta.textContent =
+        `Channel #${ch.number ?? "-"} · Code ${ch.media_content_code}` +
+        (isHotSwap ? " · Stream token refreshed" : "");
+
+      hideFallback();
+      updateExternalLinks(activeStreamUrl);
+      render();
+      stopCurrentPlayback();
 
       if (!activeStreamUrl) {
-        syncStatus.textContent = "This channel currently has no playable stream URL.";
+        setStatus("This channel currently has no playable stream URL.", true);
         return;
       }
 
-      syncStatus.textContent = `Loading ${ch.name || "channel"}…`;
+      // Mixed content warning when hosted over HTTPS
+      if (window.location.protocol === "https:" && activeStreamUrl.startsWith("http://")) {
+        showFallback(
+          "HTTPS page blocked HTTP stream",
+          "Open this site over plain http:// so the browser can connect directly to CGC's HTTP CDN from your IP, or launch the stream in VLC / mpv."
+        );
+        setStatus("Blocked by Mixed Content (HTTPS → HTTP)", true);
+        return;
+      }
 
-      if (Hls.isSupported()) {
+      setStatus(`Loading ${ch.name || "channel"}…`);
+
+      if (window.Hls && Hls.isSupported()) {
         const instance = new Hls({
           enableWorker: true,
           lowLatencyMode: false,
-          backBufferLength: 30
+          backBufferLength: 30,
+          maxBufferLength: 15,
+          maxMaxBufferLength: 30,
+          xhrSetup(xhr) {
+            xhr.withCredentials = false;
+          }
         });
         hls = instance;
 
@@ -304,25 +461,51 @@
 
         instance.on(Hls.Events.MANIFEST_PARSED, () => {
           if (generation !== playbackGeneration) return;
-          syncStatus.textContent = `Playing: ${ch.name || "channel"}`;
+          setStatus(`Playing: ${ch.name || "channel"} (direct HTTP)`);
           videoEl.play().catch(() => {
-            syncStatus.textContent = "Stream loaded. Press Play to start.";
+            setStatus("Stream loaded. Press Play to start.");
           });
+
+          // Detect HEVC (H.265) audio-only playback in browsers without HEVC decoding
+          videoCheckTimer = setTimeout(() => {
+            if (generation === playbackGeneration && videoEl.videoWidth === 0) {
+              showFallback(
+                "HEVC (H.265) stream detected",
+                "This browser can't decode the video track directly (audio may still play). Open this channel in VLC, mpv, or an Android player."
+              );
+              setStatus("No video track decoded — use VLC / mpv", true);
+            }
+          }, 4500);
         });
 
         instance.on(Hls.Events.ERROR, (_, errData) => {
           if (generation !== playbackGeneration || !errData.fatal) return;
+          const httpCode = errData.response && errData.response.code;
+
+          if (httpCode === 403) {
+            showFallback(
+              "HTTP 403 Forbidden from CGC",
+              "The stream token expired or your current IP is outside CGC's network. Click ↻ to check for new tokens, or try on home Wi-Fi."
+            );
+            setStatus("CGC upstream returned HTTP 403", true);
+            instance.destroy();
+            if (hls === instance) hls = null;
+            return;
+          }
+
           if (errData.type === Hls.ErrorTypes.NETWORK_ERROR) {
-            const httpCode = errData.response && errData.response.code
-              ? " (HTTP " + errData.response.code + ")"
-              : "";
-            syncStatus.textContent = "Stream connection interrupted" + httpCode + ". Retrying…";
+            const label = httpCode ? ` (HTTP ${httpCode})` : "";
+            setStatus(`Stream connection interrupted${label}. Retrying…`, true);
             instance.startLoad();
           } else if (errData.type === Hls.ErrorTypes.MEDIA_ERROR) {
-            syncStatus.textContent = "Recovering video playback…";
+            setStatus("Recovering video playback…");
             instance.recoverMediaError();
           } else {
-            syncStatus.textContent = `Unable to play ${ch.name || "this channel"}.`;
+            showFallback(
+              "Unable to play in browser",
+              "Try opening this channel directly in VLC, mpv, or an Android video player."
+            );
+            setStatus(`Unable to play ${ch.name || "this channel"}.`, true);
             instance.destroy();
             if (hls === instance) hls = null;
           }
@@ -334,22 +517,25 @@
         videoEl.load();
         videoEl.play().then(() => {
           if (generation === playbackGeneration) {
-            syncStatus.textContent = `Playing: ${ch.name || "channel"}`;
+            setStatus(`Playing: ${ch.name || "channel"}`);
           }
         }).catch(() => {
           if (generation === playbackGeneration) {
-            syncStatus.textContent = "Stream loaded. Press Play to start.";
+            setStatus("Stream loaded. Press Play to start.");
           }
         });
       } else {
-        syncStatus.textContent = "This browser does not support HLS playback.";
+        showFallback(
+          "HLS not supported",
+          "This browser does not support HLS playback. Open the stream in VLC, mpv, or an Android player."
+        );
+        setStatus("This browser does not support HLS playback.", true);
       }
     }
 
     searchEl.oninput = render;
     document.getElementById("refresh").onclick = () => loadChannels(true);
 
-    // Initial load + silent background polling every 60 seconds (no page refresh needed)
     loadChannels(false);
     setInterval(() => loadChannels(true), 60_000);
   </script>
