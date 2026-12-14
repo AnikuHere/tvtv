@@ -226,6 +226,10 @@
   </main>
 
   <script>
+    // Cloudflare Tunnel URL pointing to ~/cgc_proxy.py (no trailing slash).
+    // Set to "" if you ever want direct plain-HTTP playback on CGC Wi-Fi only.
+    const PROXY_BASE = "https://proxy.kinobaza.vip";
+
     // Allow the Kinobaza and Bazaa domain families, including their subdomains.
     const allowedDomainRoots = ["kinobaza.vip", "bazaa.workers.dev"];
 
@@ -261,7 +265,7 @@
         '<p lang="ka" style="margin:0;font-size:clamp(17px,3vw,21px);font-weight:650">ამ არხის საყურებლად, გთხოვთ დააჭირეთ დაბლა, ან გადადით ვებსაიტზე: tv.kinobaza.vip</p>',
         '<p lang="en" style="margin:0;color:#c1c8d4;font-size:clamp(15px,2.6vw,18px)">To watch this television channel, please click the button below or go to the website tv.kinobaza.vip</p>',
         '</div>',
-        '<a href="http://tv.kinobaza.vip" target="_top" rel="noopener" style="display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 25px;border-radius:12px;background:#e32636;color:#fff;text-decoration:none;font-weight:750">Open tv.kinobaza.vip</a>',
+        '<a href="https://tv.kinobaza.vip" target="_top" rel="noopener" style="display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 25px;border-radius:12px;background:#e32636;color:#fff;text-decoration:none;font-weight:750">Open tv.kinobaza.vip</a>',
         '</section></main>'
       ].join("");
       throw new Error("Player accessed from an unapproved domain");
@@ -293,8 +297,13 @@
     const copyBtns = [document.getElementById("fbCopy"), document.getElementById("barCopy")];
 
     function toHttp(url) {
-      // Avoid CGC's invalid HTTPS certificate in browsers
       return String(url || "").replace(/^https:\/\//i, "http://");
+    }
+
+    function toPlayableUrl(url) {
+      const raw = toHttp(url);
+      if (!PROXY_BASE) return raw;
+      return `${PROXY_BASE}/proxy?url=${encodeURIComponent(raw)}`;
     }
 
     function toAndroidIntent(url) {
@@ -318,23 +327,23 @@
       fallbackEl.classList.remove("show");
     }
 
-    function updateExternalLinks(url) {
-      if (!url) {
+    function updateExternalLinks(rawUrl) {
+      if (!rawUrl) {
         barActions.style.display = "none";
         return;
       }
       barActions.style.display = "flex";
-      vlcLinks.forEach((a) => (a.href = `vlc://${url}`));
-      mpvLinks.forEach((a) => (a.href = `mpv://${url}`));
-      androidLinks.forEach((a) => (a.href = toAndroidIntent(url)));
+      vlcLinks.forEach((a) => (a.href = `vlc://${rawUrl}`));
+      mpvLinks.forEach((a) => (a.href = `mpv://${rawUrl}`));
+      androidLinks.forEach((a) => (a.href = toAndroidIntent(rawUrl)));
       copyBtns.forEach((btn) => {
         btn.onclick = async () => {
           try {
-            await navigator.clipboard.writeText(url);
+            await navigator.clipboard.writeText(rawUrl);
             btn.textContent = "Copied!";
             setTimeout(() => (btn.textContent = "Copy URL"), 1400);
           } catch {
-            prompt("Copy stream URL:", url);
+            prompt("Copy stream URL:", rawUrl);
           }
         };
       });
@@ -413,6 +422,8 @@
       const generation = ++playbackGeneration;
       activeCode = ch.media_content_code;
       activeStreamUrl = toHttp(ch.stream_url || ch.url || "");
+      const mediaUrl = toPlayableUrl(activeStreamUrl);
+
       nowTitle.textContent = ch.name || "Unknown channel";
       nowMeta.textContent =
         `Channel #${ch.number ?? "-"} · Code ${ch.media_content_code}` +
@@ -428,11 +439,10 @@
         return;
       }
 
-      // Mixed content warning when hosted over HTTPS
-      if (window.location.protocol === "https:" && activeStreamUrl.startsWith("http://")) {
+      if (!PROXY_BASE && window.location.protocol === "https:" && activeStreamUrl.startsWith("http://")) {
         showFallback(
           "HTTPS page blocked HTTP stream",
-          "Open this site over plain http:// so the browser can connect directly to CGC's HTTP CDN from your IP, or launch the stream in VLC / mpv."
+          "Set PROXY_BASE to your Cloudflare Tunnel URL, open the site over plain http://, or launch the stream in VLC / mpv."
         );
         setStatus("Blocked by Mixed Content (HTTPS → HTTP)", true);
         return;
@@ -455,13 +465,13 @@
 
         instance.on(Hls.Events.MEDIA_ATTACHED, () => {
           if (generation === playbackGeneration) {
-            instance.loadSource(activeStreamUrl);
+            instance.loadSource(mediaUrl);
           }
         });
 
         instance.on(Hls.Events.MANIFEST_PARSED, () => {
           if (generation !== playbackGeneration) return;
-          setStatus(`Playing: ${ch.name || "channel"} (direct HTTP)`);
+          setStatus(`Playing: ${ch.name || "channel"}`);
           videoEl.play().catch(() => {
             setStatus("Stream loaded. Press Play to start.");
           });
@@ -485,7 +495,7 @@
           if (httpCode === 403) {
             showFallback(
               "HTTP 403 Forbidden from CGC",
-              "The stream token expired or your current IP is outside CGC's network. Click ↻ to check for new tokens, or try on home Wi-Fi."
+              "The stream token expired or your proxy isn't running on a CGC IP. Click ↻ to check for new tokens."
             );
             setStatus("CGC upstream returned HTTP 403", true);
             instance.destroy();
@@ -513,7 +523,7 @@
 
         instance.attachMedia(videoEl);
       } else if (videoEl.canPlayType("application/vnd.apple.mpegurl")) {
-        videoEl.src = activeStreamUrl;
+        videoEl.src = mediaUrl;
         videoEl.load();
         videoEl.play().then(() => {
           if (generation === playbackGeneration) {
