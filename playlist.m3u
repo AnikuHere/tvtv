@@ -1,299 +1,299 @@
 #EXTM3U
 #EXTINF:-1 tvg-chno="1" tvg-logo="/media-content/logo/1?mtime=1670834947",1 არხი HD
-http://cdn2.cgctv.cgc.ge/secure/1797573603/1797577503/YMnJdhlACpAjNozQiZ4slD3nAcchZUYWcjd0vMAujRc/transcoder17/streams/media/tv-101_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600439/1797604339/Q5frYA_iyvUbypIJJd3dLNN-CbTnMXtjdyf6Vgili2w/transcoder17/streams/media/tv-101_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="2" tvg-logo="/media-content/logo/2?mtime=1723094213",1 არხი – სპორტი
-http://cdn2.cgctv.cgc.ge/secure/1797573603/1797577503/zJodVxhTdXNCOVij_PJVUyiV2D_r2xgiVyLVG4lOu6k/transcoder17/streams/media/tv-102_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600439/1797604339/HLLlyiSF2z3_NMz9LbVDVlMoW0oqNH8vlNC89oAmUAc/transcoder17/streams/media/tv-102_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="3" tvg-logo="/media-content/logo/3?mtime=1670834966",რუსთავი 2
-http://cdn2.cgctv.cgc.ge/secure/1797573603/1797577503/8PJY8Io1JNnyzOXqH5aDbOalWAM32Gt8uLsdcIitdhw/transcoder5/streams/media/rust-avi-2-hd_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600439/1797604339/OQeaXXUDfpcU-IfUScTgAREfkWShVgHKn0dmIqaxa3g/transcoder5/streams/media/rust-avi-2-hd_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="4" tvg-logo="/media-content/logo/4?mtime=1670834973",იმედი HD
-http://cdn2.cgctv.cgc.ge/secure/1797573604/1797577504/UHAGKSx14Wfl_SY47B3TYc45KM9Xlibg6ynNSy5Ztuc/transcoder4/streams/media/imedi_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600439/1797604339/OVXM4IXl154XbxwHucm-5_WD5_jxOUtfVjH4ULEdWcw/transcoder4/streams/media/imedi_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="5" tvg-logo="/media-content/logo/5?mtime=1670418733",TV 4 HD
-http://cdn2.cgctv.cgc.ge/secure/1797573604/1797577504/gI4b9t9_GEV52hYS5B6K0L12868zzpOoXrAbnJ9HKbA/transcoder1/streams/media/tv-4-hd_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600439/1797604339/FGNqLodf65LfTcI_1WUo-rqmlRlnzcmfyAhGJYX8DXA/transcoder1/streams/media/tv-4-hd_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="6" tvg-logo="/media-content/logo/6?mtime=1670835016",TV პირველი
-http://cdn2.cgctv.cgc.ge/secure/1797573604/1797577504/C_juQSCu1l2ANJvv8dnUNK9239rO3r31xcZYWIxj6DQ/transcoder1/streams/media/tv-pirveli_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600440/1797604340/DPyDnd9TM9PzPiYTRSMNNEbDO1yZ4YZ4mapM_72XR28/transcoder1/streams/media/tv-pirveli_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="7" tvg-logo="/media-content/logo/7?mtime=1670835056",კავკასია
-http://cdn2.cgctv.cgc.ge/secure/1797573604/1797577504/bH950MwlDyGmgUy3iWHOC7V-ArCL0OJbP1pZriGwiOc/transcoder14/streams/media/kavkasia_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600440/1797604340/esLW040V3vFVi-aDEEVzQizKrneIFBHHU8kpTb68lCY/transcoder14/streams/media/kavkasia_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="8" tvg-logo="/media-content/logo/8?mtime=1670835158",ერთსულოვნება
-http://cdn2.cgctv.cgc.ge/secure/1797573604/1797577504/58jpnZBgN0RzpI5Ad_LtOJaRYeU4TkjKpQXI1RApKN8/transcoder2/streams/media/ertsulovneba_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600440/1797604340/dA6-B8aYHI7Hk7A9bbDIxgP9WofmqzI_MNVKARERWQ8/transcoder2/streams/media/ertsulovneba_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="9" tvg-logo="/media-content/logo/9?mtime=1670835075",ქართული არხი
-http://cdn2.cgctv.cgc.ge/secure/1797573604/1797577504/29BYDoAMgi7B3NgJwWspvZBSeiREA-TMnbfx16sN7cY/transcoder11/streams/media/service01_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600440/1797604340/u77XgQ0NuHXgUuJ076briwKfOcwhoDosvsEYgS4PBYs/transcoder11/streams/media/service01_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="10" tvg-logo="/media-content/logo/10?mtime=1670568169",აფხაზეთის ხმა HD
-http://cdn2.cgctv.cgc.ge/secure/1797573605/1797577505/ks_hhnYZ9_qJ81Smn18x8YHmi9H7yinN6kMR12hFUHo/transcoder17/streams/media/service_1920x1080_8/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600440/1797604340/lgWLNtp3kjSjMqGbtmHa3fmylyYqnW6oMycJqjORf1I/transcoder17/streams/media/service_1920x1080_8/index.m3u8
 #EXTINF:-1 tvg-chno="11" tvg-logo="/media-content/logo/11?mtime=1670835090",პალიტრა TV
-http://cdn2.cgctv.cgc.ge/secure/1797573605/1797577505/1a3n7UxswBQLbOpi-ZKX8x7xcV03s_ugDopxHaAxil0/transcoder2/streams/media/palitra-tv_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600440/1797604340/tEhyZC5vW4rUdGrvYqxDGI8BwUIR73fT20i10pGk3u8/transcoder2/streams/media/palitra-tv_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="13" tvg-logo="/media-content/logo/13?mtime=1670835107",ფორმულა
-http://cdn2.cgctv.cgc.ge/secure/1797573605/1797577505/LD1xlRd-gqdrex58eOqqhjv155bWOX0LCh6VVuMK5Is/transcoder10/streams/media/p-ormula_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600441/1797604341/f3AILW9xXUeZc-6nD22nm61b3dcA8ytWkZC7qOqC9VY/transcoder10/streams/media/p-ormula_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="14" tvg-logo="/media-content/logo/14?mtime=1670835115",აჭარა TV
-http://cdn2.cgctv.cgc.ge/secure/1797573605/1797577505/FsoeEG8nvxfMXgFF9v9cJB7UpzGdaUH6JPuiCsB57Y0/transcoder8/streams/media/achara-tv_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600441/1797604341/_zzUQXZonOwNlq_pADD7FbA3cReRbzzTAkJdHR2UNQk/transcoder8/streams/media/achara-tv_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="15" tvg-logo="/media-content/logo/15?mtime=1670835122",მარაო
-http://cdn2.cgctv.cgc.ge/secure/1797573605/1797577505/3kWz0aIx1x0vXLzrdty8jLqA9JLzZ8N7ITMoEW6upko/transcoder8/streams/media/marao_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600441/1797604341/DbCAIWA9KXhHyFrYJXAePyHjpziJmu1bbNWfX1IJUWc/transcoder8/streams/media/marao_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="16" tvg-logo="/media-content/logo/16?mtime=1670835136",GDS
-http://cdn2.cgctv.cgc.ge/secure/1797573605/1797577505/Zk3tEwGwua15WL0R859-Rfn7w2wawDDzUAQblK827R0/transcoder9/streams/media/service_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600441/1797604341/LG6EE7O5Sym0xOZpCI1A7PobKuJE_2nu0--q2rM-cCs/transcoder9/streams/media/service_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="17" tvg-logo="/media-content/logo/17?mtime=1760295830",მაესტრო
-http://cdn2.cgctv.cgc.ge/secure/1797573606/1797577506/b_XBE6J0rDv4GxS23801NVl4Al3MO8YCLomXYjKQDAA/transcoder8/streams/media/maestro_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600441/1797604341/6zuDnv28mzvHnsKorRIlz4BxZRbsIopuvL7H1E8X1qg/transcoder8/streams/media/maestro_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="19" tvg-logo="/media-content/logo/19?mtime=1670568126",POS TV
-http://cdn2.cgctv.cgc.ge/secure/1797573606/1797577506/dE4S4oNEDcCvJlCjlotQGoe6zjOI90A0WadnPerihn0/transcoder14/streams/media/pos-tv_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600441/1797604341/Vus5iD6_6xH6w0u5FskCO3zb1vwEeJUp7q-ETJDEpGY/transcoder14/streams/media/pos-tv_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="20" tvg-logo="/media-content/logo/20?mtime=1670835288",setanta sports 3
-http://cdn2.cgctv.cgc.ge/secure/1797573606/1797577506/Am84sud5Z6TTW_qBhGWclBLy4lP-ZaWXnVFz3dZBxX0/transcoder8/streams/media/tv-101_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600442/1797604342/GfgUhQWGPtfQfgcpvldQM8ing-bELvHUwWlfIKWhyr8/transcoder8/streams/media/tv-101_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="22" tvg-logo="/media-content/logo/21?mtime=1738151151",Silk უნივერსალი
-http://cdn2.cgctv.cgc.ge/secure/1797573606/1797577506/xlkjR8QxAAn8W18llFuVEBH8spHPm8Y4HluW4DXbUXk/transcoder2/streams/media/silk-universali_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600442/1797604342/JY0In8HAy1u8iEMQ3CLI52Xoxle7U0KQavmEf3wLgJs/transcoder2/streams/media/silk-universali_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="23" tvg-logo="/media-content/logo/22?mtime=1738151214",Setanta Sports 1
-http://cdn2.cgctv.cgc.ge/secure/1797573606/1797577506/C7W-qSfpELsHvDRPcYxJ0_4jKOnP-9yv5gcc4UDTh84/transcoder2/streams/media/Setanta_Georgia1_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600442/1797604342/4IqJKfMnQeyOku2n9v1OooZkTea7m62A7nkeJ1p87WI/transcoder2/streams/media/Setanta_Georgia1_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="24" tvg-logo="/media-content/logo/23?mtime=1738151297",Setanta Sports 2
-http://cdn2.cgctv.cgc.ge/secure/1797573606/1797577506/l9Wj6rAVJLFm5pmqiILJRu7Nz0hdRrQeZ0VFHuHBnM4/transcoder2/streams/media/Setanta_Georgia2_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600442/1797604342/06D6vX8tSVdZ9bAjUdRD09fe-fQVwXO5E2aUOCiXeLs/transcoder2/streams/media/Setanta_Georgia2_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="27" tvg-logo="/media-content/logo/24?mtime=1738151450",ТВ Спорт
-http://cdn2.cgctv.cgc.ge/secure/1797573607/1797577507/e_pBHTJvmHJ-m8UItPDcNtF4CdgnnlvJDkrV5lZvtZY/transcoder15/streams/media/sportivnyy-hd_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600442/1797604342/7jFD2OMwFadVeocWpJbSLxb9LXhjfvTR72uQFpV9Nvg/transcoder15/streams/media/sportivnyy-hd_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="28" tvg-logo="/media-content/logo/25?mtime=1738151712",რაგბი TV
-http://cdn2.cgctv.cgc.ge/secure/1797573607/1797577507/uw8jW1cnY74vupUq-pYC-zTf2lj-utIAmDnv2TNS57o/transcoder3/streams/media/ragbi_tv_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600442/1797604342/Qc3m44puumxDNRA-eR4icZaRsSp9u-gdHQCMYvlQSJw/transcoder3/streams/media/ragbi_tv_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="34" tvg-logo="/media-content/logo/202?mtime=1738564672",Eurosport 1
-http://cdn2.cgctv.cgc.ge/secure/1797573607/1797577507/nxO3lkqrQP6MiRcZuBcGPFhOYS540l5UO1mP0At0YvU/transcoder15/streams/media/_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600443/1797604343/z0pTc1Yffn70Poiw1-E6dKWAjmcpLM_YiCguBjozGE8/transcoder15/streams/media/_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="35" tvg-logo="/media-content/logo/203?mtime=1738564757",Eurosport 2
-http://cdn2.cgctv.cgc.ge/secure/1797573607/1797577507/_x4KtrT4bscEJ5ay3nLvqm6blMpwlM2ZPYaaeG0kLcc/transcoder15/streams/media/eurosport-2_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600443/1797604343/b4-HIUNt1wpK6T3bhU2jqsAVYNxeEH5oNdTNA4f1sr0/transcoder15/streams/media/eurosport-2_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="36" tvg-logo="/media-content/logo/204?mtime=1742910541",УДАР
-http://cdn2.cgctv.cgc.ge/secure/1797573607/1797577507/2y-Few1Z0pUBMPqPifZ-Vk9JkPm5MLms91WHYIrSQ3A/transcoder10/streams/media/udartv_sng_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600443/1797604343/7YTKkUH9tvK3BDoa8VE7Gr0pwIReC5cD3-7cmrVggS4/transcoder10/streams/media/udartv_sng_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="37" tvg-logo="/media-content/logo/220?mtime=1797348168",TV8
-http://cdn2.cgctv.cgc.ge/secure/1797573607/1797577507/NglwQoO_2_nvJ5pLxibsIaDCHwOTB9IMVl05OH_iK5E/transcoder17/streams/media/tv-8_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600443/1797604343/EDeOJhPTJ4ZooL-RzoawmL-qkVgNuT26lG-gorjWbVE/transcoder17/streams/media/tv-8_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="38" tvg-logo="/media-content/logo/215?mtime=1797348172",TV 8 PLUS
-http://cdn2.cgctv.cgc.ge/secure/1797573608/1797577508/Kklo7KuOUldQa8ya0kByp-Z-sR6l7rN7YMtNH7XvWdI/transcoder17/streams/media/aia-tv_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600443/1797604343/7-88N05gQcrw6AtKm42xcCTujFzd5SnwbExDOfA0fmo/transcoder17/streams/media/aia-tv_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="66" tvg-logo="/media-content/logo/34?mtime=1738152379",viju TV 1000
-http://cdn2.cgctv.cgc.ge/secure/1797573608/1797577508/T4BWC266T6R7xO5PMQTgyZVjf8zVQRBRUpCrNsTZQ20/transcoder3/streams/media/tv-1000_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600444/1797604344/_RaXfIjXRLD17VroGbwLvyzG-0uWxgIgxqAHX0KWrWs/transcoder3/streams/media/tv-1000_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="67" tvg-logo="/media-content/logo/35?mtime=1738152440",viju TV 1000 action
-http://cdn2.cgctv.cgc.ge/secure/1797573608/1797577508/Tqf3Zc8I0Wu6EX60oQyRe6-A1glvhTCCg1d_gjVO_3I/transcoder4/streams/media/tv-1000-action_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600444/1797604344/jAu-O2DnhLakeePWJe4RkdlIuGmzY9B43F2btaDRIgo/transcoder4/streams/media/tv-1000-action_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="68" tvg-logo="/media-content/logo/36?mtime=1738152501",viju TV1000 Русское кино
-http://cdn2.cgctv.cgc.ge/secure/1797573608/1797577508/yNajHLcEqTiwjsx_1Y4DgZCPN9xbtWAXnVo2bfAeKag/transcoder4/streams/media/tv-1000-russkoe-kino_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600444/1797604344/HbFIgzzinM7wgRZma4RGlYJewH11QAI42hpBIbP1T-k/transcoder4/streams/media/tv-1000-russkoe-kino_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="69" tvg-logo="/media-content/logo/37?mtime=1738152593",А-Медиа Hit HD
-http://cdn2.cgctv.cgc.ge/secure/1797573608/1797577508/KeklFEw_NV1ltSDXxk9h9Opfaukk3FUADTBEBswrjxI/transcoder4/streams/media/a-media-hit-hd_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600444/1797604344/4Ev8q1cZb2j3vYeQaAis_Xt_oCAsGCXfwK1jbQ-pFAc/transcoder4/streams/media/a-media-hit-hd_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="70" tvg-logo="/media-content/logo/38?mtime=1738152663",А-Медиа Premium HD
-http://cdn2.cgctv.cgc.ge/secure/1797573608/1797577508/DFQFMmX9raYHxQn8cOvOaCn2ORKLX3dFGkxD1uKoaJw/transcoder14/streams/media/a-media-premium-hd_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600444/1797604344/aDAT4X92CQA5vWK3RWfKpscqtNfisNOIcjOSSVZGhSQ/transcoder14/streams/media/a-media-premium-hd_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="71" tvg-logo="/media-content/logo/39?mtime=1738152720",А-Медиа 1
-http://cdn2.cgctv.cgc.ge/secure/1797573609/1797577509/PEhjlB0wclZ3r1RtD4fFufV3nSDWaq2t0rct0GF5mko/transcoder5/streams/media/a-media-1_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600444/1797604344/xN4zaEAOmCOiznWq2bHs_R7Fxyze3dptyJ_D9rcL-Gs/transcoder5/streams/media/a-media-1_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="72" tvg-logo="/media-content/logo/40?mtime=1738152782",А-Медиа 2 HD
-http://cdn2.cgctv.cgc.ge/secure/1797573609/1797577509/8Lp_4vqvSXZiloyzS9E4_-e43FrYFX-zpATg4Kwbv7U/transcoder13/streams/media/a-media-2-hd_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600445/1797604345/YgBvBZUOkD3EL3Jk1vWPw7L-dkUVriW5beri-DJ4hEM/transcoder13/streams/media/a-media-2-hd_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="73" tvg-logo="/media-content/logo/41?mtime=1738152838",Любимое Кино
-http://cdn2.cgctv.cgc.ge/secure/1797573609/1797577509/30uhFr74dPPvpqZTbnDzfNlsrQkOxlaQZVVUuurp9z0/transcoder5/streams/media/lyubimoe-kino_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600445/1797604345/e8sRPATKO4imtVgmll9l0hcpE2ZGMmPAbHT8NVi_lKQ/transcoder5/streams/media/lyubimoe-kino_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="74" tvg-logo="/media-content/logo/42?mtime=1738152893",РЕТРО
-http://cdn2.cgctv.cgc.ge/secure/1797573609/1797577509/zCMAO1veCV4buEhxmI6ockRGjk2tOQnXg5J8uNhgAsg/transcoder6/streams/media/retro_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600445/1797604345/PrHV2EHKNkZCPL4BMD73VfnoQy3A-UaLeuAvnSLhHjU/transcoder6/streams/media/retro_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="76" tvg-logo="/media-content/logo/43?mtime=1738152944",НСТВ
-http://cdn2.cgctv.cgc.ge/secure/1797573609/1797577509/2wOUGTwE6KbGHnk3hJXNHm62YgQlghVCKsorc5CKSGI/transcoder4/streams/media/nstv_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600445/1797604345/qBN42RoUtOR-1hIyIokWxyPpUiV2AxifiJEZ4195kCQ/transcoder4/streams/media/nstv_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="84" tvg-logo="/media-content/logo/48?mtime=1738153245",Феникс Кино
-http://cdn2.cgctv.cgc.ge/secure/1797573609/1797577509/hkyN_yL-LLwv45uefftJk5D_OwxWK5vesKlYrEyL6ck/transcoder5/streams/media/feniks-kino_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600445/1797604345/B8rFVxcnf5YgQnWkiIiECu5w0ZamiTgUqP11mKqTIxg/transcoder5/streams/media/feniks-kino_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="85" tvg-logo="/media-content/logo/49?mtime=1738153307",Еврокино
-http://cdn2.cgctv.cgc.ge/secure/1797573610/1797577510/n3hW7oi6ogR4KbAw7DdoZBhmYnSg7CMF1YK4G_AGvLo/transcoder5/streams/media/evrokinoo_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600445/1797604345/B0WSnXCxE29ymYnawcpOO0htALAj7qW3BXw_ke96zZg/transcoder5/streams/media/evrokinoo_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="86" tvg-logo="/media-content/logo/50?mtime=1738153366",Мир Сериала
-http://cdn2.cgctv.cgc.ge/secure/1797573610/1797577510/ut2E3XkBl1-FSddVLF3sgsCKOFwEl4fobfAAeiYdEGw/transcoder5/streams/media/mir-seriala_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600446/1797604346/wXIQsB1kfWpitDb3ITkJD0YjzQMKXsgnkR9cXtyjlwA/transcoder5/streams/media/mir-seriala_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="87" tvg-logo="/media-content/logo/51?mtime=1738153417",Иллюзион +
-http://cdn2.cgctv.cgc.ge/secure/1797573610/1797577510/WHs7oWMF3UU9V-IzVUja8bgZo2z4qOCkkRtoD5SWdg4/transcoder5/streams/media/illyuzion_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600446/1797604346/AlsJBwrjIGC-Ljju-fSdVkKu_ZvzykBS-fgAcIbD4Yc/transcoder5/streams/media/illyuzion_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="88" tvg-logo="/media-content/logo/52?mtime=1738153467",Русский Иллюзион
-http://cdn2.cgctv.cgc.ge/secure/1797573610/1797577510/YznZEs3BjxHbzBHextvcXtXEloxEDiYH4smJ7HamTG8/transcoder5/streams/media/russkiy-illyuzion_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600446/1797604346/-_g_YCAXqEqU7FpPjZWkSkYCANKMDXMSgRySLp7ixCg/transcoder5/streams/media/russkiy-illyuzion_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="89" tvg-logo="/media-content/logo/53?mtime=1738153539",CINEMA
-http://cdn2.cgctv.cgc.ge/secure/1797573610/1797577510/A4J15ySSX6u1dkBPaXqOsxaoeypLxqMvCLEoaPV449M/transcoder6/streams/media/cinema_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600446/1797604346/wBf3wTtpu-9p89YWaN17pIHYSMNHF_X7Q0CsCVWYzdM/transcoder6/streams/media/cinema_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="92" tvg-logo="/media-content/logo/205?mtime=1782893877",9–1–1
-http://cdn2.cgctv.cgc.ge/secure/1797573611/1797577511/xIB5ZrrI30F4c6C3Jmylqg-1hoLoA737TsbJLi3l8cY/transcoder10/streams/media/suspense_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600446/1797604346/m03miDNSilKhOy4FoXw2XvkVr_6v2P3kT15C3bBl3fA/transcoder10/streams/media/suspense_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="93" tvg-logo="/media-content/logo/207?mtime=1761975667",КИНЕКО
-http://cdn2.cgctv.cgc.ge/secure/1797573611/1797577511/WuHz_fnkJXCP7faI-sRT4rVP80P4lqxG3zPt7TA5UkI/transcoder11/streams/media/no-name_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600447/1797604347/76HtAEgWoVN5AG4OYq3rsXhZefFJx_EluBPZgx3K8i4/transcoder11/streams/media/no-name_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="94" tvg-logo="/media-content/logo/208?mtime=1761975851",САПФИР
-http://cdn2.cgctv.cgc.ge/secure/1797573611/1797577511/aOSFw95aJdm4n_Nhr5PFMjPdMAJDi48m3FVDRkVBRrE/transcoder11/streams/media/no-name_1920x1080_1/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600447/1797604347/aClG3KH-KJOQAf3mHCsBCW56AwhbrwjCh0HYr1wUKQw/transcoder11/streams/media/no-name_1920x1080_1/index.m3u8
 #EXTINF:-1 tvg-chno="95" tvg-logo="/media-content/logo/213?mtime=1763472084",НТВ Право
-http://cdn2.cgctv.cgc.ge/secure/1797573611/1797577511/3qhlmuOwm5WrkgY2dKGcg_N2R87-CDZqdu3pwmBd9oQ/transcoder5/streams/media/ntv-pravo_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600447/1797604347/-revDdYrj8zAh9_x3DlTz3A7GqZ1lYju715yWqQBhfQ/transcoder5/streams/media/ntv-pravo_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="96" tvg-logo="/media-content/logo/214?mtime=1763472161",НТВ Сериал
-http://cdn2.cgctv.cgc.ge/secure/1797573611/1797577511/OViVC_eLmI2Gg2NwisVBuPTupfXGdYRBSqOq3TnG7fI/transcoder5/streams/media/ntv-serial_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600447/1797604347/c5jydnIkxq9Cy_VXFdzGBpENO2Y29OSvcprxggOGeC8/transcoder5/streams/media/ntv-serial_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="97" tvg-logo="/media-content/logo/216?mtime=1774416346",viju TV1000 Novella
-http://cdn2.cgctv.cgc.ge/secure/1797573611/1797577511/tHER2TgPY6AtXqdvVde1Wa-NC_y4At7kU_Q4E7G9c2g/transcoder3/streams/media/viju-tv1000-novella_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600447/1797604347/jo5A84-pTAApR52kq2vmG8QIcxEgfDqyrACMs9mBw3M/transcoder3/streams/media/viju-tv1000-novella_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="98" tvg-logo="/media-content/logo/217?mtime=1774416460",viju TV1000 Romantica
-http://cdn2.cgctv.cgc.ge/secure/1797573612/1797577512/kM96CwtK8sFoAZO3jp7xbL0KcRybJ0KB4aB-XOpz4TI/transcoder8/streams/media/viju-tv1000-romantica_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600447/1797604347/0A2uzM9PAztABAS8NKXfIR1vWpXOsmIXF_s_ziEmbu4/transcoder8/streams/media/viju-tv1000-romantica_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="113" tvg-logo="/media-content/logo/56?mtime=1738153720",ენკი-ბენკი
-http://cdn2.cgctv.cgc.ge/secure/1797573612/1797577512/7KlTStPe9Wb2Yt-lQjLFS7btDwtqO_rzjnkivY02LI4/transcoder15/streams/media/enki-benki_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600448/1797604348/yiLaDLioit5NewadZ_9ZmfpcfRnIrLQuswh3OVMTao0/transcoder15/streams/media/enki-benki_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="116" tvg-logo="/media-content/logo/59?mtime=1738153933",Карусель
-http://cdn2.cgctv.cgc.ge/secure/1797573612/1797577512/tvY99R2eofQFa_nqClhC4FmS9NfW5GFWwesBdL36bzY/transcoder6/streams/media/karusel_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600448/1797604348/qSVYOW1X743rj9uifQS8rZqH6rrrgKYqcbymcdfRpwg/transcoder6/streams/media/karusel_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="117" tvg-logo="/media-content/logo/60?mtime=1738153993",BBB
-http://cdn2.cgctv.cgc.ge/secure/1797573612/1797577512/UGcA7mQcwE74GnAHvkn_jSmLofcjyxmEGbn9FD88qxU/transcoder12/streams/media/hd-encoder_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600448/1797604348/FaxzyYSbcAZTu_xDopb9CXOLIbrvSugLr2oau3Dmgsg/transcoder12/streams/media/hd-encoder_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="119" tvg-logo="/media-content/logo/61?mtime=1790833535",Детский
-http://cdn2.cgctv.cgc.ge/secure/1797573612/1797577512/r0CWKoij0kKvNjGxRGEMUgrXd-kK64QNyTrcRoCm2mk/transcoder12/streams/media/detskiy_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600448/1797604348/sdCkJDklSPrHbNAwtY9oaqakPF30-SWsmau4F4s1rLw/transcoder12/streams/media/detskiy_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="120" tvg-logo="/media-content/logo/62?mtime=1738154208",Детский Мир
-http://cdn2.cgctv.cgc.ge/secure/1797573612/1797577512/EUB5NMjLnPGkL5QsdxaQ1MxZoP8yULtdDhY0dpOSp-Q/transcoder5/streams/media/detskiy-mir_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600448/1797604348/4UJVt-BW6A3DaUg_L8SRLlBTPxPPslfUB0Sw9RyjOMg/transcoder5/streams/media/detskiy-mir_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="123" tvg-logo="/media-content/logo/63?mtime=1738154198",Мульт
-http://cdn2.cgctv.cgc.ge/secure/1797573613/1797577513/jFR8FSRfdJjNhEtZWIDfNL6NaHZibAeEk-3xEm4Ho9k/transcoder6/streams/media/mult_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600448/1797604348/aSNacEWNYS1b_X9Vm_i3g44D7wOEO5yfmCNFP2ynfCA/transcoder6/streams/media/mult_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="127" tvg-logo="/media-content/logo/65?mtime=1738154337",O!
-http://cdn2.cgctv.cgc.ge/secure/1797573613/1797577513/0WzZGnXezdwCbSRwaVQK5E7-0adu2Mjz9FDYQSg7JMk/transcoder6/streams/media/o_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600449/1797604349/EDORIk5UxmZADBoNHN8o7G6oAIOIe6DhKJWURs4LBPs/transcoder6/streams/media/o_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="128" tvg-logo="/media-content/logo/206?mtime=1742910690",CARTOON CLASSICS
-http://cdn2.cgctv.cgc.ge/secure/1797573613/1797577513/nKIMo5hp1h4NeovVomvymYRoj6EU6svOL1gyXUsDKXQ/transcoder10/streams/media/cartoon-classics_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600449/1797604349/9eSZPUDb68lSEu1ry47VZvPgJJpok63SwCUfeh23WwY/transcoder10/streams/media/cartoon-classics_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="129" tvg-logo="/media-content/logo/210?mtime=1762174872",Cartoon Network
-http://cdn2.cgctv.cgc.ge/secure/1797573613/1797577513/6uKWIwyzfp5jw8Mv3bZrzkiJY-SpyvZJcO0GKBy_phs/transcoder1/streams/media/cartoon-network_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600449/1797604349/sI859RGeZYfZIu-ut63BSOQHdgCpu0mDIKCgDD9HWaE/transcoder1/streams/media/cartoon-network_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="130" tvg-logo="/media-content/logo/218?mtime=1774416528",CTC Kids
-http://cdn2.cgctv.cgc.ge/secure/1797573613/1797577513/ZhuiiTM5gf40Qg54Rm54U1qQM1dB4-K_22Uz6dB8WVM/transcoder7/streams/media/ctc-kids-international_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600449/1797604349/jE2Rnt0DWn-sI788QOB5uN5PbPiAZsICO9AlgWOr3Bc/transcoder7/streams/media/ctc-kids-international_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="142" tvg-logo="/media-content/logo/67?mtime=1738154459",Space TV
-http://cdn2.cgctv.cgc.ge/secure/1797573613/1797577513/HFvCh3_5cq_Ky0PtmdD4EpaR8877HX3PsWTnzbz4hXk/transcoder6/streams/media/space-tv_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600449/1797604349/RwkiR2qBhZNPZXlC0EhJvhw4IPwYlU7jr7k4FgcZO7c/transcoder6/streams/media/space-tv_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="143" tvg-logo="/media-content/logo/68?mtime=1738154520",ДОКТОР
-http://cdn2.cgctv.cgc.ge/secure/1797573614/1797577514/mKkrI4ezwvKp3gR30FVwECvnNBE79Ocsv-2NeNkNijg/transcoder6/streams/media/doktor_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600449/1797604349/M9tHGriEj8f0MtLqbVgM2aXPCwzdFnadlt6x-yC8GmU/transcoder6/streams/media/doktor_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="144" tvg-logo="/media-content/logo/69?mtime=1738154579",Загородная Жизнь
-http://cdn2.cgctv.cgc.ge/secure/1797573614/1797577514/RneZWW-f_A1ugQZQv92upmyMXGL3hLMTi3G3gyCXzEw/transcoder6/streams/media/zagorodnaya-zhizn_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600450/1797604350/MHmdY3U2CDFcROt-rJGVVf-fbAtHi49DoCqmih-9K8Y/transcoder6/streams/media/zagorodnaya-zhizn_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="145" tvg-logo="/media-content/logo/70?mtime=1738154666",Здоровье
-http://cdn2.cgctv.cgc.ge/secure/1797573614/1797577514/Bi_eKAMUBn31P3Pnbivch2VmNuHFxsSWGd4lFot758E/transcoder6/streams/media/zdorove_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600450/1797604350/La0uf4qYH0iH6X-ONeSh2plJktXAlxembVpzf2lUOpE/transcoder6/streams/media/zdorove_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="150" tvg-logo="/media-content/logo/74?mtime=1738154915",Наука
-http://cdn2.cgctv.cgc.ge/secure/1797573614/1797577514/G6NHIp6MAeH4JCuTEWh_qdZRYHr7bLM74qd0jPuwZ4Y/transcoder6/streams/media/nauka_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600450/1797604350/cN4quesnTeTCEbP8NVhT3muzHvaPSvQb6Hbe3dKgkq8/transcoder6/streams/media/nauka_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="151" tvg-logo="/media-content/logo/75?mtime=1738154977",Моя Планета
-http://cdn2.cgctv.cgc.ge/secure/1797573614/1797577514/vZ1wNLbWmV_Fjc6vzH5P6Pkye9LnfOeKUIKfmWJEq8I/transcoder2/streams/media/moya-planeta_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600450/1797604350/laJrU9xYcxcVYqRl5wNDmxRMTnFT4x4r_FAFbmIW2nA/transcoder2/streams/media/moya-planeta_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="152" tvg-logo="/media-content/logo/76?mtime=1738155034",История
-http://cdn2.cgctv.cgc.ge/secure/1797573614/1797577514/BDKy-BuN9-WdSGr1YBMEsjurDTUU0wV_w-quymTP0O4/transcoder7/streams/media/istoriya_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600450/1797604350/gsKfvJ4sLAzc2OgLczWnaX-y6lYUhg3isTc8RASfk1Q/transcoder7/streams/media/istoriya_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="153" tvg-logo="/media-content/logo/77?mtime=1738155103",Живая планета
-http://cdn2.cgctv.cgc.ge/secure/1797573615/1797577515/JrznGE0huZJYItoMrnU27nrgIV0UNh2vAwqMDJeKRO8/transcoder7/streams/media/zhivaya-planeta_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600451/1797604351/lafqxjGgnJfbmZ51yufNCAH26a6a0jTVl2E9QpyTH4o/transcoder7/streams/media/zhivaya-planeta_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="154" tvg-logo="/media-content/logo/78?mtime=1738155160",Психология 21
-http://cdn2.cgctv.cgc.ge/secure/1797573615/1797577515/YZiLkXLTecvmVmZjQk6Eajt8776wnxcXdQ-gyiGcsDg/transcoder6/streams/media/psihologiya-21_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600451/1797604351/gi3daYyHZqcD1JYeah63vkVkFsCwL718OrjlXq1BYbg/transcoder6/streams/media/psihologiya-21_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="155" tvg-logo="/media-content/logo/79?mtime=1747904305",Вопросы и Ответы
-http://cdn2.cgctv.cgc.ge/secure/1797573615/1797577515/t8k3AOyz1cJ5u9bXliLXiLrOXmd7UkdW65l_DSXlflE/transcoder6/streams/media/voprosy-i-otvety_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600451/1797604351/C-rqyqke-9wtPcBeI8hbmU5AZdEuabsscpXreQmNBKI/transcoder6/streams/media/voprosy-i-otvety_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="156" tvg-logo="/media-content/logo/80?mtime=1738155382",Домашние Животные
-http://cdn2.cgctv.cgc.ge/secure/1797573615/1797577515/lfD9FcJjqloWHAp7KiCD4hvgPDxSZt53CeEP0sXNZeU/transcoder6/streams/media/domashnie-zhivotnye_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600451/1797604351/GqUf_XNnhzTvl8mskYQ4i5D81nFvkTM_cxRFagwga_U/transcoder6/streams/media/domashnie-zhivotnye_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="157" tvg-logo="/media-content/logo/81?mtime=1738155439",КтоКуда
-http://cdn2.cgctv.cgc.ge/secure/1797573615/1797577515/X1Rv-JueapFSn1h3z9UWYY8vHfKpSKcwQG72tO93fQE/transcoder7/streams/media/mir-uvlecheniy_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600451/1797604351/dts5Hzb0JJ-vAHhpem9Khsww9bSeinjc83hnXniT_QA/transcoder7/streams/media/mir-uvlecheniy_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="158" tvg-logo="/media-content/logo/82?mtime=1738155576",English Club
-http://cdn2.cgctv.cgc.ge/secure/1797573615/1797577515/5bjGZW_nBxeGXTmNmFRVWoaRdfpA2dStBgE1yCRiwl0/transcoder14/streams/media/english-club_704x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600451/1797604351/bED5nI4kjnLwb9GvQe9i1zIbCfAdCKYseW-hdMKgJy8/transcoder14/streams/media/english-club_704x576/index.m3u8
 #EXTINF:-1 tvg-chno="159" tvg-logo="/media-content/logo/83?mtime=1738155690",МАМА
-http://cdn2.cgctv.cgc.ge/secure/1797573616/1797577516/Qvemzm24oOIvFHfetDmVcpF2PpJcO6TM3x8N_keZaPE/transcoder7/streams/media/mama_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600452/1797604352/wnBHkqSJxq6DP7xYhiN-2mL3e9UA3_M-fzWb0ithywU/transcoder7/streams/media/mama_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="161" tvg-logo="/media-content/logo/85?mtime=1738155810",Первый Вегетарианский
-http://cdn2.cgctv.cgc.ge/secure/1797573616/1797577516/-B8-MzsWN5ffrsgmWu071HCUcOZkLuWgiOSpHB51DU0/transcoder7/streams/media/pervyy-vegetarianskiy_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600452/1797604352/6dV4FpU9FX1n7occ-1hZv2tiiKfiFxWN6J3qLJdEp4I/transcoder7/streams/media/pervyy-vegetarianskiy_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="162" tvg-logo="/media-content/logo/86?mtime=1738155898",Планета HD
-http://cdn2.cgctv.cgc.ge/secure/1797573616/1797577516/d1KqrcA6VVoqnarhgDWsD_7Uxx_D_hngL6MZ1LE7MVc/transcoder8/streams/media/planeta_HD_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600452/1797604352/6NFybyDqLx-4-ezqLtqfD0bvFqzqel_R7QX8ETF4qts/transcoder8/streams/media/planeta_HD_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="163" tvg-logo="/media-content/logo/87?mtime=1738155957",Тайны Галактики
-http://cdn2.cgctv.cgc.ge/secure/1797573616/1797577516/gnurpVFKqaLTlezrsOpXG38WJNTfv77xP4euT2ZnxHg/transcoder8/streams/media/tayny-galaktiki_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600452/1797604352/kNZ17GAdr9gCryBuZ3W0Mzvf8QVku7VjKoBEj-sHTXE/transcoder8/streams/media/tayny-galaktiki_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="164" tvg-logo="/media-content/logo/88?mtime=1738156014",загородный
-http://cdn2.cgctv.cgc.ge/secure/1797573616/1797577516/ES3BJMbHAcRRdytaATM_UWTJN0iIyF5_u7Fd40E43Ps/transcoder12/streams/media/zagorodnyy_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600452/1797604352/4ZS6edeBwhiJI-3zdOk1eAPaft4zTw3rs91cKh6-oXM/transcoder12/streams/media/zagorodnyy_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="167" tvg-logo="/media-content/logo/90?mtime=1738156157",ОРУЖИЕ
-http://cdn2.cgctv.cgc.ge/secure/1797573616/1797577516/kZtu8T8NppYlZYrSI_P_uyv9FnYUhHNGAVtCiKz3l50/transcoder8/streams/media/oruzhie_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600452/1797604352/x9KpzVr44fGomsux-dB2-MaTk9-YSziNGM3zcOAC1jw/transcoder8/streams/media/oruzhie_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="169" tvg-logo="/media-content/logo/91?mtime=1738156212",Docubox HD
-http://cdn2.cgctv.cgc.ge/secure/1797573617/1797577517/i7RqitTtZHsdKarD45CIJ3kuu--ghglQQ1MwdZnYgzA/transcoder10/streams/media/docubox_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600453/1797604353/FCfzZNF7AeCKOSMBw2Zo99UZjQTxWDOc6XYeSgIYCVg/transcoder10/streams/media/docubox_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="170" tvg-logo="/media-content/logo/92?mtime=1738156269",Бобёр
-http://cdn2.cgctv.cgc.ge/secure/1797573617/1797577517/wzzxrestpZkG2wCaocIjVtPsxnqZM7Tyueb58E4HQis/transcoder10/streams/media/bobyor_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600453/1797604353/uxYM3xoHGawbGUAKNsCpiul7_rjW72w4iVXGIXX96T4/transcoder10/streams/media/bobyor_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="171" tvg-logo="/media-content/logo/93?mtime=1738156322",Поехали
-http://cdn2.cgctv.cgc.ge/secure/1797573617/1797577517/zEQqFIIEY_Nu9zZx1s5zFm-ZGrTd7C7OB7aUxJBI_ZY/transcoder10/streams/media/poehali_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600453/1797604353/ooD7XojAIo0Mc-HZMrhFaeR-wnGSWdGOv05HAM7EZT0/transcoder10/streams/media/poehali_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="172" tvg-logo="/media-content/logo/94?mtime=1738156381",Travel and Adventure
-http://cdn2.cgctv.cgc.ge/secure/1797573617/1797577517/FIMVYcHVOfB-FdLOyT0JT-qXovp4y2QF4Owuicj9sgg/transcoder10/streams/media/travel-and-adventure_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600453/1797604353/D6wysDAVq4kBWse9sZMoKDc9nsVIz2V3YJx_uuK_aeU/transcoder10/streams/media/travel-and-adventure_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="173" tvg-logo="/media-content/logo/95?mtime=1738156462",Travel Channel HD
-http://cdn2.cgctv.cgc.ge/secure/1797573617/1797577517/pkyRBqBQWfZ2z8hZ2i07L8ndv40rtMPH1aAiAMdXS70/transcoder3/streams/media/travel-channel-hd_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600453/1797604353/UutQfefWsWzheb9kOAEdwhMmiA_QBgG5mX3d8XkQjlw/transcoder3/streams/media/travel-channel-hd_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="174" tvg-logo="/media-content/logo/96?mtime=1738156512",Арсенал
-http://cdn2.cgctv.cgc.ge/secure/1797573617/1797577517/r9dYbBQbO6BtLPAyZ0ILieYYu5YWU-tfRpzpMNJ_wDs/transcoder4/streams/media/arsenal-hd_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600453/1797604353/b992NCEtFAOgdZSO-t0XeXRKxcx9J8r5WVdXyRYQ33g/transcoder4/streams/media/arsenal-hd_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="175" tvg-logo="/media-content/logo/97?mtime=1738156581",Время: далекое и близкое
-http://cdn2.cgctv.cgc.ge/secure/1797573618/1797577518/ct-_sCMEtftSWYkka_6LonXX5QtrHXjmq_7mIUrLrls/transcoder10/streams/media/vremya-dalekoe-i-blizkoe_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600454/1797604354/f-dlp73uiMoYBSXu94MN-RrptwIKoCViCpk5_zJUPXs/transcoder10/streams/media/vremya-dalekoe-i-blizkoe_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="179" tvg-logo="/media-content/logo/98?mtime=1738156634",Усадьба ТВ
-http://cdn2.cgctv.cgc.ge/secure/1797573618/1797577518/xdMMbymqLj2O2dWt2vqsUSFsi3771d-k_fwlwbpLw04/transcoder7/streams/media/usadba-tv_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600454/1797604354/kY1x657E2SguhbK_d_x2IzpQziw_EU2ybb-y-YCzKtk/transcoder7/streams/media/usadba-tv_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="180" tvg-logo="/media-content/logo/99?mtime=1738156689",Охота и Рыбалка
-http://cdn2.cgctv.cgc.ge/secure/1797573618/1797577518/PcUGv-gtagulg_TfWM_5UWZJ2icA7Xzy3tF4cbjJQ6Y/transcoder6/streams/media/ohota-i-rybalka_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600454/1797604354/bPess-nkCMX5ZaLuE5jelfKhRLLNwp-tzJy9_qqleHQ/transcoder6/streams/media/ohota-i-rybalka_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="181" tvg-logo="/media-content/logo/100?mtime=1738156785",ITV
-http://cdn2.cgctv.cgc.ge/secure/1797573618/1797577518/-_8ipkMwcgUl6xBNLIFhp3fMmfq6FetMxUzZVC4aF1c/transcoder2/streams/media/itv_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600454/1797604354/nGFphNfA0FmOlsmeJoGw3LkYGDzWzDnglMLMoa8by8U/transcoder2/streams/media/itv_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="182" tvg-logo="/media-content/logo/101?mtime=1738156866",Техно 24
-http://cdn2.cgctv.cgc.ge/secure/1797573618/1797577518/JEh_Lwpp8ws1ip3FlP3aHiF33QjeGOR3zU5FFxtKqlM/transcoder9/streams/media/tehno-24_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600454/1797604354/UhgGsFbc9TkTo_smckd8mVOlJg_fIqO3KoKr4qy_gNk/transcoder9/streams/media/tehno-24_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="183" tvg-logo="/media-content/logo/102?mtime=1738156928",Food Network HD
-http://cdn2.cgctv.cgc.ge/secure/1797573619/1797577519/89GbaQggPMNv0MnpPswyqOJc8rBv_dzh16GNDR7RVM4/transcoder3/streams/media/food-network-hd_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600455/1797604355/zxrk8me9BWXttH5fh9vcOI8mVZovwJxK_G2lYaTyF5g/transcoder3/streams/media/food-network-hd_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="184" tvg-logo="/media-content/logo/197?mtime=1738399592",ключ
-http://cdn2.cgctv.cgc.ge/secure/1797573619/1797577519/oUd8XMHuJH3Cj0zKjGMti0AiNfwFzBZM30jAe-PrxUw/transcoder13/streams/media/kluch-hd_nc_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600455/1797604355/H0Mv7UaXHyNSnVaqadUX-ra7XFxXzUOtevxAkMkCGLc/transcoder13/streams/media/kluch-hd_nc_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="185" tvg-logo="/media-content/logo/198?mtime=1738564335",TLC
-http://cdn2.cgctv.cgc.ge/secure/1797573619/1797577519/Hsz2s12kh5UYf3pe03X_w5fHFDPmHRedcGm-Aq5twgI/transcoder4/streams/media/tlc-pan-regional-hd_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600455/1797604355/iViFhh-YgF3zBPU0qI2a4h24vNu3jhh5IGfEUMUtRnA/transcoder4/streams/media/tlc-pan-regional-hd_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="186" tvg-logo="/media-content/logo/199?mtime=1738564435",ID Extra
-http://cdn2.cgctv.cgc.ge/secure/1797573619/1797577519/CQuwkLJpdGChEGMZq331kJUMUsqrQyrxQzPmWl4Njwg/transcoder4/streams/media/id-extra_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600455/1797604355/IZNPGaa0_EHfYJ_xt60aNqf1IFtmsDPxxjq4N9YaoDc/transcoder4/streams/media/id-extra_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="187" tvg-logo="/media-content/logo/200?mtime=1738564517",Discovery Channel
-http://cdn2.cgctv.cgc.ge/secure/1797573619/1797577519/sEGwdBVqLPsDL_sFhEoJsYLOaPTerRhY61iwGLvexw8/transcoder10/streams/media/discovery-central-europe-hd_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600455/1797604355/K5Q1Bp4Hls-7_G47toNwLkn-h9zuZJeLyPllxAaHN04/transcoder10/streams/media/discovery-central-europe-hd_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="188" tvg-logo="/media-content/logo/201?mtime=1738564596",HGTV (Home and Garden TV)
-http://cdn2.cgctv.cgc.ge/secure/1797573619/1797577519/_cVactwJju4ooMI_Ws2g7Hp0T20jozjCfSy9STxn7JE/transcoder15/streams/media/hgtv-home-and-garden-tv_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600455/1797604355/SV4-kGB2SZqLjx7V87COH3jlFYI_WNN4gPQXH-YgJAM/transcoder15/streams/media/hgtv-home-and-garden-tv_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="189" tvg-logo="/media-content/logo/209?mtime=1761975990",TERRA
-http://cdn2.cgctv.cgc.ge/secure/1797573620/1797577520/kMSkEdSZArQvez3b1BtoPcI_ZWo2brrEkvU1aMYWcPc/transcoder12/streams/media/no-name_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600456/1797604356/wc2RXAypWUGYLgv9HQm97rvMS5fPYET60sbNgThsAu0/transcoder12/streams/media/no-name_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="203" tvg-logo="/media-content/logo/104?mtime=1738157048",Ru TV
-http://cdn2.cgctv.cgc.ge/secure/1797573620/1797577520/7lS_NoxIkIIBjxbuh7M9QROb8YA2w8n3zKjezN0LvkI/transcoder11/streams/media/ru-tv_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600456/1797604356/tAdl67ajTeUpnZdr9BOkIAdQsfNvC44VWEuH4eKyOD4/transcoder11/streams/media/ru-tv_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="205" tvg-logo="/media-content/logo/105?mtime=1738157106",Music Box
-http://cdn2.cgctv.cgc.ge/secure/1797573620/1797577520/qCdvLvxhouzVzmbdljbE-KU9ATOgDIshQXlxJJsA3RY/transcoder7/streams/media/music-box_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600456/1797604356/Q7JeTH3UytqLQbKz_N_WGWpd7pGjf_KcFOyFtt0YTu4/transcoder7/streams/media/music-box_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="206" tvg-logo="/media-content/logo/106?mtime=1742910332",MUZON
-http://cdn2.cgctv.cgc.ge/secure/1797573620/1797577520/5DlzYn_mVt1B1mVWVosiDPmGxY_ZNndhS97Ue4clcgg/transcoder7/streams/media/russian-music-box_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600456/1797604356/ASUZyRNy5DU8Nfj85LnA4xQetqe02nqYFP1gfBZL0ts/transcoder7/streams/media/russian-music-box_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="207" tvg-logo="/media-content/logo/107?mtime=1738157231",Шансон ТВ
-http://cdn2.cgctv.cgc.ge/secure/1797573620/1797577520/jidELGPnyLjUEW3sH8vJpW6lVmkG4Say8G9p4Avqaas/transcoder7/streams/media/shanson-tv_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600456/1797604356/fuq6o5YJNBfT6k_X4voSKeCg8yPjVB0jEXH1iSBfcX0/transcoder7/streams/media/shanson-tv_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="231" tvg-logo="/media-content/logo/111?mtime=1738157530",Fast&FunBox HD
-http://cdn2.cgctv.cgc.ge/secure/1797573620/1797577520/KkKeDalijLNw_-0fqv-TRSNChotfLJqmM8Fxtpn5oU8/transcoder15/streams/media/fast-funbox-hd_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600456/1797604356/xO4CMxV5XrEZa8tNj1gSywv97kXNzAN0CwEK0Rjx4lM/transcoder15/streams/media/fast-funbox-hd_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="233" tvg-logo="/media-content/logo/113?mtime=1738157628",360TuneBox
-http://cdn2.cgctv.cgc.ge/secure/1797573621/1797577521/KtzFwIdquHZUfipAxGvO-vp-Oa3gjy_VxSDMq6PvV9I/transcoder11/streams/media/360tunebox_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600457/1797604357/s-Pu3i5XZLqvk0wxkrNWWlhdDRQkQ6KdSZ7rTwceQJs/transcoder11/streams/media/360tunebox_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="238" tvg-logo="/media-content/logo/117?mtime=1738158014",Телекафе
-http://cdn2.cgctv.cgc.ge/secure/1797573621/1797577521/aXEZTWLXObvSYm8M0v7ez792s9fH5Epq_YHE32tHuiY/transcoder10/streams/media/telekafe_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600457/1797604357/rm-M2Fc5YhXW_ogIr6ig4STx1yR_yZlxJfq8Q_bfLRQ/transcoder10/streams/media/telekafe_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="239" tvg-logo="/media-content/logo/118?mtime=1738158082",Первый канал. Всемирная сеть
-http://cdn2.cgctv.cgc.ge/secure/1797573621/1797577521/hapAfa8bZ5CLEozyNZzmNhSoFq7r_Fa352oaHKfrH2I/transcoder7/streams/media/pervyy-kanal.-vsemirnaya-set_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600457/1797604357/YJT_DC-eeZ427PHeZwbuIMFHR2opnb63NdWL07WUELY/transcoder7/streams/media/pervyy-kanal.-vsemirnaya-set_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="240" tvg-logo="/media-content/logo/119?mtime=1738158150",Перец
-http://cdn2.cgctv.cgc.ge/secure/1797573621/1797577521/11z2bVNzS5xn8EzN87YKl83AwLu_f12LAeD3yBrSBJM/transcoder7/streams/media/perec_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600457/1797604357/U-0Na6KKqgii7SLJ56iMhWiOk5OuO5q-2b5c3A8L_DA/transcoder7/streams/media/perec_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="241" tvg-logo="/media-content/logo/120?mtime=1738158295",Пятница
-http://cdn2.cgctv.cgc.ge/secure/1797573621/1797577521/aK7Brjpe3zcqsb_QwKLxWUrfdT4REkgH-wFBTXigaMo/transcoder7/streams/media/pyatnica_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600457/1797604357/5V8jLBXXrPuKhzS-7_a7w4Aa8oHR20Bx-a8o9Dz1zsk/transcoder7/streams/media/pyatnica_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="244" tvg-logo="/media-content/logo/123?mtime=1738158564",Fashion Box
-http://cdn2.cgctv.cgc.ge/secure/1797573621/1797577521/zEv8yV4_NOMspE0Cg0ET_WbnlAs1UCr6lOxHtA610y4/transcoder11/streams/media/fashion-box_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600458/1797604358/sYPlj6Kga5cUSgKK81Qea7srpVeWZO3lmot_18naTDo/transcoder11/streams/media/fashion-box_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="245" tvg-logo="/media-content/logo/124?mtime=1738158758",СТС International
-http://cdn2.cgctv.cgc.ge/secure/1797573622/1797577522/ux2UUMmAP_7y4t-wJIDmM_hshow0SgFp-NDlD0s6lCk/transcoder7/streams/media/sts-international_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600458/1797604358/jXkK3stv9XvAjNKsoks6jn0JEZkgo8Pp5EQKsJ_Gk1I/transcoder7/streams/media/sts-international_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="246" tvg-logo="/media-content/logo/125?mtime=1738158873",ТНТ 4
-http://cdn2.cgctv.cgc.ge/secure/1797573622/1797577522/k-HPcLs6QWRbMPaRcyjhaabsyq4wybFd8V3mMuAlFbQ/transcoder4/streams/media/tnt-4_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600458/1797604358/0k9LT7mvSajspgdki9tYp7MHb8_5AY0jkjtIpqW3UQY/transcoder4/streams/media/tnt-4_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="250" tvg-logo="/media-content/logo/128?mtime=1738159097",Домашний
-http://cdn2.cgctv.cgc.ge/secure/1797573622/1797577522/tbHgymhyZtGZ0PNrZoP3A2y4F-GAoJjV9NDKKvY-2Rg/transcoder12/streams/media/domashniy_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600458/1797604358/HGOwSqk5BmaLgI4yXhvUsxX7v6fBAZusSkeonnZ-kPM/transcoder12/streams/media/domashniy_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="252" tvg-logo="/media-content/logo/130?mtime=1738213614",ТВ Центр
-http://cdn2.cgctv.cgc.ge/secure/1797573622/1797577522/scaBMzV385yuYuXX_-vCv4bQnXKB8FlmpHGc7oRddac/transcoder12/streams/media/tv-centr_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600458/1797604358/KawbgfKvTo_D7zOJMggTmv7z08YvUNQJRaMjI-upFuQ/transcoder12/streams/media/tv-centr_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="253" tvg-logo="/media-content/logo/131?mtime=1738213676",ТНТ Comedy
-http://cdn2.cgctv.cgc.ge/secure/1797573622/1797577522/lMukWbnSTSWrPcrXO3EqOfhPhyBAmVCXujsuXrgWX9Y/transcoder3/streams/media/tnt-comedy_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600458/1797604358/iKCdODDcjyL9_fr6gfyEcgoVAay5423YazWdSoyK_XM/transcoder3/streams/media/tnt-comedy_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="255" tvg-logo="/media-content/logo/133?mtime=1738213810",parvana TV
-http://cdn2.cgctv.cgc.ge/secure/1797573622/1797577522/O7r444nugkh6gyg6GyZXIq84ld0lsltGHvLns7pALcs/transcoder16/streams/media/parvana_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600459/1797604359/13ZWwgr9klpyb21T09CfnFas_6_sSce-ytEYCz0d7g8/transcoder16/streams/media/parvana_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="256" tvg-logo="/media-content/logo/212?mtime=1763471710",НТВ Стиль
-http://cdn2.cgctv.cgc.ge/secure/1797573623/1797577523/W7_f_EBX5XtJmNGJ_0PWFKs86qj8QmnbLf9fMIor1AY/transcoder8/streams/media/ntv-stil_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600459/1797604359/3eN--WTUProZuBhKrGZnfGbYIOTcnSKzKJYtgcn7ocs/transcoder8/streams/media/ntv-stil_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="270" tvg-logo="/media-content/logo/134?mtime=1784719851",RTVi
-http://cdn2.cgctv.cgc.ge/secure/1797573623/1797577523/3tXHz-Ulb_ntfVs1TfqdJEeLz632Nzm9nuFhuBOxct4/transcoder7/streams/media/RtvI_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600459/1797604359/X7ljsGC3WpSJqIuoRENGsGB9f1RZrfKBrC54jLImZb4/transcoder7/streams/media/RtvI_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="284" tvg-logo="/media-content/logo/141?mtime=1738214376",ATV
-http://cdn2.cgctv.cgc.ge/secure/1797573623/1797577523/kr154OG1ONcTOhJUeCCC7JXVRHVM0XPt3Jkc1HIPsUE/transcoder9/streams/media/atv_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600459/1797604359/-mZLqlroTX6MTENb1hgWgfgz98IPpuxKnUm3A7y6o7c/transcoder9/streams/media/atv_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="288" tvg-logo="/media-content/logo/144?mtime=1738214571",Euronews
-http://cdn2.cgctv.cgc.ge/secure/1797573623/1797577523/3t7lDOozkPG4oeeci7DurI_jRtjbpodRp6WjOZXN7ng/transcoder7/streams/media/euronews_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600459/1797604359/aah2DmcHWCQMlUvAR9_WvZ_oFJ5YScbHuSvSIcUr2jE/transcoder7/streams/media/euronews_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="293" tvg-logo="/media-content/logo/145?mtime=1738214652",CBC
-http://cdn2.cgctv.cgc.ge/secure/1797573623/1797577523/UK18BfTCsS1kxAIpl7czlycpKomlT76Q-Tnbuf2-4nI/transcoder14/streams/media/cbc_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600459/1797604359/mVrO8dxDVwZWKwNs1TcVVD5dOyd0g_69qaCjVKE5CV8/transcoder14/streams/media/cbc_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="294" tvg-logo="/media-content/logo/211?mtime=1762175014",CNN
-http://cdn2.cgctv.cgc.ge/secure/1797573623/1797577523/vgkpSOsZzQWwv_LPwO7h3EQGmrSXE_zA9BCevzbk5ZE/transcoder1/streams/media/cnn_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600460/1797604360/S98a0UliqcBQVqs1cSv1DLpFdjO4JMv1ZaTAioToLFY/transcoder1/streams/media/cnn_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="341" tvg-logo="/media-content/logo/146?mtime=1738214718",TV 25
-http://cdn2.cgctv.cgc.ge/secure/1797573624/1797577524/22sW5ZmaCyg4SMDEHKn7moEdTOFqI58UE0CgTGgRiUs/transcoder14/streams/media/tv-25_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600460/1797604360/jTYqBTUP-GFgfcrRO3C7THzwo5KIKoXlB7ehe8Pv5hU/transcoder14/streams/media/tv-25_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="342" tvg-logo="/media-content/logo/147?mtime=1738214779",ობიექტივი
-http://cdn2.cgctv.cgc.ge/secure/1797573624/1797577524/UgBL2xK5DzJQ5DpKcjfowvnkL57-4SzcqthbNxkfRoY/transcoder8/streams/media/obiek-tivi_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600460/1797604360/UqMF0EPx_-DLfcfVmdPC0eyYo0XE95pRiQA0Zcbg_dQ/transcoder8/streams/media/obiek-tivi_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="343" tvg-logo="/media-content/logo/148?mtime=1738214840",გირჩი
-http://cdn2.cgctv.cgc.ge/secure/1797573624/1797577524/lxlM2Romd9W_w3pfKowa3s4mUjCuz02ZrjAVmUs2tAY/transcoder17/streams/media/girchi-tv_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600460/1797604360/s3YdSkBJ9O4TaXdidKSYmXQnm_2OSzVCN0lE3OUcNX4/transcoder17/streams/media/girchi-tv_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="344" tvg-logo="/media-content/logo/149?mtime=1738214897",რიონი
-http://cdn2.cgctv.cgc.ge/secure/1797573624/1797577524/CgLz01e2Otu5KGgnj58hy5TJY9m2FhHSMeru7ILJXco/transcoder17/streams/media/service_1280x720_1/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600460/1797604360/rYEJL5d-dK7KBiRDV3pgpYQToRaCkeKgl425iipDH4s/transcoder17/streams/media/service_1280x720_1/index.m3u8
 #EXTINF:-1 tvg-chno="345" tvg-logo="/media-content/logo/150?mtime=1738214957",რიონი 2
-http://cdn2.cgctv.cgc.ge/secure/1797573624/1797577524/7d1B9vHU_Uy_WeHfJh54Owy1V5X6H37Wy4dY8E_EQAc/transcoder17/streams/media/service_1920x1080_9/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600460/1797604360/M7svLB6XGOkk6WnauFWq5_p4UJ3_5kRedkx6HpDm4tc/transcoder17/streams/media/service_1920x1080_9/index.m3u8
 #EXTINF:-1 tvg-chno="349" tvg-logo="/media-content/logo/152?mtime=1738215078",მეგა TV
-http://cdn2.cgctv.cgc.ge/secure/1797573624/1797577524/7vj5whbSpy7HFUpBlDEYsArvawmZOpCuCTWcfMiEgKA/transcoder15/streams/media/mega_1280x720/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600461/1797604361/HjSFJqffMU2MykLmOgBk8ipfi0VS5ujtO9SV-Fg_tqc/transcoder15/streams/media/mega_1280x720/index.m3u8
 #EXTINF:-1 tvg-chno="350" tvg-logo="/media-content/logo/153?mtime=1738215128",დია
-http://cdn2.cgctv.cgc.ge/secure/1797573625/1797577525/B1YNSCb1ODSuKOdNx6G0hOQVrN70cfLgBvoI34RnVrg/transcoder17/streams/media/dia_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600461/1797604361/H8JS2fJFcsEf5wMw_DoWb_hpZxbcfs8SFhhsSITTB8g/transcoder17/streams/media/dia_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="351" tvg-logo="/media-content/logo/154?mtime=1738215181",აგროგარემო
-http://cdn2.cgctv.cgc.ge/secure/1797573625/1797577525/jbXAmilXTbrMhngFqY63MIffubmRqeeyyR7HbiJhQ24/transcoder17/streams/media/service_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600461/1797604361/wuYfo49pbePP4kneBJ6sWL415giTruFetUa3QbRBxx8/transcoder17/streams/media/service_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="352" tvg-logo="/media-content/logo/155?mtime=1738215236",თრიალეთი
-http://cdn2.cgctv.cgc.ge/secure/1797573625/1797577525/Pol5gepdyEEyBi4YWEmCE5Pj1Xi6H61PWTTrZo5pP2A/transcoder17/streams/media/service_1280x720_2/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600461/1797604361/02HzDrFDOXAJzDxKyP3zsgqsLDocdxhtpMODPn6Bp5I/transcoder17/streams/media/service_1280x720_2/index.m3u8
 #EXTINF:-1 tvg-chno="353" tvg-logo="/media-content/logo/156?mtime=1738215288",სტარვიზია
-http://cdn2.cgctv.cgc.ge/secure/1797573625/1797577525/a3DM8ghL0u7oxqYwt2bwLqRLpgG1L1PB2rHUVLHaoFE/transcoder15/streams/media/starvizia_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600461/1797604361/ilz86vLlc8_wrXk4PnRx5sL-cJ4LSNzP9_Rkdge1dLM/transcoder15/streams/media/starvizia_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="354" tvg-logo="/media-content/logo/157?mtime=1738215357",იმერვიზია
-http://cdn2.cgctv.cgc.ge/secure/1797573625/1797577525/lklIghkcxX1QUoWwtjdDYrZi2jjdePCSsAP1vqIVwVU/transcoder17/streams/media/service_1280x720_3/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600462/1797604362/yp84fLlixAWGoQ_JhNKArRiPGBPKJd03wVxW03Rbfwk/transcoder17/streams/media/service_1280x720_3/index.m3u8
 #EXTINF:-1 tvg-chno="358" tvg-logo="/media-content/logo/158?mtime=1738215414",დარდიმანდი
-http://cdn2.cgctv.cgc.ge/secure/1797573625/1797577525/_5T3B_UZqZTLXXY0BXdCgW4fk7_A3piR2XWz1M7aCck/transcoder17/streams/media/service_1920x1080_10/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600462/1797604362/OR3cC7GBZMfPjDWshwY8GFdqfDadXhMLKN9WDjF8W-M/transcoder17/streams/media/service_1920x1080_10/index.m3u8
 #EXTINF:-1 tvg-chno="361" tvg-logo="/media-content/logo/160?mtime=1738215501",აგრო ტვ
-http://cdn2.cgctv.cgc.ge/secure/1797573626/1797577526/3JqxJ-hVfv4J-VFpe42NMi_xg_wJXFMxMg5qZyM0yxg/transcoder17/streams/media/agro-tv_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600462/1797604362/iDsDNVxdUjiTdOE4F1d3p5O0MwTwAEVFZ4kVQQI8k4o/transcoder17/streams/media/agro-tv_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="362" tvg-logo="/media-content/logo/161?mtime=1738215584",Mall TV
-http://cdn2.cgctv.cgc.ge/secure/1797573626/1797577526/DJQJblt1fQASxvbEkSeL46WCgtndakXEB-ZisONoLD0/transcoder17/streams/media/mall-tv_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600462/1797604362/Yfd2uJv3YdQ5ywUkUMB9lPYurHsspTf6kGDzxlErNog/transcoder17/streams/media/mall-tv_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="363" tvg-logo="/media-content/logo/162?mtime=1738215640",ტოკ ტვ
-http://cdn2.cgctv.cgc.ge/secure/1797573626/1797577526/Zh9zXgoOzoLYJHEzdCpEY85hlnTsOVMM2P3syOW3VbA/transcoder17/streams/media/service_1920x1080_5/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600462/1797604362/y9wvwFymGYEX68JRJ0lC1RZpQhGX4byd2vyCT-uGjWg/transcoder17/streams/media/service_1920x1080_5/index.m3u8
 #EXTINF:-1 tvg-chno="366" tvg-logo="/media-content/logo/164?mtime=1738215716",PK TV
-http://cdn2.cgctv.cgc.ge/secure/1797573626/1797577526/RXzImkA1NUXT_8OEdoD9W8o-ZPm0rSqro6myizeuF58/transcoder17/streams/media/service_1920x1080_6/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600462/1797604362/pzNxw56Z1v2b5uCzKl_L8dZiLybvgFelNFZ2jUodX7s/transcoder17/streams/media/service_1920x1080_6/index.m3u8
 #EXTINF:-1 tvg-chno="368" tvg-logo="/media-content/logo/165?mtime=1738215771",კომედი არხი
-http://cdn2.cgctv.cgc.ge/secure/1797573626/1797577526/3wvWqmRgPjhDTcjEMTXULomEOHRKNPPuQ4C2mzZo8TE/transcoder12/streams/media/komedi-arxi_720x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600463/1797604363/gQfMKeMaYTewgy62_4zICp1ihAg3N9eN7wD1VstCUWo/transcoder12/streams/media/komedi-arxi_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="369" tvg-logo="/media-content/logo/166?mtime=1738215834",სამეფო
-http://cdn2.cgctv.cgc.ge/secure/1797573626/1797577526/lAj1qipK2zqhxaGoO-P2f_n_6bBIOA-zStTE0lN_w6s/transcoder15/streams/media/samep-o_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600463/1797604363/r5ZuYDX3V_x10I73NFOm0d3JP1plwyMFlhJZJflhT2w/transcoder15/streams/media/samep-o_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="372" tvg-logo="/media-content/logo/168?mtime=1738215905",Batumi TV
-http://cdn2.cgctv.cgc.ge/secure/1797573627/1797577527/WpXzFIm0_W6owf4BPAo3Hi-6xtDLAWrNW1qL2eJf_Us/transcoder17/streams/media/bat-umi_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600463/1797604363/nJzmgCsU2X3eowwd7ikxsvv9RQBOekTEncvqeHpxzQo/transcoder17/streams/media/bat-umi_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="373" tvg-logo="/media-content/logo/169?mtime=1738215960",Marneuli TV
-http://cdn2.cgctv..ge/secure/1797573627/1797577527/lYzJKTEykiOj4gEqxKCZpNkNyMsjoW-Bu3c0efjEs-8/transcoder14/streams/media/marneuli-tv_720x576/index.m3u8
+http://cdn2.cgctv..ge/secure/1797600463/1797604363/tPjSgZTnMXsxdp4z20cm1pkP-eCgSBoU0JV5bLEZWQA/transcoder14/streams/media/marneuli-tv_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="375" tvg-logo="/media-content/logo/170?mtime=1738216019",SHONI TV
-http://cdn2.cgctv.cgc.ge/secure/1797573627/1797577527/jdkkwdM3yGUnV8J98-R-fxgxwESBTPWXT8FBb-igQpk/transcoder17/streams/media/shoni-tv_768x576/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600463/1797604363/oKS_4c2Cgi-Whg1KSEdCB7ZyklizWUNz9KE0zpH1fFc/transcoder17/streams/media/shoni-tv_768x576/index.m3u8
 #EXTINF:-1 tvg-chno="377" tvg-logo="/media-content/logo/172?mtime=1738216091",არგო
-http://cdn2.cgctv.cgc.ge/secure/1797573627/1797577527/aP6jeVG2HL7DN-IOX4hszJsah0SrBLlenQx7LbJKE_Y/transcoder17/streams/media/service_1280x720/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600463/1797604363/q6MvswXbmU0ZYgH2ZbYsCLjm9JtpB0mEY3a90uwCbSk/transcoder17/streams/media/service_1280x720/index.m3u8
 #EXTINF:-1 tvg-chno="378" tvg-logo="/media-content/logo/173?mtime=1738216152",Meteo24
-http://cdn2.cgctv.cgc.ge/secure/1797573627/1797577527/mNUR4j3VnStkqPxHZxMl0ZaIoYAoEdN2HxqC_jHi-7s/transcoder17/streams/media/service_1920x1080_4/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600464/1797604364/z5Yj1Z7MuZ0EBHUu8_4Ag-XZgw5fSaMCeLBH_nSx9vA/transcoder17/streams/media/service_1920x1080_4/index.m3u8
 #EXTINF:-1 tvg-chno="379" tvg-logo="/media-content/logo/174?mtime=1738216209",ალტ-ინფო
-http://cdn2.cgctv.cgc.ge/secure/1797573628/1797577528/7GbVYT4l_HzFnixFvKIqkfRuNmx0KSe5Y9MJ0AGJrZ8/transcoder17/streams/media/service_1920x1080_2/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600464/1797604364/hPpPIDevkEOeJSSf25uvxogeHdwmfl_p6SD4Pl9fGvQ/transcoder17/streams/media/service_1920x1080_2/index.m3u8
 #EXTINF:-1 tvg-chno="380" tvg-logo="/media-content/logo/175?mtime=1738216259",მზე
-http://cdn2.cgctv.cgc.ge/secure/1797573628/1797577528/qYX_Uw3psbgyaZ0OOzIoep25V2BOSfoAZgo9AkeX2no/transcoder17/streams/media/mze_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600464/1797604364/nocLLZgZBJvoLZItXRSIY4rAIagFonjBNtqdFrgONLE/transcoder17/streams/media/mze_1920x1080/index.m3u8
 #EXTINF:-1 tvg-chno="381" tvg-logo="/media-content/logo/176?mtime=1738216312",BMG
-http://cdn2.cgctv.cgc.ge/secure/1797573628/1797577528/sIdzzo65FUJTYnTcyr9m7OfE2-Wh5bp8XQZioOH4C5Y/transcoder17/streams/media/service_1920x1080_7/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600464/1797604364/tXB4f5pFzKgPUoIaRWPN08R8GGfF1xr_cWzdnZaLXIE/transcoder17/streams/media/service_1920x1080_7/index.m3u8
 #EXTINF:-1 tvg-chno="382" tvg-logo="/media-content/logo/177?mtime=1738216366",TVC
-http://cdn2.cgctv.cgc.ge/secure/1797573628/1797577528/K4EnQ_KFg4rW71Ah3Hv9IY057zd14ILDWU_5qFccJLQ/transcoder17/streams/media/service_1920x1080_1/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600464/1797604364/SfmhAgUX7cRS-riiwQCWTqm3wzUDz7VfSSSM_W06gUM/transcoder17/streams/media/service_1920x1080_1/index.m3u8
 #EXTINF:-1 tvg-chno="384" tvg-logo="/media-content/logo/219?mtime=1788170549",Georgian Times
-http://cdn2.cgctv.cgc.ge/secure/1797573628/1797577528/u8ZQ9jAg_SVuBm4dz9ucEG-Wk1BuiwO_utZvBX2FOew/transcoder13/streams/media/service_1920x1080/index.m3u8
+http://cdn2.cgctv.cgc.ge/secure/1797600464/1797604364/jfdlMaCaugiAT0xiedfec9LB0Tv88wbkX77gAMbuwvk/transcoder13/streams/media/service_1920x1080/index.m3u8
