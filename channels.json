@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T18:33:32.553673+00:00",
+  "updated_at": "2026-12-18T22:34:46.279141+00:00",
   "count": 149,
   "channels": [
     {
@@ -7,1043 +7,1043 @@
       "media_content_code": 1,
       "name": "1 არხი HD",
       "logo_url": "/media-content/logo/1?mtime=1670834947",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618480/1797622380/h3xU6R5-7Ur4Y09POo0_TjaX80cKt_FtHDmsdyvUuss/transcoder17/streams/media/tv-101_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632960/1797636860/pbT1ah0JkBLNE6d1lS1vz0SjR3qJsS2hwPqV-JnBICo/transcoder17/streams/media/tv-101_1920x1080/index.m3u8"
     },
     {
       "number": 2,
       "media_content_code": 2,
       "name": "1 არხი – სპორტი",
       "logo_url": "/media-content/logo/2?mtime=1723094213",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618480/1797622380/k-ytukfdo6rc2GWwc4qpyRGrEko1KkxDo2MvrfTFOYA/transcoder17/streams/media/tv-102_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632960/1797636860/rrXCyOqgcqPcH7BU13vK4nClRGpQNZabD_JU3_UI9UE/transcoder17/streams/media/tv-102_1920x1080/index.m3u8"
     },
     {
       "number": 3,
       "media_content_code": 3,
       "name": "რუსთავი 2",
       "logo_url": "/media-content/logo/3?mtime=1670834966",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618480/1797622380/u2KAewswrhYYFvQ8_63yfX5nApd8nVxBJOIyv4vxq9A/transcoder5/streams/media/rust-avi-2-hd_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632960/1797636860/4ZNIq_AEL9RullZmLenGlYOZh5HRr8t-D1IKjCwc1lc/transcoder5/streams/media/rust-avi-2-hd_1920x1080/index.m3u8"
     },
     {
       "number": 4,
       "media_content_code": 4,
       "name": "იმედი HD",
       "logo_url": "/media-content/logo/4?mtime=1670834973",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618481/1797622381/fr5cLqRoHhC9V391d8RONnFlJOMUOIQJnjWTyctn79g/transcoder4/streams/media/imedi_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632960/1797636860/k_XkJsF_SCuOzDy2Ck_b7zqjUK9_OhPrHnzUk1Im0xQ/transcoder4/streams/media/imedi_1920x1080/index.m3u8"
     },
     {
       "number": 5,
       "media_content_code": 5,
       "name": "TV 4 HD",
       "logo_url": "/media-content/logo/5?mtime=1670418733",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618481/1797622381/hnaqcjbCs-HsOV4_0olAaNcjOkcKJSjzY_YLLcS2H5Q/transcoder1/streams/media/tv-4-hd_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632961/1797636861/rTXzTfCB76kLUL5X-gAN3YkAMPFjOBwfDPeXATV4ERU/transcoder1/streams/media/tv-4-hd_1920x1080/index.m3u8"
     },
     {
       "number": 6,
       "media_content_code": 6,
       "name": "TV პირველი",
       "logo_url": "/media-content/logo/6?mtime=1670835016",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618481/1797622381/p5Y5dVEqC3ky-Z2RMYHbX238qjPgAhtjGeQLIo1V_f4/transcoder1/streams/media/tv-pirveli_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632961/1797636861/ZehSZPoW7FvxJTL_kz5HVDI77y5Tt9XihKdIbP6AXic/transcoder1/streams/media/tv-pirveli_720x576/index.m3u8"
     },
     {
       "number": 7,
       "media_content_code": 7,
       "name": "კავკასია",
       "logo_url": "/media-content/logo/7?mtime=1670835056",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618481/1797622381/nBrKMwWfURprskurTc4vmQo6QlwwNbLgysz6dqEhttc/transcoder14/streams/media/kavkasia_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632961/1797636861/optcchpOB4MrojAJW5X4FhIjaztP7zftcs7HEotPsIs/transcoder14/streams/media/kavkasia_720x576/index.m3u8"
     },
     {
       "number": 8,
       "media_content_code": 8,
       "name": "ერთსულოვნება",
       "logo_url": "/media-content/logo/8?mtime=1670835158",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618481/1797622381/ymYbJzEjTQVZzIoLgrzCer-EP1MtGMN5LVeMZas1XE0/transcoder2/streams/media/ertsulovneba_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632961/1797636861/iNHqUGw-50orha4GvyXlys5rjpngoKaCFC91HjpOggo/transcoder2/streams/media/ertsulovneba_1920x1080/index.m3u8"
     },
     {
       "number": 9,
       "media_content_code": 9,
       "name": "ქართული არხი",
       "logo_url": "/media-content/logo/9?mtime=1670835075",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618482/1797622382/0D0TPcZwMcu78mWaNWxQRi3eydR2NUfV_47RuViaYKc/transcoder11/streams/media/service01_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632961/1797636861/RdevR0TGvL7_pTGx4AevgalbTBMW4mwLI8xqaOqLaXw/transcoder11/streams/media/service01_720x576/index.m3u8"
     },
     {
       "number": 10,
       "media_content_code": 10,
       "name": "აფხაზეთის ხმა HD",
       "logo_url": "/media-content/logo/10?mtime=1670568169",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618482/1797622382/CSTVIAfuVZS8kNIQgX5_1ALtaLh8qzrbkllnI2AOmQs/transcoder17/streams/media/service_1920x1080_8/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632962/1797636862/nLI3K0HchrVWny21WMH4zuNmHTaFo43vLClLYitdP8w/transcoder17/streams/media/service_1920x1080_8/index.m3u8"
     },
     {
       "number": 11,
       "media_content_code": 11,
       "name": "პალიტრა TV",
       "logo_url": "/media-content/logo/11?mtime=1670835090",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618482/1797622382/qcNxHpSvTx2kYbc4SyHR8UJxv8oWHgkeyXbr71PyH8s/transcoder2/streams/media/palitra-tv_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632962/1797636862/c8q4MR-escQyG4l6B4JDhGS6E8FiffgGeKlhym5DvoI/transcoder2/streams/media/palitra-tv_720x576/index.m3u8"
     },
     {
       "number": 13,
       "media_content_code": 13,
       "name": "ფორმულა",
       "logo_url": "/media-content/logo/13?mtime=1670835107",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618482/1797622382/beObJZ4GiUemhcxLbyl9LHGdfzStr9gnfHGO2uMuixA/transcoder10/streams/media/p-ormula_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632962/1797636862/TLDH5aWxcl4dyKLuKMNKVC2ZU4bFJfZWdhwGM32LGwE/transcoder10/streams/media/p-ormula_1920x1080/index.m3u8"
     },
     {
       "number": 14,
       "media_content_code": 14,
       "name": "აჭარა TV",
       "logo_url": "/media-content/logo/14?mtime=1670835115",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618482/1797622382/WvU0Ahjv8JO3TwxLNfnZ1dJ0kVmowH3jtZIjZkW7tJI/transcoder8/streams/media/achara-tv_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632962/1797636862/nAO8oBb9vLr1jw4pgqrScxxocY6eV1UylCHWCwYPOH4/transcoder8/streams/media/achara-tv_720x576/index.m3u8"
     },
     {
       "number": 15,
       "media_content_code": 15,
       "name": "მარაო",
       "logo_url": "/media-content/logo/15?mtime=1670835122",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618483/1797622383/ContERY8BLL768L-Ij1zhA2y3rxwk-8KjfBaBEpUsY0/transcoder8/streams/media/marao_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632962/1797636862/zdqscQTEnEC4o_s6WjoVOScrgqHP9ge_gaan8OXak-Y/transcoder8/streams/media/marao_1920x1080/index.m3u8"
     },
     {
       "number": 16,
       "media_content_code": 16,
       "name": "GDS",
       "logo_url": "/media-content/logo/16?mtime=1670835136",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618483/1797622383/Goy4Q9Vq3pIIbWg1-mOncpkj8n1MDx7qidUYMZvwTs4/transcoder9/streams/media/service_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632962/1797636862/nkHwi7uDYQiI2rnlXzQ0qbPQEjSX7vZdnZNxgxSVHhA/transcoder9/streams/media/service_1920x1080/index.m3u8"
     },
     {
       "number": 17,
       "media_content_code": 17,
       "name": "მაესტრო",
       "logo_url": "/media-content/logo/17?mtime=1760295830",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618483/1797622383/stQYEw3l_6CYsOeFV9B9Dof7x6NFC1XqUlLuc-LZYOU/transcoder8/streams/media/maestro_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632963/1797636863/Mux00pbJ1O3Kwkj58wDJGgwQDWAUlpTlQJye9Kdl7HQ/transcoder8/streams/media/maestro_720x576/index.m3u8"
     },
     {
       "number": 19,
       "media_content_code": 19,
       "name": "POS TV",
       "logo_url": "/media-content/logo/19?mtime=1670568126",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618483/1797622383/U6jECags8fYHVBub13NEPWSQUBAMEZ9hUJwQS7NRz-4/transcoder14/streams/media/pos-tv_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632963/1797636863/8_sG-2QtoUYvlH2tLoNVUXzYo58SOzdmqNJddxs3tQw/transcoder14/streams/media/pos-tv_720x576/index.m3u8"
     },
     {
       "number": 20,
       "media_content_code": 20,
       "name": "setanta sports 3",
       "logo_url": "/media-content/logo/20?mtime=1670835288",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618483/1797622383/x1CXjNyCtlF9fBtUzcdhmI5uDa2mRPGEXvYMg8oTAS8/transcoder8/streams/media/tv-101_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632963/1797636863/vL-YyxYhcBU-ZZvNFOJvK-Bh17-pPyM78hr7umd7CXU/transcoder8/streams/media/tv-101_1920x1080/index.m3u8"
     },
     {
       "number": 22,
       "media_content_code": 21,
       "name": "Silk უნივერსალი",
       "logo_url": "/media-content/logo/21?mtime=1738151151",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618484/1797622384/AcsyjpIyCankoPuROzMdgBkoj9gDMYFGS5XFCnJOKwg/transcoder2/streams/media/silk-universali_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632963/1797636863/VGS-D_vV-VzXFIlUbHBENvh98Bo0rjsgBTPsDhHbObc/transcoder2/streams/media/silk-universali_720x576/index.m3u8"
     },
     {
       "number": 23,
       "media_content_code": 22,
       "name": "Setanta Sports 1",
       "logo_url": "/media-content/logo/22?mtime=1738151214",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618484/1797622384/PSObubJd3MEx4bdSO3_9wfKzNURGiazmt4UzR9EIco8/transcoder2/streams/media/Setanta_Georgia1_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632963/1797636863/rd3s1gdP2BDe1hrEEyqjBfKc3QQ9GiQ-SxGOpnKT-8A/transcoder2/streams/media/Setanta_Georgia1_1920x1080/index.m3u8"
     },
     {
       "number": 24,
       "media_content_code": 23,
       "name": "Setanta Sports 2",
       "logo_url": "/media-content/logo/23?mtime=1738151297",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618484/1797622384/ZT1EoLc0s6dlflLvoyxpsDXDkty_TnpT-4YRZwV2_5c/transcoder2/streams/media/Setanta_Georgia2_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632963/1797636863/ApZInbfqDdg89OqedDeCitzvRtWt3cJLtpsmZwbiL6U/transcoder2/streams/media/Setanta_Georgia2_1920x1080/index.m3u8"
     },
     {
       "number": 27,
       "media_content_code": 24,
       "name": "ТВ Спорт",
       "logo_url": "/media-content/logo/24?mtime=1738151450",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618484/1797622384/lMQujNfRMGf35yxE_h55GJIjNxQ909KnGjeZFrvoKYw/transcoder15/streams/media/sportivnyy-hd_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632964/1797636864/TgJ6eRPmqii_z_1RUcCYOHe6rvmFAMrqXEmjNDGqzAE/transcoder15/streams/media/sportivnyy-hd_1920x1080/index.m3u8"
     },
     {
       "number": 28,
       "media_content_code": 25,
       "name": "რაგბი TV",
       "logo_url": "/media-content/logo/25?mtime=1738151712",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618485/1797622385/PY_LMkPpURVc_DGVhwQKEtZa17kPiKUryan1cHb3Uh8/transcoder3/streams/media/ragbi_tv_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632964/1797636864/xkZSuP-O3SBpm2KlN2yNig9OHakECHmsAdPF0uOJDiM/transcoder3/streams/media/ragbi_tv_1920x1080/index.m3u8"
     },
     {
       "number": 34,
       "media_content_code": 202,
       "name": "Eurosport 1",
       "logo_url": "/media-content/logo/202?mtime=1738564672",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618485/1797622385/KPVnQWkGcwUVZebl7xGAktAeMn6obZGHpHnyJ_KJ_fo/transcoder15/streams/media/_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632964/1797636864/qwQBGNIT1N1S_u3KSwwit-GutQGWCzCe4Jdz878JQMM/transcoder15/streams/media/_1920x1080/index.m3u8"
     },
     {
       "number": 35,
       "media_content_code": 203,
       "name": "Eurosport 2",
       "logo_url": "/media-content/logo/203?mtime=1738564757",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618485/1797622385/J89wzBgHYid6TVvxU66fZLos_uVNJbt8p9bM340fIx0/transcoder15/streams/media/eurosport-2_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632964/1797636864/dG08ozjKq-Ji99jHDNLfWqTg2QM5l3VUjOe7EjiZy2w/transcoder15/streams/media/eurosport-2_1920x1080/index.m3u8"
     },
     {
       "number": 36,
       "media_content_code": 204,
       "name": "УДАР",
       "logo_url": "/media-content/logo/204?mtime=1742910541",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618485/1797622385/p3d4c76wfRMC_1ofVhioraNREh55XunoJ-1Js6SzmFM/transcoder10/streams/media/udartv_sng_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632964/1797636864/_MM7F4lC66ECKY9Ouret9ZGY15sF8n6vVyX_mlJnFJ0/transcoder10/streams/media/udartv_sng_1920x1080/index.m3u8"
     },
     {
       "number": 37,
       "media_content_code": 220,
       "name": "TV8",
       "logo_url": "/media-content/logo/220?mtime=1797348168",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618485/1797622385/KjnVBKsl_7g3gSEC6-m22Bt_GHRkWuW066Nx7lbGd2o/transcoder17/streams/media/tv-8_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632964/1797636864/yIVjs_PuxmWPZlRrkHrznihjsMrp41V29i0BOVoZ5uE/transcoder17/streams/media/tv-8_1920x1080/index.m3u8"
     },
     {
       "number": 38,
       "media_content_code": 215,
       "name": "TV 8 PLUS",
       "logo_url": "/media-content/logo/215?mtime=1797348172",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618486/1797622386/_7GqIwPyJKuXtywscF4Dxf5-xK2YG8nPGEctX-EVaTE/transcoder17/streams/media/aia-tv_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632965/1797636865/HDLrMfcGg4AHoB51GJ27kgJC9OBw05oaacnscg6-Fz8/transcoder17/streams/media/aia-tv_1920x1080/index.m3u8"
     },
     {
       "number": 66,
       "media_content_code": 34,
       "name": "viju TV 1000",
       "logo_url": "/media-content/logo/34?mtime=1738152379",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618486/1797622386/4cZzq20ne3I3Q0iukpDtl57uW_WxlmfO7Ma2h_knaP8/transcoder3/streams/media/tv-1000_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632965/1797636865/eAlySgpPINYrhCilxtZ0FlWM_VNdZFYb2BfnFo_OzhU/transcoder3/streams/media/tv-1000_720x576/index.m3u8"
     },
     {
       "number": 67,
       "media_content_code": 35,
       "name": "viju TV 1000 action",
       "logo_url": "/media-content/logo/35?mtime=1738152440",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618486/1797622386/PD90WPQ5-vnHresFbTLvisZ3Vc39d-tZL_qaD-rsaGY/transcoder4/streams/media/tv-1000-action_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632965/1797636865/zoRHMAcIqbqk8K9CtRzRVPMLxTUZa_ILipNNRn8qpFo/transcoder4/streams/media/tv-1000-action_720x576/index.m3u8"
     },
     {
       "number": 68,
       "media_content_code": 36,
       "name": "viju TV1000 Русское кино",
       "logo_url": "/media-content/logo/36?mtime=1738152501",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618486/1797622386/4mKajknQ_BEPyObv4kP0fr0Ny1uNEE0oX4rz_kHvZd0/transcoder4/streams/media/tv-1000-russkoe-kino_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632965/1797636865/n9WDv_t5zjUBYSdOfwjXQeUiZvzpRKRXHtFZTj2LfRU/transcoder4/streams/media/tv-1000-russkoe-kino_720x576/index.m3u8"
     },
     {
       "number": 69,
       "media_content_code": 37,
       "name": "А-Медиа Hit HD",
       "logo_url": "/media-content/logo/37?mtime=1738152593",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618486/1797622386/xKncyeZfiJQ-6ouwtcIjCNX2xDFfdojeOpoy6oxKycc/transcoder4/streams/media/a-media-hit-hd_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632965/1797636865/baiLMnLe3w-gmPFsjUgvVIjRziXh1ulePnaCMlUXTjg/transcoder4/streams/media/a-media-hit-hd_1920x1080/index.m3u8"
     },
     {
       "number": 70,
       "media_content_code": 38,
       "name": "А-Медиа Premium HD",
       "logo_url": "/media-content/logo/38?mtime=1738152663",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618487/1797622387/1TuXzDw_WMl1J3d5Wkh11alg1nq7BgBfdnKaQkO2kfA/transcoder14/streams/media/a-media-premium-hd_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632966/1797636866/nE9to61lYvUrkQSju1dngZVc6ufDH8oV-Grg0qFl95w/transcoder14/streams/media/a-media-premium-hd_1920x1080/index.m3u8"
     },
     {
       "number": 71,
       "media_content_code": 39,
       "name": "А-Медиа 1",
       "logo_url": "/media-content/logo/39?mtime=1738152720",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618487/1797622387/P_n9MO5q7nxIaDFZO9ntc_b6bJla6PJ_CoRjh6gYj5E/transcoder5/streams/media/a-media-1_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632966/1797636866/-dIGWI9GB9MlYPKfoBfwXhEY17ielC4tT38MnFmyH-w/transcoder5/streams/media/a-media-1_720x576/index.m3u8"
     },
     {
       "number": 72,
       "media_content_code": 40,
       "name": "А-Медиа 2 HD",
       "logo_url": "/media-content/logo/40?mtime=1738152782",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618487/1797622387/_QSmbauJJaKMB8cO2pFK7-urOBPI0oga9Kr_Nom9OLQ/transcoder13/streams/media/a-media-2-hd_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632966/1797636866/uOcgRoxlgqresFSRwAXs9oDdG7t9wlgjyLkf_NxxVNI/transcoder13/streams/media/a-media-2-hd_1920x1080/index.m3u8"
     },
     {
       "number": 73,
       "media_content_code": 41,
       "name": "Любимое Кино",
       "logo_url": "/media-content/logo/41?mtime=1738152838",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618487/1797622387/yMnHb6KYru48odClGRxlYZawvap7QspTIxduMjU1c04/transcoder5/streams/media/lyubimoe-kino_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632966/1797636866/jYVpkeKRXWmxpwWd8OXw_3wLzBFgTs_FSwcJo9YYAS0/transcoder5/streams/media/lyubimoe-kino_720x576/index.m3u8"
     },
     {
       "number": 74,
       "media_content_code": 42,
       "name": "РЕТРО",
       "logo_url": "/media-content/logo/42?mtime=1738152893",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618487/1797622387/2VWsKfnsnf9Jw6WPaKfYQqIOssARMv2g4O1OjdPuwKw/transcoder6/streams/media/retro_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632966/1797636866/sJ2BR2qbFnBXJaqOsvn5XxSD1ChX9KrqBKW-mgff0Uc/transcoder6/streams/media/retro_720x576/index.m3u8"
     },
     {
       "number": 76,
       "media_content_code": 43,
       "name": "НСТВ",
       "logo_url": "/media-content/logo/43?mtime=1738152944",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618488/1797622388/sQ9GZpz_ZcOxTgnSyvyAt8c-USSk54FRY9SrfPgZUTI/transcoder4/streams/media/nstv_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632966/1797636866/IjOEI9lOXxi7IwMIbZPT-ADMxJR0LOfLgWu8PbkFvWE/transcoder4/streams/media/nstv_720x576/index.m3u8"
     },
     {
       "number": 84,
       "media_content_code": 48,
       "name": "Феникс Кино",
       "logo_url": "/media-content/logo/48?mtime=1738153245",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618488/1797622388/vysG9jk2U4lJybq5RhShN5egPd8Ei3D3tUVdmpwTpbk/transcoder5/streams/media/feniks-kino_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632967/1797636867/oQFuNMwBEZs18_VyuIy7uHirvVZnrNGG5zN_cSwrbw8/transcoder5/streams/media/feniks-kino_720x576/index.m3u8"
     },
     {
       "number": 85,
       "media_content_code": 49,
       "name": "Еврокино",
       "logo_url": "/media-content/logo/49?mtime=1738153307",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618488/1797622388/E6qY3BoxyDI8807w7-Fij2WHtVuc5Sd-HrYgcNApx4M/transcoder5/streams/media/evrokinoo_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632967/1797636867/RmcglgniwGyumLiwg_EpCu1uBBJhxPE7vROEkv4ddqo/transcoder5/streams/media/evrokinoo_720x576/index.m3u8"
     },
     {
       "number": 86,
       "media_content_code": 50,
       "name": "Мир Сериала",
       "logo_url": "/media-content/logo/50?mtime=1738153366",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618488/1797622388/3ywon8Z34IjvgrgTRctPZc4RLkcCeLMvHpowQlErxZ8/transcoder5/streams/media/mir-seriala_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632967/1797636867/3fm9ZsuusHiN-bb6b-Hkr-xmwhjdGI0JrMrvXGOXvzs/transcoder5/streams/media/mir-seriala_720x576/index.m3u8"
     },
     {
       "number": 87,
       "media_content_code": 51,
       "name": "Иллюзион +",
       "logo_url": "/media-content/logo/51?mtime=1738153417",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618489/1797622389/R-_2psvKy0VtQcGx7WuW6EtVIODmq6NK1XXglVY4q9g/transcoder5/streams/media/illyuzion_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632967/1797636867/pJFuAyp9QrD464G3hHO0zxc8ZYWPIXAAFxB0oGoKHc4/transcoder5/streams/media/illyuzion_720x576/index.m3u8"
     },
     {
       "number": 88,
       "media_content_code": 52,
       "name": "Русский Иллюзион",
       "logo_url": "/media-content/logo/52?mtime=1738153467",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618489/1797622389/Cv9jF6SuJ1PHMcx7wybalY6fN2gvXZZW_q1QKVPy9a4/transcoder5/streams/media/russkiy-illyuzion_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632967/1797636867/gOVUIkdx-Q6s8T_2LVC5Iupwy5BARFJOFveeZnO_XqM/transcoder5/streams/media/russkiy-illyuzion_720x576/index.m3u8"
     },
     {
       "number": 89,
       "media_content_code": 53,
       "name": "CINEMA",
       "logo_url": "/media-content/logo/53?mtime=1738153539",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618489/1797622389/ks2-WZec8FFzVUYSiw4z7maMnrf0uMPDlONze0TnuvM/transcoder6/streams/media/cinema_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632967/1797636867/Gt0Pkjb-J0Ex6u-QL4u8zOglKw0T9P8jTvIh36uMtvc/transcoder6/streams/media/cinema_720x576/index.m3u8"
     },
     {
       "number": 92,
       "media_content_code": 205,
       "name": "9–1–1",
       "logo_url": "/media-content/logo/205?mtime=1782893877",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618490/1797622390/wt3bI8E3mTT-O161D94o3S9Yt7xw448H2OaNfAkrKEA/transcoder10/streams/media/suspense_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632968/1797636868/M6vg3vgGKjLJmDJ3Kr1DPE3gPYyVEvsdMyBxZxX-ZIk/transcoder10/streams/media/suspense_1920x1080/index.m3u8"
     },
     {
       "number": 93,
       "media_content_code": 207,
       "name": "КИНЕКО",
       "logo_url": "/media-content/logo/207?mtime=1761975667",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618490/1797622390/iT2o2hm63Dm0y8yHfmVHjhpbEbhTHT6k2ht7KrVM_Bc/transcoder11/streams/media/no-name_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632968/1797636868/9G6HBLFFS4PNCRsMZR9PGFxWJGERu5A2zG8vagrQlnU/transcoder11/streams/media/no-name_1920x1080/index.m3u8"
     },
     {
       "number": 94,
       "media_content_code": 208,
       "name": "САПФИР",
       "logo_url": "/media-content/logo/208?mtime=1761975851",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618490/1797622390/26FV6c2difSVWwrAKCEI4Q8hVYj4BY_mvSKJphr_mAs/transcoder11/streams/media/no-name_1920x1080_1/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632968/1797636868/mlVuhrrorDFzPuffeUjVFjDFeDu8viSyW0gV8lGmVK0/transcoder11/streams/media/no-name_1920x1080_1/index.m3u8"
     },
     {
       "number": 95,
       "media_content_code": 213,
       "name": "НТВ Право",
       "logo_url": "/media-content/logo/213?mtime=1763472084",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618490/1797622390/PJG9dZBzaedAgblKPjp5wJs8TmTNKzf4-XB25bartnI/transcoder5/streams/media/ntv-pravo_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632968/1797636868/w3vsqFZI8GPZN4orRYtK8_OAjz7smjVvNNmh0gzfj9I/transcoder5/streams/media/ntv-pravo_1920x1080/index.m3u8"
     },
     {
       "number": 96,
       "media_content_code": 214,
       "name": "НТВ Сериал",
       "logo_url": "/media-content/logo/214?mtime=1763472161",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618490/1797622390/yJQ4xMvUtikh0Z9U8OAXA0nvFzFOnDXIu9Be5ddbHTk/transcoder5/streams/media/ntv-serial_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632968/1797636868/e1ILzI_yuJ6c2P60lQ7OGyMeaPH6MqdnDRN7khjCoII/transcoder5/streams/media/ntv-serial_1920x1080/index.m3u8"
     },
     {
       "number": 97,
       "media_content_code": 216,
       "name": "viju TV1000 Novella",
       "logo_url": "/media-content/logo/216?mtime=1774416346",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618491/1797622391/7ZZw6ImSZdoeruTcbic_H2q2RNyQ_7CgjdVfRmz8RKU/transcoder3/streams/media/viju-tv1000-novella_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632968/1797636868/bcbJEsqPhB-0YV619zEhPbyYDlYMDQIUQbDNA43PYBQ/transcoder3/streams/media/viju-tv1000-novella_1920x1080/index.m3u8"
     },
     {
       "number": 98,
       "media_content_code": 217,
       "name": "viju TV1000 Romantica",
       "logo_url": "/media-content/logo/217?mtime=1774416460",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618491/1797622391/SgRN8HFIYvdnh51xAKlcviv1fxondj_17vPdEjGyOLM/transcoder8/streams/media/viju-tv1000-romantica_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632969/1797636869/-qoOkryJvnMbPCNLL0NkdkB99tdkKAq-wHJe2bxp0As/transcoder8/streams/media/viju-tv1000-romantica_1920x1080/index.m3u8"
     },
     {
       "number": 113,
       "media_content_code": 56,
       "name": "ენკი-ბენკი",
       "logo_url": "/media-content/logo/56?mtime=1738153720",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618491/1797622391/Mjq8drLVoytcS38-HPzpNnAksqhg-pgGCrZ33JEZAiE/transcoder15/streams/media/enki-benki_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632969/1797636869/enEa-Nrw7u0oUqdtc8k846UzPcPJ-B6oscMqqSkgs3w/transcoder15/streams/media/enki-benki_720x576/index.m3u8"
     },
     {
       "number": 116,
       "media_content_code": 59,
       "name": "Карусель",
       "logo_url": "/media-content/logo/59?mtime=1738153933",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618491/1797622391/h76I1j-8XISgMAIwjm77x42ZxM2eqPat6MJjihhCsco/transcoder6/streams/media/karusel_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632969/1797636869/OPhmkUr7fLU_JX0lBMf-QgOILtJQY2Pkn4Mn5epZgbM/transcoder6/streams/media/karusel_720x576/index.m3u8"
     },
     {
       "number": 117,
       "media_content_code": 60,
       "name": "BBB",
       "logo_url": "/media-content/logo/60?mtime=1738153993",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618491/1797622391/SUsE6X2iGySNRldynb8DpjA_eeGacJk3PEpJZWRbz9g/transcoder12/streams/media/hd-encoder_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632969/1797636869/AgfnNJQMr_y5MUqwAUEQChFGrdzQ_l090PKZyngIiHg/transcoder12/streams/media/hd-encoder_1920x1080/index.m3u8"
     },
     {
       "number": 119,
       "media_content_code": 61,
       "name": "Детский",
       "logo_url": "/media-content/logo/61?mtime=1790833535",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618492/1797622392/Uk6Vl13bN5bcpJ9dSD1-jTFiDNM5tg95AV-WHdDRujo/transcoder12/streams/media/detskiy_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632969/1797636869/YNA5gFje5mPyBHWF_h46rwogVwNOU4X2veFX2b2fcMs/transcoder12/streams/media/detskiy_720x576/index.m3u8"
     },
     {
       "number": 120,
       "media_content_code": 62,
       "name": "Детский Мир",
       "logo_url": "/media-content/logo/62?mtime=1738154208",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618492/1797622392/JFUxyb1Sv2cXkp12M4zM5XNVMT7qTAGEh01zhxm-ie4/transcoder5/streams/media/detskiy-mir_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632970/1797636870/6B2IExY42C8wWVsrHVVHiuRfIUVFJP2lIVpfX60n9Vk/transcoder5/streams/media/detskiy-mir_720x576/index.m3u8"
     },
     {
       "number": 123,
       "media_content_code": 63,
       "name": "Мульт",
       "logo_url": "/media-content/logo/63?mtime=1738154198",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618492/1797622392/bCZRmACCKSGZXiXzfCvV0OLM2LCjO5MvzY70XpXGopo/transcoder6/streams/media/mult_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632970/1797636870/NlepUjUXhMbJz4p_ALht4EX2XBVCHWKyJDl08ULp2U0/transcoder6/streams/media/mult_720x576/index.m3u8"
     },
     {
       "number": 127,
       "media_content_code": 65,
       "name": "O!",
       "logo_url": "/media-content/logo/65?mtime=1738154337",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618492/1797622392/CHuCmIoeXvKl_LhPIZP18J9hQL19oGhKmYGvHFuGEDI/transcoder6/streams/media/o_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632970/1797636870/aPE5MCc4QUYRL9cW8Ljg_q2kOHgWysG3dTqbDsr7gqQ/transcoder6/streams/media/o_720x576/index.m3u8"
     },
     {
       "number": 128,
       "media_content_code": 206,
       "name": "CARTOON CLASSICS",
       "logo_url": "/media-content/logo/206?mtime=1742910690",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618493/1797622393/5lSgI0VxP03zG15xvEcX0_Y8Ut4nqGAlvMSGKWB9uD0/transcoder10/streams/media/cartoon-classics_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632970/1797636870/dyh7op8YSr5uM65jxTRItbk6Ok-mQwzurgjQuwoCh7I/transcoder10/streams/media/cartoon-classics_1920x1080/index.m3u8"
     },
     {
       "number": 129,
       "media_content_code": 210,
       "name": "Cartoon Network",
       "logo_url": "/media-content/logo/210?mtime=1762174872",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618493/1797622393/kpEW4brBWCIXehDQnrbhRhBP3Ut5E3fDsAmmCaoGCIc/transcoder1/streams/media/cartoon-network_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632970/1797636870/RA8u_GDbfdzpGx_HmFpepew9kuxA2RHOjrWGfsTc_yE/transcoder1/streams/media/cartoon-network_1920x1080/index.m3u8"
     },
     {
       "number": 130,
       "media_content_code": 218,
       "name": "CTC Kids",
       "logo_url": "/media-content/logo/218?mtime=1774416528",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618493/1797622393/b9BvQf4ATtdfZBJ5pq34wkkRMWxJVJmQNu9oHl8t7PU/transcoder7/streams/media/ctc-kids-international_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632970/1797636870/_nN2gxkdKKyzb7pi9hZ8gRPsgl_nIabZM0rNkZZTqiA/transcoder7/streams/media/ctc-kids-international_1920x1080/index.m3u8"
     },
     {
       "number": 142,
       "media_content_code": 67,
       "name": "Space TV",
       "logo_url": "/media-content/logo/67?mtime=1738154459",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618493/1797622393/zpFGn7MkAfMBx8loLTaa9AwUcH7LdiJMtFyPmPEeIG8/transcoder6/streams/media/space-tv_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632971/1797636871/4zMMpGMVgaZfAVWg9_a16k7wjy3ABNuXyV8UI4BvorE/transcoder6/streams/media/space-tv_720x576/index.m3u8"
     },
     {
       "number": 143,
       "media_content_code": 68,
       "name": "ДОКТОР",
       "logo_url": "/media-content/logo/68?mtime=1738154520",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618493/1797622393/_SsEGJaH2pZtzD5Ng5lVcXsEID_vHLhbTcvI_G7jys0/transcoder6/streams/media/doktor_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632971/1797636871/LZ0m8bz89ps1p7yANRFiXTJ8kBTvkUIzlA2g-iiiMqc/transcoder6/streams/media/doktor_720x576/index.m3u8"
     },
     {
       "number": 144,
       "media_content_code": 69,
       "name": "Загородная Жизнь",
       "logo_url": "/media-content/logo/69?mtime=1738154579",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618494/1797622394/F-7VTU_rDISf8l6wSgZcx4CqwFVAqqB1R7G0MNnjP-4/transcoder6/streams/media/zagorodnaya-zhizn_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632971/1797636871/Vde_W6erfHwLYDi_F9pWfVks488BNt1lyk2nORIsj3k/transcoder6/streams/media/zagorodnaya-zhizn_720x576/index.m3u8"
     },
     {
       "number": 145,
       "media_content_code": 70,
       "name": "Здоровье",
       "logo_url": "/media-content/logo/70?mtime=1738154666",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618494/1797622394/_qM94sV5Clo5ZQsGm7nmJ_bBLTO4PNXb9Dr9xquTAkw/transcoder6/streams/media/zdorove_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632971/1797636871/QNDcXueOEDMTB5lLB0bbh-RC2K12g53R4lRHwEBjqbc/transcoder6/streams/media/zdorove_720x576/index.m3u8"
     },
     {
       "number": 150,
       "media_content_code": 74,
       "name": "Наука",
       "logo_url": "/media-content/logo/74?mtime=1738154915",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618494/1797622394/U91D11fYQcLq5z7gpnoTWyzOrExAjvoTBP-zIBuUJZE/transcoder6/streams/media/nauka_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632971/1797636871/y18aElyQJlrdf_7Lh77ev5HAL2CQPIRO_GTfByM8do4/transcoder6/streams/media/nauka_720x576/index.m3u8"
     },
     {
       "number": 151,
       "media_content_code": 75,
       "name": "Моя Планета",
       "logo_url": "/media-content/logo/75?mtime=1738154977",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618494/1797622394/VKaiJV1z4xSAHgHKAm22FBD8G7iTaHl0MFV9Lf7CCtg/transcoder2/streams/media/moya-planeta_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632971/1797636871/jpncwn_h2CB5RNCOtzGZxtjP3X6Uc5kYsPYnwAsydZk/transcoder2/streams/media/moya-planeta_1920x1080/index.m3u8"
     },
     {
       "number": 152,
       "media_content_code": 76,
       "name": "История",
       "logo_url": "/media-content/logo/76?mtime=1738155034",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618494/1797622394/6oewnd-2e-d-AnB5HRKlJAiIeCUAS-t-IcdoGuyikM4/transcoder7/streams/media/istoriya_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632972/1797636872/KUqoowj0OwPYr0TsMy4WA-S83yqteFHNHcYWlwbcvjw/transcoder7/streams/media/istoriya_720x576/index.m3u8"
     },
     {
       "number": 153,
       "media_content_code": 77,
       "name": "Живая планета",
       "logo_url": "/media-content/logo/77?mtime=1738155103",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618495/1797622395/BrjVvbG7oKjyk_FMTwqkRkEG0UtvhsbltWdgrco37II/transcoder7/streams/media/zhivaya-planeta_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632972/1797636872/OsY5I50PUCmgbyP-In0-pUNPE_SVMcj4gvL3ZFNjygA/transcoder7/streams/media/zhivaya-planeta_720x576/index.m3u8"
     },
     {
       "number": 154,
       "media_content_code": 78,
       "name": "Психология 21",
       "logo_url": "/media-content/logo/78?mtime=1738155160",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618495/1797622395/0_NFCKXntg4BDpb57WyX2BBOWrcaQ1zSUf8VV3q_RJw/transcoder6/streams/media/psihologiya-21_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632972/1797636872/Yz_rgchMiACJfRXYvwN-DVbbYbq9PoxvBgDMT3Y0VWs/transcoder6/streams/media/psihologiya-21_720x576/index.m3u8"
     },
     {
       "number": 155,
       "media_content_code": 79,
       "name": "Вопросы и Ответы",
       "logo_url": "/media-content/logo/79?mtime=1747904305",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618495/1797622395/pyHKK12PYfPG0ojl7AO6VBcC5VoapSASezFwjIxpQY0/transcoder6/streams/media/voprosy-i-otvety_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632972/1797636872/w9ZBW5oMGPQvvtaCSmBUzhI22pFiSMUecgG71oo1ilk/transcoder6/streams/media/voprosy-i-otvety_720x576/index.m3u8"
     },
     {
       "number": 156,
       "media_content_code": 80,
       "name": "Домашние Животные",
       "logo_url": "/media-content/logo/80?mtime=1738155382",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618495/1797622395/eYU_ZzXQIQQjW54KCJ2N0Vjwdp9XMGrgnTgbzMb3hbg/transcoder6/streams/media/domashnie-zhivotnye_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632972/1797636872/DtGGcZTQaSeNpk0U__ZMtZXtJ3psWSENIShmxhfpvdM/transcoder6/streams/media/domashnie-zhivotnye_720x576/index.m3u8"
     },
     {
       "number": 157,
       "media_content_code": 81,
       "name": "КтоКуда",
       "logo_url": "/media-content/logo/81?mtime=1738155439",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618495/1797622395/Pz3JOc5EAzLS9CPvxgXXu26SAFeg7uF6C63C6KyZ9zw/transcoder7/streams/media/mir-uvlecheniy_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632972/1797636872/qcUeRwZwGZaWhPYUuIMYdVADFLrFX-i-sjXAb7daBeM/transcoder7/streams/media/mir-uvlecheniy_720x576/index.m3u8"
     },
     {
       "number": 158,
       "media_content_code": 82,
       "name": "English Club",
       "logo_url": "/media-content/logo/82?mtime=1738155576",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618496/1797622396/nFj45mMw7J8QUxpsfaY6D99drozU-70SNZzWQUzjbi0/transcoder14/streams/media/english-club_704x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632973/1797636873/IZL5I0cwT4vhDMA7lKGgZRDqm-dGfqIRMbFy8lyaTnU/transcoder14/streams/media/english-club_704x576/index.m3u8"
     },
     {
       "number": 159,
       "media_content_code": 83,
       "name": "МАМА",
       "logo_url": "/media-content/logo/83?mtime=1738155690",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618496/1797622396/l7F_V7XTV6UVWEWiT8D_Pg_VmDDIBoaRA52xQLGg6qA/transcoder7/streams/media/mama_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632973/1797636873/hpFJMUQ1_CpsMZqGxoCj2flHprbga8l-nzOrI5A4FVo/transcoder7/streams/media/mama_720x576/index.m3u8"
     },
     {
       "number": 161,
       "media_content_code": 85,
       "name": "Первый Вегетарианский",
       "logo_url": "/media-content/logo/85?mtime=1738155810",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618496/1797622396/qJt31eMzeC_PEZ77yK50AmLgYtFAQqR7hKQVYVOWGEQ/transcoder7/streams/media/pervyy-vegetarianskiy_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632973/1797636873/v5Hyg6jZzL-SrRw7R8IF8Blss_0UrDsiy0VLO4SjPdg/transcoder7/streams/media/pervyy-vegetarianskiy_720x576/index.m3u8"
     },
     {
       "number": 162,
       "media_content_code": 86,
       "name": "Планета HD",
       "logo_url": "/media-content/logo/86?mtime=1738155898",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618496/1797622396/-ub4dYuJcbVFhpVoW9-OUU-vpC-C8ejl503qG4PcE5w/transcoder8/streams/media/planeta_HD_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632973/1797636873/tmPtQg0Nc3CxtVCMlfflFBhAZeG-OPFKEC0KWMKjBWE/transcoder8/streams/media/planeta_HD_1920x1080/index.m3u8"
     },
     {
       "number": 163,
       "media_content_code": 87,
       "name": "Тайны Галактики",
       "logo_url": "/media-content/logo/87?mtime=1738155957",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618497/1797622397/Wl4Eul2K4B8V5rGTtokbXjoobGiuwbyfoWdFN5fOqTc/transcoder8/streams/media/tayny-galaktiki_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632973/1797636873/IlknCg3_duRRA1mbvSjyMeZR8lbkHMuLDWlRWp4wro0/transcoder8/streams/media/tayny-galaktiki_720x576/index.m3u8"
     },
     {
       "number": 164,
       "media_content_code": 88,
       "name": "загородный",
       "logo_url": "/media-content/logo/88?mtime=1738156014",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618497/1797622397/RSQBUYyN7nfgBwFAVqj_Ryvif92X5Ci24BDiyX4H2gw/transcoder12/streams/media/zagorodnyy_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632974/1797636874/a-KDL1nz58dAGg8msRrVmIXc2Wnyg7FGP8ODYqqUosY/transcoder12/streams/media/zagorodnyy_720x576/index.m3u8"
     },
     {
       "number": 167,
       "media_content_code": 90,
       "name": "ОРУЖИЕ",
       "logo_url": "/media-content/logo/90?mtime=1738156157",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618497/1797622397/tZyPLG_8zb_jWgQuSFium5eC6l1DRjGt8zMzw17A8iA/transcoder8/streams/media/oruzhie_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632974/1797636874/KlFPMGQZSFilgPGMwnG0o7K-mzSjdLT482bJfq8-FE0/transcoder8/streams/media/oruzhie_720x576/index.m3u8"
     },
     {
       "number": 169,
       "media_content_code": 91,
       "name": "Docubox HD",
       "logo_url": "/media-content/logo/91?mtime=1738156212",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618497/1797622397/cvtTfoeNgcTxoyKRLDypdGmLRh57Gi73Vuv8VJMLSjM/transcoder10/streams/media/docubox_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632974/1797636874/KtD3VmCL6uM7AC7aYZGLGtQQTf8PG4sDbHOGDO9Je88/transcoder10/streams/media/docubox_1920x1080/index.m3u8"
     },
     {
       "number": 170,
       "media_content_code": 92,
       "name": "Бобёр",
       "logo_url": "/media-content/logo/92?mtime=1738156269",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618497/1797622397/-t62IgbNjNiELMXlChxEjLVIfTyDrNM2s3-xQj1hNu8/transcoder10/streams/media/bobyor_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632974/1797636874/g0j3EyrmUYSfUwlf9K2RvCf0pKES8A_ANz3su-2J580/transcoder10/streams/media/bobyor_720x576/index.m3u8"
     },
     {
       "number": 171,
       "media_content_code": 93,
       "name": "Поехали",
       "logo_url": "/media-content/logo/93?mtime=1738156322",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618498/1797622398/KMcx8t80o5cge7xRy0wZwc2_r4fgWSDzuyMCD-4cjtE/transcoder10/streams/media/poehali_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632974/1797636874/b7LjuoUzatyD-62X7V9RrpD_GXcPuetWUbu-DYpJJjM/transcoder10/streams/media/poehali_720x576/index.m3u8"
     },
     {
       "number": 172,
       "media_content_code": 94,
       "name": "Travel and Adventure",
       "logo_url": "/media-content/logo/94?mtime=1738156381",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618498/1797622398/h4l6hgwglmQiFeJ5TWATU8vXNKzHEHt8FL8qFDO6EdU/transcoder10/streams/media/travel-and-adventure_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632974/1797636874/fFpm9UijyA5X70mW5DfG5DC4anGla43wbkBIevcpB-U/transcoder10/streams/media/travel-and-adventure_1920x1080/index.m3u8"
     },
     {
       "number": 173,
       "media_content_code": 95,
       "name": "Travel Channel HD",
       "logo_url": "/media-content/logo/95?mtime=1738156462",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618498/1797622398/92u-QBCqz6XVJHGK1dJBNdZrqeHBy3-cZB372pLlC_8/transcoder3/streams/media/travel-channel-hd_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632975/1797636875/9NQuEs5BN_Mzajie7XF2tDlfv04KDlt1Pm7uZeANr9c/transcoder3/streams/media/travel-channel-hd_720x576/index.m3u8"
     },
     {
       "number": 174,
       "media_content_code": 96,
       "name": "Арсенал",
       "logo_url": "/media-content/logo/96?mtime=1738156512",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618498/1797622398/kZ3474rSThB9wK6zu8c3Vw3PJvPeuPbuP3RGb379ajs/transcoder4/streams/media/arsenal-hd_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632975/1797636875/6TQBIlGpOUe-nsQMZVqYSUWqEItLFGRKDHg8TJu_F2A/transcoder4/streams/media/arsenal-hd_1920x1080/index.m3u8"
     },
     {
       "number": 175,
       "media_content_code": 97,
       "name": "Время: далекое и близкое",
       "logo_url": "/media-content/logo/97?mtime=1738156581",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618498/1797622398/b7WKbdZaw6sgdSsPA7QMpozwxn582cATv7cKDLqhYNE/transcoder10/streams/media/vremya-dalekoe-i-blizkoe_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632975/1797636875/vYQOO_DVOOAR_o3tRLgo1KzLuL_0RI3XZbkuwKv2kCM/transcoder10/streams/media/vremya-dalekoe-i-blizkoe_720x576/index.m3u8"
     },
     {
       "number": 179,
       "media_content_code": 98,
       "name": "Усадьба ТВ",
       "logo_url": "/media-content/logo/98?mtime=1738156634",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618499/1797622399/lxExPO99ZTuztUJpUqAPhZzF6w1z6xwF1VfbxnHrW6o/transcoder7/streams/media/usadba-tv_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632975/1797636875/z3sJ3YD9ZukUZ_R1B7mkfbt7SFYEy8crHvp5jSUgGo0/transcoder7/streams/media/usadba-tv_720x576/index.m3u8"
     },
     {
       "number": 180,
       "media_content_code": 99,
       "name": "Охота и Рыбалка",
       "logo_url": "/media-content/logo/99?mtime=1738156689",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618499/1797622399/cbVrpIOxp9gwveEZVoggbmwl2E9uuqdxB_r5KjcfcIk/transcoder6/streams/media/ohota-i-rybalka_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632975/1797636875/2SJxX7EWVrpr-vr7Y_9e0s9xntK0tjKITEwU4jIWWJo/transcoder6/streams/media/ohota-i-rybalka_720x576/index.m3u8"
     },
     {
       "number": 181,
       "media_content_code": 100,
       "name": "ITV",
       "logo_url": "/media-content/logo/100?mtime=1738156785",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618499/1797622399/VCQ9kh6GKmGHgeqGGbzQ4JT40E7h1Nbxkvwk5f2opHQ/transcoder2/streams/media/itv_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632975/1797636875/pTRKyRaDJ3-unwPbWCtkOyftq_f5IQFKOJ-OvZK7pIg/transcoder2/streams/media/itv_1920x1080/index.m3u8"
     },
     {
       "number": 182,
       "media_content_code": 101,
       "name": "Техно 24",
       "logo_url": "/media-content/logo/101?mtime=1738156866",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618499/1797622399/w7qd1fsW-KMo5yDtMnlQOEw-qXgpNmlB9jK-UHdj9DQ/transcoder9/streams/media/tehno-24_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632976/1797636876/jSsQ-lWVs-nul2aFxbuDSR2OSX4kTrLPI4ZkYe_y24c/transcoder9/streams/media/tehno-24_720x576/index.m3u8"
     },
     {
       "number": 183,
       "media_content_code": 102,
       "name": "Food Network HD",
       "logo_url": "/media-content/logo/102?mtime=1738156928",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618499/1797622399/teK4St-WxWBndxTFCl5p5Cv8Zo7IxR0LXXpkjsc0qVQ/transcoder3/streams/media/food-network-hd_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632976/1797636876/CfIjs6KxPyaGHR7OJUo8ADb0XJxBCPPYEUXKC3L--bQ/transcoder3/streams/media/food-network-hd_1920x1080/index.m3u8"
     },
     {
       "number": 184,
       "media_content_code": 197,
       "name": "ключ",
       "logo_url": "/media-content/logo/197?mtime=1738399592",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618500/1797622400/epQ6CpjRGOTlC5u9tuylvvsOmDlE3HzS5tVVhBrqgk4/transcoder13/streams/media/kluch-hd_nc_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632976/1797636876/q5J494-AjTZyLGJBX9tUVlfQ5AQav7uEEsAyISxAsDQ/transcoder13/streams/media/kluch-hd_nc_1920x1080/index.m3u8"
     },
     {
       "number": 185,
       "media_content_code": 198,
       "name": "TLC",
       "logo_url": "/media-content/logo/198?mtime=1738564335",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618500/1797622400/1xcQiCOs_bgW5Fb8fp8NKQ1Lb0XLVLF8M_3TVd9-HDg/transcoder4/streams/media/tlc-pan-regional-hd_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632976/1797636876/2KJPyLyFSADbR4Ho9lFAcbiGJtTPuVlRImAqG9RW1yk/transcoder4/streams/media/tlc-pan-regional-hd_1920x1080/index.m3u8"
     },
     {
       "number": 186,
       "media_content_code": 199,
       "name": "ID Extra",
       "logo_url": "/media-content/logo/199?mtime=1738564435",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618500/1797622400/vnKVdf3krPiGL636TT-Bd_SYe11j92z3QRGe68rCgEM/transcoder4/streams/media/id-extra_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632976/1797636876/GdCsb_KQ76iZc07wnobcYtuWuTEjZY2cQG_nxAmVH_o/transcoder4/streams/media/id-extra_1920x1080/index.m3u8"
     },
     {
       "number": 187,
       "media_content_code": 200,
       "name": "Discovery Channel",
       "logo_url": "/media-content/logo/200?mtime=1738564517",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618500/1797622400/FJkuMZpzX8nBVWLTIRSCGYyHNK8Cu4Z4OtJeISzkvCQ/transcoder10/streams/media/discovery-central-europe-hd_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632976/1797636876/lEM8BWXuRDG3kMwAbhit3BvvU028ARPchx4lcROFDiM/transcoder10/streams/media/discovery-central-europe-hd_1920x1080/index.m3u8"
     },
     {
       "number": 188,
       "media_content_code": 201,
       "name": "HGTV (Home and Garden TV)",
       "logo_url": "/media-content/logo/201?mtime=1738564596",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618501/1797622401/vU93pxcE4qGraSfZBqGNkyLQPIETyubVR9VKigCzZp0/transcoder15/streams/media/hgtv-home-and-garden-tv_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632977/1797636877/0Wy9a21GQydUTzbPGdnZuC7Vcmwfs38MU5a9oMpwXRI/transcoder15/streams/media/hgtv-home-and-garden-tv_1920x1080/index.m3u8"
     },
     {
       "number": 189,
       "media_content_code": 209,
       "name": "TERRA",
       "logo_url": "/media-content/logo/209?mtime=1761975990",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618501/1797622401/6nn-737BdNtgRbdRl7gID3AYQ4JIU3RkTKZ6VA6RS98/transcoder12/streams/media/no-name_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632977/1797636877/nQE5Pvr6MnkoHMlf5kWiK_Lv3ONAkEfQp74nqmj7Kfg/transcoder12/streams/media/no-name_1920x1080/index.m3u8"
     },
     {
       "number": 203,
       "media_content_code": 104,
       "name": "Ru TV",
       "logo_url": "/media-content/logo/104?mtime=1738157048",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618501/1797622401/aUxbxy1rCJr-Vr11UNBkTHTUWXTYRPGPGm0QgLfhqso/transcoder11/streams/media/ru-tv_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632977/1797636877/HIkcIB95aWanEKtstxqLPuj224nBbj4imMIgZf1A2wA/transcoder11/streams/media/ru-tv_720x576/index.m3u8"
     },
     {
       "number": 205,
       "media_content_code": 105,
       "name": "Music Box",
       "logo_url": "/media-content/logo/105?mtime=1738157106",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618501/1797622401/_Saq9vsYeVEVbt5HqQ3yToei_2v3ZN-q96QGU0elSxM/transcoder7/streams/media/music-box_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632977/1797636877/8vPnoXeWTJlEMOjA5O4Eek65DStz_wFNizK5VNQFEJQ/transcoder7/streams/media/music-box_720x576/index.m3u8"
     },
     {
       "number": 206,
       "media_content_code": 106,
       "name": "MUZON",
       "logo_url": "/media-content/logo/106?mtime=1742910332",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618501/1797622401/EkSPxmUcz42GA0kGnCTF1pNEQ4Spi1Addj-AOARi8T4/transcoder7/streams/media/russian-music-box_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632977/1797636877/Bqo_hqQ35CGjWu61vcBJ_htjmcxP7U6Ls-pCr8O9Lc4/transcoder7/streams/media/russian-music-box_720x576/index.m3u8"
     },
     {
       "number": 207,
       "media_content_code": 107,
       "name": "Шансон ТВ",
       "logo_url": "/media-content/logo/107?mtime=1738157231",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618502/1797622402/prQEnUkXdDtfkZwNyuWF4990qduMjZAiBQ85CwsWHwE/transcoder7/streams/media/shanson-tv_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632978/1797636878/9TSNCheDCCyzD_wS7Sy88ceK5iPI9ciuZll-BFkSLag/transcoder7/streams/media/shanson-tv_720x576/index.m3u8"
     },
     {
       "number": 231,
       "media_content_code": 111,
       "name": "Fast&FunBox HD",
       "logo_url": "/media-content/logo/111?mtime=1738157530",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618502/1797622402/HI6wDN4hqlvyrZ_1P6ygcz3_FJ49rDYzoZk52suOp7U/transcoder15/streams/media/fast-funbox-hd_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632978/1797636878/vPFeBjlYxA9rcJBz-i2Fw3rqfaFpkTb_W9f0ZH22jDY/transcoder15/streams/media/fast-funbox-hd_1920x1080/index.m3u8"
     },
     {
       "number": 233,
       "media_content_code": 113,
       "name": "360TuneBox",
       "logo_url": "/media-content/logo/113?mtime=1738157628",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618502/1797622402/d3_GiKMg1RCZPGFcSpJrCyz8fzwvsS--RcUNzuHJxUk/transcoder11/streams/media/360tunebox_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632978/1797636878/Q8d5fN6zqF7vbSRbUBkIuXqLJpktT_pvNvm_BTi6O04/transcoder11/streams/media/360tunebox_720x576/index.m3u8"
     },
     {
       "number": 238,
       "media_content_code": 117,
       "name": "Телекафе",
       "logo_url": "/media-content/logo/117?mtime=1738158014",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618503/1797622403/UJ8fmhxys4wfqQZuYkxRBiy1_KHJoECn5lhMD5EFzeg/transcoder10/streams/media/telekafe_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632978/1797636878/PVMxbSgpk9tjNYgdT8AFgIeSFTlJOAin8F0PLQPfP2M/transcoder10/streams/media/telekafe_720x576/index.m3u8"
     },
     {
       "number": 239,
       "media_content_code": 118,
       "name": "Первый канал. Всемирная сеть",
       "logo_url": "/media-content/logo/118?mtime=1738158082",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618503/1797622403/FU_3HrbXbRbZ9lTtZiKaB0wT_oCmXdJXgxjZ2K8zAt8/transcoder7/streams/media/pervyy-kanal.-vsemirnaya-set_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632978/1797636878/Mi5mbhY9dcdYREcAR_C689L6nkjal9knz3t9JV2hD1M/transcoder7/streams/media/pervyy-kanal.-vsemirnaya-set_1920x1080/index.m3u8"
     },
     {
       "number": 240,
       "media_content_code": 119,
       "name": "Перец",
       "logo_url": "/media-content/logo/119?mtime=1738158150",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618503/1797622403/PsrS2l3SeIZg7RyxE3dirNmvhqJXjuSd2IheXX4a0BM/transcoder7/streams/media/perec_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632978/1797636878/3H5-chwjGpUf2vMV1pHgsZCbzN7Vs5GID1CeLmqim0A/transcoder7/streams/media/perec_720x576/index.m3u8"
     },
     {
       "number": 241,
       "media_content_code": 120,
       "name": "Пятница",
       "logo_url": "/media-content/logo/120?mtime=1738158295",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618503/1797622403/M1Ndcj7K9KlUCbi-cVcnWRYyzk0f4RUCgIiD2Dr0tcA/transcoder7/streams/media/pyatnica_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632979/1797636879/b9wFzK0sNpOJQaBtddRlxMeyqenRrf-RDZOGUTRKPC4/transcoder7/streams/media/pyatnica_720x576/index.m3u8"
     },
     {
       "number": 244,
       "media_content_code": 123,
       "name": "Fashion Box",
       "logo_url": "/media-content/logo/123?mtime=1738158564",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618503/1797622403/gHGVIndEhUObevKFl1joXfkISY7VDxsNoTwU9XX-9Go/transcoder11/streams/media/fashion-box_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632979/1797636879/wujK4GHDrasjAWMB1JE59grILS0ZzKLDeVClD37md-M/transcoder11/streams/media/fashion-box_720x576/index.m3u8"
     },
     {
       "number": 245,
       "media_content_code": 124,
       "name": "СТС International",
       "logo_url": "/media-content/logo/124?mtime=1738158758",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618504/1797622404/G-ampnQepgFbYasSqbb0LjrAEm3kA-1jOK2FSXnepB8/transcoder7/streams/media/sts-international_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632979/1797636879/qO9tGjQJ6Qzm1JR5Vof928n5z19KxO-c55biq0XXMks/transcoder7/streams/media/sts-international_1920x1080/index.m3u8"
     },
     {
       "number": 246,
       "media_content_code": 125,
       "name": "ТНТ 4",
       "logo_url": "/media-content/logo/125?mtime=1738158873",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618504/1797622404/YFbWGVsTj7ySbUTaq1yyihyQP2Hp57eBxXrcwo0FHNo/transcoder4/streams/media/tnt-4_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632979/1797636879/jTReDsZS3luEs7bEeRqol5Eo_ZF3GI9GVUNhAcw_AW8/transcoder4/streams/media/tnt-4_720x576/index.m3u8"
     },
     {
       "number": 250,
       "media_content_code": 128,
       "name": "Домашний",
       "logo_url": "/media-content/logo/128?mtime=1738159097",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618504/1797622404/YgwxJ7ZH8S1bnKweu-LYqHFx3GST-tZ4wmk4PM0NMAw/transcoder12/streams/media/domashniy_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632979/1797636879/2DTR9IhDAFNT9IzVEigqVDknjkoI1XU2aoBl2NX7HSo/transcoder12/streams/media/domashniy_720x576/index.m3u8"
     },
     {
       "number": 252,
       "media_content_code": 130,
       "name": "ТВ Центр",
       "logo_url": "/media-content/logo/130?mtime=1738213614",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618504/1797622404/K-XtiRaXi7kMUie2gne_Jea2YfN0nTR6Y-8AyZhUvIY/transcoder12/streams/media/tv-centr_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632979/1797636879/sxgWpv93NIzf3_Np1TiUsdRAoWAnW89VccFZWLxRyUM/transcoder12/streams/media/tv-centr_720x576/index.m3u8"
     },
     {
       "number": 253,
       "media_content_code": 131,
       "name": "ТНТ Comedy",
       "logo_url": "/media-content/logo/131?mtime=1738213676",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618505/1797622405/la-x73uDp5cAlMZcGAX8noR-IxYLm3kREV9fWyDABpc/transcoder3/streams/media/tnt-comedy_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632980/1797636880/JA7IgR_tbZpLzdGB6597zhX5-uI_ndqHAQqxsGiC6xU/transcoder3/streams/media/tnt-comedy_720x576/index.m3u8"
     },
     {
       "number": 255,
       "media_content_code": 133,
       "name": "parvana TV",
       "logo_url": "/media-content/logo/133?mtime=1738213810",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618505/1797622405/8I43IiXXSIFO5bCjpP19meczBg-zWlPY1RZV6TxFDoM/transcoder16/streams/media/parvana_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632980/1797636880/CoOd0dJJMzyrHvp0VtnApJZcU7fnoKIMc8e2pHYrYoI/transcoder16/streams/media/parvana_720x576/index.m3u8"
     },
     {
       "number": 256,
       "media_content_code": 212,
       "name": "НТВ Стиль",
       "logo_url": "/media-content/logo/212?mtime=1763471710",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618505/1797622405/EsWcz1nvnKd_5qIBl3edaTHqVA9iQKz9fiI69n8-10w/transcoder8/streams/media/ntv-stil_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632980/1797636880/AxOdUkPVjQcqDn3WKvQqob3RQcFSlGtb7PD7RxXUCtc/transcoder8/streams/media/ntv-stil_1920x1080/index.m3u8"
     },
     {
       "number": 270,
       "media_content_code": 134,
       "name": "RTVi",
       "logo_url": "/media-content/logo/134?mtime=1784719851",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618505/1797622405/qNHzrIbVKDzzRf1CEg7juxtE1veoAiZeDOykQyw3joA/transcoder7/streams/media/RtvI_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632980/1797636880/mf8bC9zh1aDkhiDuB_bvrVGnFU9xagIl6OaP13dlyV4/transcoder7/streams/media/RtvI_720x576/index.m3u8"
     },
     {
       "number": 284,
       "media_content_code": 141,
       "name": "ATV",
       "logo_url": "/media-content/logo/141?mtime=1738214376",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618505/1797622405/2OPLe0dGS4VlYnvwx4AjcODwVxqX0wXEgSwvwOI6U8Q/transcoder9/streams/media/atv_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632980/1797636880/2KjFehZ5Y4qFMO6hCj42Q8O-cWKpzhLjw8qenfh3t94/transcoder9/streams/media/atv_720x576/index.m3u8"
     },
     {
       "number": 288,
       "media_content_code": 144,
       "name": "Euronews",
       "logo_url": "/media-content/logo/144?mtime=1738214571",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618506/1797622406/1xj1KoXyPrJQKU4WKViYmXFtL0hGB27-evyFLQPXXWU/transcoder7/streams/media/euronews_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632980/1797636880/_VKtABxvMQRHKGr1HZzFPOg0XvQR_O6z_vSST-bOvbw/transcoder7/streams/media/euronews_720x576/index.m3u8"
     },
     {
       "number": 293,
       "media_content_code": 145,
       "name": "CBC",
       "logo_url": "/media-content/logo/145?mtime=1738214652",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618506/1797622406/D7-nxNfMnEGGrRiNijufZStjXfrXwA_b_Q4vrmCePRo/transcoder14/streams/media/cbc_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632981/1797636881/a4zgEB0YY-bnAnzunAkEjthGxnVY9JNiC__aG0d_N9M/transcoder14/streams/media/cbc_720x576/index.m3u8"
     },
     {
       "number": 294,
       "media_content_code": 211,
       "name": "CNN",
       "logo_url": "/media-content/logo/211?mtime=1762175014",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618506/1797622406/U5d1qwu8QMYGj4aToJA6dLj_fRmJk23KuE2Z5EHD0lg/transcoder1/streams/media/cnn_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632981/1797636881/fgInP-qkg8eAnIgeh0rLvXdv3a9lVGFXyrwIl4Wmuw4/transcoder1/streams/media/cnn_1920x1080/index.m3u8"
     },
     {
       "number": 341,
       "media_content_code": 146,
       "name": "TV 25",
       "logo_url": "/media-content/logo/146?mtime=1738214718",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618506/1797622406/yFLaTiEuowmrk9HZBh4qb_2joZMOc20xduvvF4dL65Y/transcoder14/streams/media/tv-25_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632981/1797636881/CpLA3BvKpgxobcPwFHWJGqpJ2VFCMHgvAW6k4uDADhA/transcoder14/streams/media/tv-25_720x576/index.m3u8"
     },
     {
       "number": 342,
       "media_content_code": 147,
       "name": "ობიექტივი",
       "logo_url": "/media-content/logo/147?mtime=1738214779",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618506/1797622406/0Mv3ohG9RziXBmohgjVoEijUSnuVM_WSepM_o4tm6wg/transcoder8/streams/media/obiek-tivi_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632981/1797636881/vnitugIM6u4kEZPE9_cXxbQ7cWlmeifWe8hrPFNvcRg/transcoder8/streams/media/obiek-tivi_720x576/index.m3u8"
     },
     {
       "number": 343,
       "media_content_code": 148,
       "name": "გირჩი",
       "logo_url": "/media-content/logo/148?mtime=1738214840",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618507/1797622407/ebWEQdCZknA5fyclNU6Ve7S6C4J3YqnyT-vUd3s8HDQ/transcoder17/streams/media/girchi-tv_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632981/1797636881/Gse0QBVAnxtf9LaOx3vbOofL2rdQHQy9n7jNEwXs70U/transcoder17/streams/media/girchi-tv_1920x1080/index.m3u8"
     },
     {
       "number": 344,
       "media_content_code": 149,
       "name": "რიონი",
       "logo_url": "/media-content/logo/149?mtime=1738214897",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618507/1797622407/e6XTuCfid47Vs1VkkVSeJ7NUAalf2TfCjGQG3aAXLdQ/transcoder17/streams/media/service_1280x720_1/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632982/1797636882/on0s77s-2i4-fpj2MXQ0Yyn-DvWJGDWu34o1HJKBVT4/transcoder17/streams/media/service_1280x720_1/index.m3u8"
     },
     {
       "number": 345,
       "media_content_code": 150,
       "name": "რიონი 2",
       "logo_url": "/media-content/logo/150?mtime=1738214957",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618507/1797622407/OfMjW6ytu95pAT6gbUst4Bg79u3xRadfTGCbT2iJP6g/transcoder17/streams/media/service_1920x1080_9/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632982/1797636882/hFEzhcwzHLW6H2KggiOIaHKlP8eQwoisJJSwNjUiTg4/transcoder17/streams/media/service_1920x1080_9/index.m3u8"
     },
     {
       "number": 349,
       "media_content_code": 152,
       "name": "მეგა TV",
       "logo_url": "/media-content/logo/152?mtime=1738215078",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618507/1797622407/zY_zAqpuWNNetseMl8bYgBRLG9lkbFFqvGNW-U1kCBI/transcoder15/streams/media/mega_1280x720/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632982/1797636882/6POGaZNj8FFyd1ba2pOU1KFvoM8h9LaL6EwHj69ZKc0/transcoder15/streams/media/mega_1280x720/index.m3u8"
     },
     {
       "number": 350,
       "media_content_code": 153,
       "name": "დია",
       "logo_url": "/media-content/logo/153?mtime=1738215128",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618508/1797622408/RN74sqHQv65srrbGYbH0eVZz1vQXfMQXs4EVYKPK3uQ/transcoder17/streams/media/dia_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632982/1797636882/CyNMi3Ye5D9h3OMZ7mipiyCQFW2MgotgIdw9-XS8wGs/transcoder17/streams/media/dia_1920x1080/index.m3u8"
     },
     {
       "number": 351,
       "media_content_code": 154,
       "name": "აგროგარემო",
       "logo_url": "/media-content/logo/154?mtime=1738215181",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618508/1797622408/TbzkX9u29wtVp5Za2Bk29vjOVH0uFyke6-5zS4Is3zc/transcoder17/streams/media/service_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632982/1797636882/xalAxK6eI_GAq_3dP3dmOLsRM6uW3Lg9OeudoAAXWXM/transcoder17/streams/media/service_1920x1080/index.m3u8"
     },
     {
       "number": 352,
       "media_content_code": 155,
       "name": "თრიალეთი",
       "logo_url": "/media-content/logo/155?mtime=1738215236",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618508/1797622408/1K7DGa7Yja2Db7KIcu8rX48GJ8vB9fIL9W6eS2nAcmk/transcoder17/streams/media/service_1280x720_2/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632982/1797636882/FmdAtlC4KYzI0OQQw3CcjU08oqelLKaPezioSmG6er0/transcoder17/streams/media/service_1280x720_2/index.m3u8"
     },
     {
       "number": 353,
       "media_content_code": 156,
       "name": "სტარვიზია",
       "logo_url": "/media-content/logo/156?mtime=1738215288",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618508/1797622408/mGQxTCA6IGIjjkEts-9k7W87AU0pP49c6Eu4SspWqUs/transcoder15/streams/media/starvizia_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632983/1797636883/WwpDPR_2iqns4FlCHYsVE8UvaXi_Jg8vr6rcj4Vxc9A/transcoder15/streams/media/starvizia_1920x1080/index.m3u8"
     },
     {
       "number": 354,
       "media_content_code": 157,
       "name": "იმერვიზია",
       "logo_url": "/media-content/logo/157?mtime=1738215357",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618508/1797622408/B4e6phVk5i3Px6W4ruKhX0h7axF72nqBaQKb8uX6oF4/transcoder17/streams/media/service_1280x720_3/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632983/1797636883/BbjKL7An5vbMuW2Z7N13o0owcJ17fscjMDet4E05dZ0/transcoder17/streams/media/service_1280x720_3/index.m3u8"
     },
     {
       "number": 358,
       "media_content_code": 158,
       "name": "დარდიმანდი",
       "logo_url": "/media-content/logo/158?mtime=1738215414",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618509/1797622409/ZaSRQ-oBnj3Vpz5xaazukjLRYnXIv0GShQgV2-6T-VQ/transcoder17/streams/media/service_1920x1080_10/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632983/1797636883/ZzZ_9dZWqMVlNsNIdO9slLjp3vwYpBSGPyH7qoHqRg0/transcoder17/streams/media/service_1920x1080_10/index.m3u8"
     },
     {
       "number": 361,
       "media_content_code": 160,
       "name": "აგრო ტვ",
       "logo_url": "/media-content/logo/160?mtime=1738215501",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618509/1797622409/yIc9jDeOTjDG1ahGLPKTJlthDzDl5vwAS3QUnG5Wj_A/transcoder17/streams/media/agro-tv_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632983/1797636883/xSjN2ryhjZX_YDQBT3soAGlu0XTb3ir9qJxsfSNvYmk/transcoder17/streams/media/agro-tv_1920x1080/index.m3u8"
     },
     {
       "number": 362,
       "media_content_code": 161,
       "name": "Mall TV",
       "logo_url": "/media-content/logo/161?mtime=1738215584",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618509/1797622409/HU-ILWRan_lMdc_7KoT2OLi2puzzKjei13BehWMtzOk/transcoder17/streams/media/mall-tv_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632983/1797636883/y0PSiNkBSlE5LktYcrn8Xi40BOSJDGB3IuQXdcMivwo/transcoder17/streams/media/mall-tv_720x576/index.m3u8"
     },
     {
       "number": 363,
       "media_content_code": 162,
       "name": "ტოკ ტვ",
       "logo_url": "/media-content/logo/162?mtime=1738215640",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618509/1797622409/yhSz6pfGjSH9zVnMmy1E4gQGmUDUUiAxHhzJkVMZIMI/transcoder17/streams/media/service_1920x1080_5/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632983/1797636883/D0hoRz3DeUY8wyQ2Xy_0YHRlP2srVU37uji4xbhG9w4/transcoder17/streams/media/service_1920x1080_5/index.m3u8"
     },
     {
       "number": 366,
       "media_content_code": 164,
       "name": "PK TV",
       "logo_url": "/media-content/logo/164?mtime=1738215716",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618509/1797622409/tcsjPZTnXbpDfuypfAXIOohdx9pZctGe8bZ2mexvwT4/transcoder17/streams/media/service_1920x1080_6/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632984/1797636884/lab8NKLX0Qo0XKGuO_ImeIm560ouXkpZ652s-T9XC1E/transcoder17/streams/media/service_1920x1080_6/index.m3u8"
     },
     {
       "number": 368,
       "media_content_code": 165,
       "name": "კომედი არხი",
       "logo_url": "/media-content/logo/165?mtime=1738215771",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618510/1797622410/-g0hSQIjy6fBYsVZMNKhTi1kGDYnKPYU1SPxXGSNAuE/transcoder12/streams/media/komedi-arxi_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632984/1797636884/DIRlYC64rrxjBJf6gSmE-Ya4xGIkKkl47p2P5WnsUXA/transcoder12/streams/media/komedi-arxi_720x576/index.m3u8"
     },
     {
       "number": 369,
       "media_content_code": 166,
       "name": "სამეფო",
       "logo_url": "/media-content/logo/166?mtime=1738215834",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618510/1797622410/mtMqVKpxS4Mh15M4EeZRJTJuv7dbk328yW2Ij-MmJo0/transcoder15/streams/media/samep-o_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632984/1797636884/uTVXCBsJ9uN-9m4FwO0flFmDXsFVylq1AZw-SRJjcnA/transcoder15/streams/media/samep-o_1920x1080/index.m3u8"
     },
     {
       "number": 372,
       "media_content_code": 168,
       "name": "Batumi TV",
       "logo_url": "/media-content/logo/168?mtime=1738215905",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618510/1797622410/Z4PXrmPaVKLL2qv2xvW1uOA-Ea3fqodHUK0yY-Q81To/transcoder17/streams/media/bat-umi_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632984/1797636884/XZz3D2IxZTaUrtViupBidMLGTcLt81xoeE35jDgturI/transcoder17/streams/media/bat-umi_1920x1080/index.m3u8"
     },
     {
       "number": 373,
       "media_content_code": 169,
       "name": "Marneuli TV",
       "logo_url": "/media-content/logo/169?mtime=1738215960",
-      "url": "http://cdn2.cgctv..ge/secure/1797618510/1797622410/6zI1Gi8hXl6ZWqmk0mtliVUSf1TSj93Qhd5KYTNUD_w/transcoder14/streams/media/marneuli-tv_720x576/index.m3u8"
+      "url": "http://cdn2.cgctv..ge/secure/1797632984/1797636884/COWxtKR6XIT_rWHEP_9EPkvAYZbKXHmLLhEqqJz09bA/transcoder14/streams/media/marneuli-tv_720x576/index.m3u8"
     },
     {
       "number": 375,
       "media_content_code": 170,
       "name": "SHONI TV",
       "logo_url": "/media-content/logo/170?mtime=1738216019",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618510/1797622410/3LVDYBDIejjxaFuaq_aLxbOFxRCX0HMrCpMRJsu1-Kc/transcoder17/streams/media/shoni-tv_768x576/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632984/1797636884/4gwjOyB6NZoKelk0eDYUzjJ6y4FcxphMcJsxkTVnb5E/transcoder17/streams/media/shoni-tv_768x576/index.m3u8"
     },
     {
       "number": 377,
       "media_content_code": 172,
       "name": "არგო",
       "logo_url": "/media-content/logo/172?mtime=1738216091",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618511/1797622411/EYJhwAB1SoODZVKd0fBn4s3NZqeYFB6QAoG6HU19FX8/transcoder17/streams/media/service_1280x720/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632985/1797636885/7_dCly9IFev1i8gjntcWEdjoQC9y7MbHSAyFd7KcrmM/transcoder17/streams/media/service_1280x720/index.m3u8"
     },
     {
       "number": 378,
       "media_content_code": 173,
       "name": "Meteo24",
       "logo_url": "/media-content/logo/173?mtime=1738216152",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618511/1797622411/jjrgPQMK0pBXPjiZMgK5yAdOi5qoVNxXTlY0WpQ3Q1A/transcoder17/streams/media/service_1920x1080_4/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632985/1797636885/TLc2-aaYHeucmJgqlno61PHaiWR-CwdrgXyopA29jSs/transcoder17/streams/media/service_1920x1080_4/index.m3u8"
     },
     {
       "number": 379,
       "media_content_code": 174,
       "name": "ალტ-ინფო",
       "logo_url": "/media-content/logo/174?mtime=1738216209",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618511/1797622411/1akqdv8BUGgWQHvgcjYNKquaRCcgL9QkYT4so-yUzhQ/transcoder17/streams/media/service_1920x1080_2/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632985/1797636885/Kmx5eCksI6QEujN7M9LAO8rDgZMyhhmkhMkIX-1waww/transcoder17/streams/media/service_1920x1080_2/index.m3u8"
     },
     {
       "number": 380,
       "media_content_code": 175,
       "name": "მზე",
       "logo_url": "/media-content/logo/175?mtime=1738216259",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618511/1797622411/Y6qHgFlPqRS7sbBVrcfKTEUNWYif_eWX4LV7FL4CgG0/transcoder17/streams/media/mze_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632985/1797636885/zHDyq3Dmqc2i9TeRi-EzQpiDJL3amZeN_rtSUXhJfi4/transcoder17/streams/media/mze_1920x1080/index.m3u8"
     },
     {
       "number": 381,
       "media_content_code": 176,
       "name": "BMG",
       "logo_url": "/media-content/logo/176?mtime=1738216312",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618512/1797622412/FJei4L1tjPHK8bDygMEsGnoHW8I96Bp1XjOohCo5XVE/transcoder17/streams/media/service_1920x1080_7/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632985/1797636885/95VNq2Eim9yje-eSqp9jlnJU6FwenTMCc-WqoHd0V8o/transcoder17/streams/media/service_1920x1080_7/index.m3u8"
     },
     {
       "number": 382,
       "media_content_code": 177,
       "name": "TVC",
       "logo_url": "/media-content/logo/177?mtime=1738216366",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618512/1797622412/RO7J7ncZLUEdn9AKWssCRjM4yx8TcY-RcPsqkae0qrA/transcoder17/streams/media/service_1920x1080_1/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632986/1797636886/xpGmlCATOP0WOnYC2rJ3hMz4AmKUE2kqVlPPow_xKkk/transcoder17/streams/media/service_1920x1080_1/index.m3u8"
     },
     {
       "number": 384,
       "media_content_code": 219,
       "name": "Georgian Times",
       "logo_url": "/media-content/logo/219?mtime=1788170549",
-      "url": "http://cdn2.cgctv.cgc.ge/secure/1797618512/1797622412/dPR9IZtrsSYsvXWUvIUNrCGm2s-R8OlGANbhX_9mWKQ/transcoder13/streams/media/service_1920x1080/index.m3u8"
+      "url": "http://cdn2.cgctv.cgc.ge/secure/1797632986/1797636886/waiGK6XS-6zx404R9YB5PojeQnS2pEsdBrWzMruSOaQ/transcoder13/streams/media/service_1920x1080/index.m3u8"
     }
   ]
 }
